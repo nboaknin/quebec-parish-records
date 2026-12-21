@@ -20,13 +20,14 @@ Ce tableau est régénéré automatiquement par `scripts/build_index.py` chaque 
 | [Saint-Jean-Baptiste-de-Nicolet](https://numerique.banq.qc.ca/patrimoine/details/52327/4425367) | Trois-Rivières | `04T,CE401,S13` | 1718–1740 | 202 | 131 | 20 | 39 | 12 | 78 | [`parishes/nicolet/1718-1740`](parishes/nicolet/1718-1740/) |
 | [Saint-Jean-Baptiste-de-Nicolet](https://numerique.banq.qc.ca/patrimoine/details/52327/4425388) | Trois-Rivières | `04T,CE401,S13` | 1741–1799 | 4 225 | 2 572 | 422 | 1 155 | 76 | 704 | [`parishes/nicolet/1741-1799`](parishes/nicolet/1741-1799/) |
 | [Saint-Joseph-de-la-Rivière-des-Prairies](https://numerique.banq.qc.ca/patrimoine/details/52327/3903129) | Montréal | `06M,CE601,S40` | 1788 | 38 | 13 | 5 | 18 | 2 | 7 | [`parishes/riviere-des-prairies/1788`](parishes/riviere-des-prairies/1788/) |
+| [Saint-Jean-Baptiste-de-Nicolet](https://numerique.banq.qc.ca/patrimoine/details/52327/4429073) | Trois-Rivières | `04T,CE401,S13` | 1800–1849 | 12 508 | 7 785 | 1 211 | 3 445 | 67 | 2 026 | [`parishes/nicolet/1800-1849`](parishes/nicolet/1800-1849/) |
 | [Saint-Frédéric-de-Drummondville](https://numerique.banq.qc.ca/patrimoine/details/52327/4432482) | Arthabaska | `04T,CE403,S8` | 1817–1829 | 523 | 412 | 40 | 58 | 13 | 83 | [`parishes/drummondville/1817-1829`](parishes/drummondville/1817-1829/) |
 | [Saint-Frédéric-de-Drummondville](https://numerique.banq.qc.ca/patrimoine/details/52327/4432518) | Arthabaska | `04T,CE403,S8` | 1835 | 118 | 83 | 13 | 20 | 2 | 22 | [`parishes/drummondville/1835`](parishes/drummondville/1835/) |
 | [La Visitation-de-la-Bienheureuse-Vierge-Marie du Sault-au-Récollet](https://numerique.banq.qc.ca/patrimoine/details/52327/4445131) | Montréal | `06M,CE601,S4` | 1876 | 219 | 127 | 19 | 72 | 1 | 35 | [`parishes/sault-au-recollet/1876`](parishes/sault-au-recollet/1876/) |
 | [Saint-Enfant-Jésus-de-la-Pointe-aux-Trembles](https://numerique.banq.qc.ca/patrimoine/details/52327/4445207) | Montréal | `06M,CE601,S5` | 1876 | 82 | 31 | 5 | 45 | 1 | 13 | [`parishes/pointe-aux-trembles/1876`](parishes/pointe-aux-trembles/1876/) |
 | [Notre-Dame-de-Montréal](https://numerique.banq.qc.ca/patrimoine/details/52327/4447071) | Montréal | `06M,CE601,S51` | 1878 | 1 179 | 1 178 | 0 | 0 | 1 | 236 | [`parishes/montreal-notre-dame/1878-baptisms`](parishes/montreal-notre-dame/1878-baptisms/) |
 | [L'Immaculée-Conception-de-Saint-Ours](https://numerique.banq.qc.ca/patrimoine/details/52327/3912250) | Richelieu | `06M,CE603,S6` | 1881 | 159 | 85 | 19 | 51 | 4 | 32 | [`parishes/saint-ours/1881`](parishes/saint-ours/1881/) |
-| **Total (9 unités de registre, 7 paroisses)** | | | **1718–1881** | **6 745** | **4 632** | **543** | **1 458** | **112** | **1 210** | |
+| **Total (10 unités de registre, 7 paroisses)** | | | **1718–1881** | **19 253** | **12 417** | **1 754** | **4 903** | **179** | **3 236** | |
 <!-- COVERAGE_TABLE_END -->
 
 B = baptêmes, M = mariages, S = sépultures. « Autres » regroupe les pages sans acte transcrites dans les registres : certifications judiciaires d'ouverture ou de clôture, pages de couverture, répertoires, ainsi que les entrées raturées ou non identifiées. « Actes » compte toutes les lignes transcrites, y compris celles-ci.
@@ -54,7 +55,9 @@ Couverture lisible par machine : [`index/coverage.csv`](index/coverage.csv) · [
 ├── docs/                        Application de recherche GitHub Pages
 │   ├── index.html
 │   └── data/records.json, coverage.json
-└── scripts/build_index.py       Reconstruit index/, docs/data/ et les tableaux de couverture
+├── scripts/build_index.py       Reconstruit index/, docs/data/ et les tableaux de couverture
+├── CONTRIBUTING.md              Comment numériser et contribuer une paroisse (EN/FR)
+└── tools/                       Pipeline banq_digitize.py, dépendances et guide d'utilisation
 ```
 
 Une paroisse peut contenir plusieurs unités de registre (par exemple `parishes/drummondville/1817-1829/` et `parishes/drummondville/1835/`).
@@ -87,6 +90,13 @@ Une paroisse peut contenir plusieurs unités de registre (par exemple `parishes/
 ### Index des noms de famille (`index/surnames.csv`)
 
 Une ligne par nom de famille distinct relevé comme nom du sujet, du père, de la mère ou du conjoint : `surname_normalized` (majuscules, sans accents), `display_variants` (graphies transcrites), `occurrences` (nombre d'actes), `parishes`, `parish_count`, `min_year`, `max_year`.
+
+## Contribuer une paroisse
+
+Vous pouvez numériser une autre paroisse ou une autre période avec vos propres clés d'API et la proposer par *pull request*.
+
+- [`CONTRIBUTING.md`](CONTRIBUTING.md) : la méthode de numérisation (passe 1 avec Gemini 3.8 Flash, repérage automatique des pages difficiles, nouvelle transcription Claude des pages repérées, audits par échantillon), les coûts de référence, les règles d'utilisation de BAnQ et la liste de vérification pour une pull request (en anglais et en français).
+- [`tools/banq_digitize.py`](tools/banq_digitize.py) : le pipeline en ligne de commande, reprenable, avec son guide d'utilisation dans [`tools/README.md`](tools/README.md).
 
 ## Ajouter un registre
 

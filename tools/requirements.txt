@@ -1,0 +1,4 @@
+# Minimal dependencies for tools/banq_digitize.py
+# Everything else it uses is in the Python 3.9+ standard library.
+# The "fetch" step also calls the system "curl" binary (preinstalled on macOS and most Linux).
+Pillow>=9.0

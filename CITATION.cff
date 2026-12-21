@@ -5,7 +5,7 @@ abstract: "Open, machine-digitized transcriptions of historical Quebec Catholic 
 authors:
   - family-names: Boaknin
     given-names: Nicolas
-version: "0.2.0"
+version: "0.3.0"
 date-released: "2026-12-21"
 doi: "10.5281/zenodo.25490323"
 license: CC0-1.0
