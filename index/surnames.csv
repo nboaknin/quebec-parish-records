@@ -1,0 +1,2298 @@
+surname_normalized,display_variants,occurrences,parishes,parish_count,min_year,max_year
+GERVAIS,Gervais,33,drummondville; montreal-notre-dame; pointe-aux-trembles; sault-au-recollet,4,1819,1878
+GAGNON,Gagnon,32,drummondville; montreal-notre-dame; sault-au-recollet,3,1828,1878
+CORBEIL,Corbeil,29,montreal-notre-dame; sault-au-recollet,2,1876,1878
+HOULE,Houle,29,drummondville; montreal-notre-dame; saint-ours,3,1819,1881
+BOUSQUET,Bousquet,28,drummondville; montreal-notre-dame; saint-ours,3,1825,1881
+CHARBONNEAU,Charbonneau,26,montreal-notre-dame; pointe-aux-trembles; riviere-des-prairies; sault-au-recollet,4,1788,1878
+DAGENAIS,Dagenais,23,montreal-notre-dame; sault-au-recollet,2,1876,1878
+PINARD,Pinard,23,drummondville; nicolet,2,1718,1835
+ROBERT,Robert,22,montreal-notre-dame; nicolet; sault-au-recollet,3,1723,1878
+TERRIEN,Terrien,19,montreal-notre-dame; nicolet,2,1720,1878
+DEMERS,Demers,18,drummondville; montreal-notre-dame; sault-au-recollet,3,1825,1878
+GAUTHIER,Gauthier,18,drummondville; montreal-notre-dame; nicolet; saint-ours; sault-au-recollet,5,1736,1881
+LABELLE,Labelle; LaBelle,18,montreal-notre-dame; riviere-des-prairies; sault-au-recollet,3,1788,1878
+BROUSSEAU,Brousseau,17,drummondville; montreal-notre-dame; sault-au-recollet,3,1821,1878
+DUPUIS,Dupuis; DuPuis,17,montreal-notre-dame; nicolet,2,1719,1878
+LE BLANC,Le Blanc,17,montreal-notre-dame,1,1878,1878
+MARTIN,Martin,17,drummondville; montreal-notre-dame; nicolet; saint-ours,4,1733,1881
+PAQUETTE,Paquette,17,montreal-notre-dame; pointe-aux-trembles; saint-ours,3,1876,1881
+TESSIER,Tessier,17,drummondville; montreal-notre-dame; nicolet,3,1719,1878
+LAMOUREUX,Lamoureux,16,montreal-notre-dame; saint-ours,2,1878,1881
+LEFEBVRE,Lefebvre,16,drummondville; montreal-notre-dame; nicolet,3,1723,1878
+SMITH,Smith,16,drummondville; montreal-notre-dame,2,1817,1878
+BEAUDRY,Beaudry,15,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+BRUNET,Brunet,15,montreal-notre-dame; nicolet; sault-au-recollet,3,1739,1878
+GIRARD,Girard,15,drummondville; montreal-notre-dame; sault-au-recollet,3,1821,1878
+GIROUX,Giroux,15,drummondville; montreal-notre-dame; pointe-aux-trembles; sault-au-recollet,4,1821,1878
+MCCORMICK,McCormick; Mccormick,15,drummondville,1,1821,1835
+PREVOST,Prévost; Prevost,15,drummondville; montreal-notre-dame; sault-au-recollet,3,1824,1878
+PROVENCHER,Provencher,15,montreal-notre-dame; nicolet,2,1723,1878
+DESROCHERS,Desrochers,14,drummondville; montreal-notre-dame; pointe-aux-trembles,3,1821,1878
+PEPIN,Pepin; Pépin,14,drummondville; montreal-notre-dame; nicolet; sault-au-recollet,4,1719,1878
+PERRAULT,Perrault,14,drummondville; montreal-notre-dame; riviere-des-prairies,3,1788,1878
+BEAUCHAMP,Beauchamp,13,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+COTE,Côté,13,drummondville; montreal-notre-dame; saint-ours,3,1828,1881
+DUBOIS,Dubois,13,drummondville; montreal-notre-dame; nicolet; sault-au-recollet,4,1732,1878
+MARTEL,Martel,13,drummondville; montreal-notre-dame; saint-ours,3,1826,1881
+PICARD,Picard,13,drummondville; montreal-notre-dame; sault-au-recollet,3,1824,1878
+CARON,Caron,12,drummondville; montreal-notre-dame; nicolet; saint-ours,4,1724,1881
+CHARTRAND,Chartrand,12,montreal-notre-dame; riviere-des-prairies,2,1788,1878
+DAVID,David,12,montreal-notre-dame; pointe-aux-trembles; sault-au-recollet,3,1876,1878
+ETHIER,Ethier,12,montreal-notre-dame; pointe-aux-trembles; saint-ours; sault-au-recollet,4,1876,1881
+KELLY,Kelly,12,drummondville,1,1822,1829
+LA BELLE,La Belle,12,montreal-notre-dame,1,1878,1878
+MEUNIER,Meunier,12,drummondville; montreal-notre-dame,2,1818,1878
+MORIN,Morin,12,drummondville; montreal-notre-dame; pointe-aux-trembles; saint-ours,4,1827,1881
+RICHARD,Richard,12,drummondville; montreal-notre-dame; pointe-aux-trembles; saint-ours,4,1835,1881
+BENOIT,Benoit; Benoît,11,montreal-notre-dame; nicolet; saint-ours,3,1724,1881
+BERTRAND,Bertrand,11,drummondville; montreal-notre-dame; pointe-aux-trembles,3,1820,1878
+BOUCHER,Boucher,11,drummondville; montreal-notre-dame; nicolet,3,1729,1878
+BROUILLET,Brouillet,11,drummondville; montreal-notre-dame; pointe-aux-trembles,3,1828,1878
+COTTRET,Cottret,11,nicolet,1,1720,1740
+GALARNEAU,Galarneau,11,montreal-notre-dame; pointe-aux-trembles; sault-au-recollet,3,1876,1878
+GRAVEL,Gravel,11,drummondville; montreal-notre-dame; saint-ours; sault-au-recollet,4,1825,1881
+GUILBEAULT,Guilbeault,11,sault-au-recollet,1,1876,1876
+MARTINEAU,Martineau,11,montreal-notre-dame; sault-au-recollet,2,1876,1878
+MATHIEU,Mathieu,11,montreal-notre-dame; saint-ours,2,1878,1881
+POIRIER,Poirier,11,drummondville; montreal-notre-dame; saint-ours; sault-au-recollet,4,1826,1881
+ALLAIRE,Allaire,10,montreal-notre-dame; saint-ours,2,1878,1881
+BLAIS,Blais,10,drummondville; montreal-notre-dame; pointe-aux-trembles,3,1829,1878
+CHAPDELAINE,Chapdelaine,10,saint-ours,1,1881,1881
+CLOUTIER,Cloutier,10,drummondville; montreal-notre-dame,2,1826,1878
+DUHAMEL,Duhamel,10,montreal-notre-dame; saint-ours,2,1878,1881
+LAUZON,Lauzon,10,drummondville; montreal-notre-dame; sault-au-recollet,3,1829,1878
+PROVOST,Provost,10,drummondville; montreal-notre-dame; nicolet; pointe-aux-trembles; sault-au-recollet,5,1731,1878
+ROY,Roy,10,montreal-notre-dame; saint-ours; sault-au-recollet,3,1876,1881
+ARCHAMBAULT,Archambault,9,montreal-notre-dame; riviere-des-prairies,2,1788,1878
+BELANGER,Bélanger; Belanger,9,montreal-notre-dame; saint-ours,2,1878,1881
+BOILE,Boilé; Boile,9,drummondville,1,1825,1829
+CONNOLLY,Connolly,9,drummondville; sault-au-recollet,2,1828,1876
+DUPRE,Dupré,9,montreal-notre-dame; saint-ours,2,1878,1881
+FOURNIER,Fournier,9,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+GAMELIN,Gamelin,9,drummondville; nicolet,2,1737,1829
+HEBERT,Hébert,9,drummondville; montreal-notre-dame; nicolet; saint-ours,4,1738,1881
+LAVOIE,Lavoie,9,drummondville; montreal-notre-dame; sault-au-recollet,3,1825,1878
+LE FEBVRE,Le Febvre,9,montreal-notre-dame,1,1878,1878
+LEONARD,Léonard,9,montreal-notre-dame; pointe-aux-trembles; sault-au-recollet,3,1876,1878
+MENARD,Ménard,9,montreal-notre-dame; saint-ours; sault-au-recollet,3,1876,1881
+ROUSSEAU,Rousseau,9,drummondville; montreal-notre-dame,2,1824,1878
+WELSH,Welsh,9,drummondville; montreal-notre-dame,2,1819,1878
+BOURDON,Bourdon,8,montreal-notre-dame,1,1878,1878
+BRILLON DIT LAPIERRE,Brillon dit Lapierre,8,sault-au-recollet,1,1876,1876
+CHARTIER,Chartier,8,montreal-notre-dame; pointe-aux-trembles; saint-ours,3,1876,1881
+DUFAULT,Dufault,8,montreal-notre-dame; saint-ours,2,1878,1881
+LABONTE,Labonté,8,drummondville; montreal-notre-dame; saint-ours,3,1826,1881
+LACHANCE,Lachance,8,drummondville,1,1824,1829
+LAFORCE,Laforce,8,drummondville; nicolet,2,1731,1828
+LEMIRE,Lemire,8,drummondville; montreal-notre-dame; nicolet,3,1731,1878
+PAQUET,Paquet,8,montreal-notre-dame; sault-au-recollet,2,1876,1878
+PARE,Paré,8,montreal-notre-dame; pointe-aux-trembles; riviere-des-prairies,3,1788,1878
+PARENT,Parent,8,montreal-notre-dame; sault-au-recollet,2,1876,1878
+PLANTE,Plante,8,montreal-notre-dame; sault-au-recollet,2,1876,1878
+QUESNEL,Quesnel,8,montreal-notre-dame,1,1878,1878
+RACINE,Racine,8,drummondville; sault-au-recollet,2,1821,1876
+RENAUD,Renaud,8,montreal-notre-dame,1,1878,1878
+ROBILLARD,Robillard,8,montreal-notre-dame; saint-ours,2,1878,1881
+SHERIDAN,Sheridan,8,drummondville,1,1819,1829
+VALIQUETTE,Valiquette,8,montreal-notre-dame; sault-au-recollet,2,1876,1878
+VERTEFEUILLE,Vertefeuille,8,nicolet,1,1723,1738
+BEAUDOIN,Beaudoin,7,drummondville; montreal-notre-dame,2,1826,1878
+BERGERON,Bergeron,7,drummondville; montreal-notre-dame; nicolet; sault-au-recollet,4,1738,1878
+BOISVERT,Boisvert,7,drummondville; saint-ours,2,1826,1881
+BOLLE,Bolle,7,drummondville,1,1825,1835
+BROWN,Brown,7,drummondville; montreal-notre-dame,2,1824,1878
+CADIEUX,Cadieux,7,montreal-notre-dame; riviere-des-prairies; saint-ours; sault-au-recollet,4,1788,1881
+CHAMPAGNE,Champagne,7,drummondville; montreal-notre-dame,2,1828,1878
+CLEMENT,Clément; Clement,7,montreal-notre-dame; riviere-des-prairies,2,1788,1878
+DES JARDINS,Des Jardins,7,montreal-notre-dame,1,1878,1878
+FOUCAULT,Foucault,7,montreal-notre-dame; nicolet; sault-au-recollet,3,1720,1878
+GINGRAS,Gingras,7,drummondville; montreal-notre-dame,2,1835,1878
+GOULET,Goulet,7,montreal-notre-dame; riviere-des-prairies,2,1788,1878
+GRENIER,Grenier,7,montreal-notre-dame; saint-ours,2,1878,1881
+LACHAMBRE,Lachambre,7,saint-ours,1,1881,1881
+LANGLOIS,Langlois,7,montreal-notre-dame; pointe-aux-trembles; saint-ours,3,1876,1881
+LAPORTE,Laporte,7,drummondville; pointe-aux-trembles; riviere-des-prairies,3,1788,1876
+LE DUC,Le Duc,7,montreal-notre-dame,1,1878,1878
+LEMAY,Lemay,7,montreal-notre-dame; pointe-aux-trembles; saint-ours,3,1876,1881
+MONETTE,Monette,7,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+MOORE,Moore,7,drummondville; montreal-notre-dame,2,1824,1878
+MOREAU,Moreau,7,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+O'BRIEN,O'Brien,7,drummondville; montreal-notre-dame,2,1819,1878
+PARADIS,Paradis,7,montreal-notre-dame,1,1878,1878
+PAYETTE,Payette,7,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+TOBIN,Tobin,7,drummondville; montreal-notre-dame,2,1824,1878
+TRUDEL,Trudel,7,montreal-notre-dame; sault-au-recollet,2,1876,1878
+ALLARD,Allard,6,montreal-notre-dame; pointe-aux-trembles; saint-ours,3,1876,1881
+ARNOLD,Arnold,6,drummondville,1,1818,1835
+BARBEAU,Barbeau,6,montreal-notre-dame,1,1878,1878
+BOYER,Boyer,6,drummondville; montreal-notre-dame,2,1828,1878
+BRAZEAU,Brazeau,6,montreal-notre-dame; riviere-des-prairies,2,1788,1878
+BROSSEAU,Brosseau,6,drummondville; montreal-notre-dame,2,1820,1878
+CHAREST,Charest,6,montreal-notre-dame,1,1878,1878
+CORMIER,Cormier,6,drummondville; saint-ours,2,1835,1881
+DAOUST,Daoust,6,montreal-notre-dame,1,1878,1878
+DENIS,Denis,6,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+DOUCET,Doucet,6,montreal-notre-dame,1,1878,1878
+DUFRESNE,Dufresne,6,montreal-notre-dame; nicolet; sault-au-recollet,3,1732,1878
+FORGET DIT DES PATIS,Forget dit Des Patis,6,montreal-notre-dame,1,1878,1878
+FORTIER,Fortier,6,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+GODIN,Godin,6,montreal-notre-dame,1,1878,1878
+GUILBAULT,Guilbault,6,montreal-notre-dame; sault-au-recollet,2,1876,1878
+HAMEL,Hamel,6,drummondville; montreal-notre-dame,2,1828,1878
+HAMMOND,Hammond,6,drummondville,1,1828,1829
+HUOT,Huot,6,montreal-notre-dame,1,1878,1878
+LARIN,Larin,6,montreal-notre-dame,1,1878,1878
+LATOUR,Latour,6,drummondville; montreal-notre-dame; saint-ours,3,1835,1881
+LECLERC,Leclerc,6,drummondville; nicolet; saint-ours; sault-au-recollet,4,1720,1881
+LEVEILLE,Léveillé,6,montreal-notre-dame,1,1878,1878
+LEVESQUE,Lévesque; Levesque,6,drummondville; montreal-notre-dame,2,1835,1878
+LORD,Lord,6,montreal-notre-dame; saint-ours,2,1878,1881
+MAILLET,Maillet,6,drummondville; montreal-notre-dame,2,1835,1878
+MAJOR,Major,6,montreal-notre-dame; sault-au-recollet,2,1876,1878
+MCCARTHY,McCarthy,6,drummondville,1,1818,1835
+MCDONALD,McDonald,6,drummondville; montreal-notre-dame,2,1823,1878
+MEILLEUR,Meilleur,6,montreal-notre-dame; sault-au-recollet,2,1876,1878
+MULVENA,Mulvena,6,drummondville,1,1826,1829
+PIGEON,Pigeon,6,montreal-notre-dame; pointe-aux-trembles; riviere-des-prairies; sault-au-recollet,4,1788,1878
+POITRAS,Poitras,6,montreal-notre-dame; saint-ours; sault-au-recollet,3,1876,1881
+POTVIN,Potvin,6,montreal-notre-dame; saint-ours,2,1878,1881
+PRUD'HOMME,Prud'homme; Prud'Homme,6,montreal-notre-dame; sault-au-recollet,2,1876,1878
+READ,Read,6,drummondville,1,1824,1826
+RYAN,Ryan,6,drummondville; montreal-notre-dame,2,1828,1878
+TOURVILLE,Tourville,6,montreal-notre-dame; saint-ours,2,1878,1881
+ARPIN,Arpin,5,saint-ours,1,1881,1881
+AUBRY,Aubry,5,montreal-notre-dame; sault-au-recollet,2,1876,1878
+BEAUPRE,Beaupré,5,montreal-notre-dame,1,1878,1878
+BELIVEAU,Béliveau,5,drummondville; montreal-notre-dame,2,1835,1878
+BENARD,Bénard,5,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+BISSONNETTE,Bissonnette,5,montreal-notre-dame; saint-ours,2,1878,1881
+BOIVIN,Boivin,5,montreal-notre-dame; sault-au-recollet,2,1876,1878
+BOURGOIN,Bourgoin,5,drummondville; montreal-notre-dame,2,1835,1878
+BOURQUE,Bourque,5,montreal-notre-dame; saint-ours,2,1878,1881
+CHALIFOUX,Chalifoux,5,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+CHOUINARD,Chouinard,5,drummondville; montreal-notre-dame,2,1829,1878
+CUSSON,Cusson,5,montreal-notre-dame,1,1878,1878
+DESAUTELS,Desautels,5,montreal-notre-dame; saint-ours; sault-au-recollet,3,1876,1881
+DESJARDINS,Desjardins; DesJardins,5,montreal-notre-dame; sault-au-recollet,2,1876,1878
+DESROSIERS,Desrosiers,5,drummondville; nicolet,2,1727,1835
+DUQUETTE,Duquette,5,montreal-notre-dame,1,1878,1878
+DUROCHER,Durocher,5,drummondville; montreal-notre-dame; pointe-aux-trembles; saint-ours,4,1825,1881
+FELTON,Felton,5,drummondville,1,1824,1828
+FORTIN,Fortin,5,montreal-notre-dame; saint-ours; sault-au-recollet,3,1876,1881
+GREGOIRE,Grégoire,5,montreal-notre-dame; saint-ours,2,1878,1881
+GRIFFITH,Griffith,5,drummondville,1,1818,1829
+INCONNUE,Inconnue,5,montreal-notre-dame,1,1878,1878
+LA CROIX,La Croix,5,montreal-notre-dame,1,1878,1878
+LA RUE,La Rue,5,montreal-notre-dame,1,1878,1878
+LACOUTURE,Lacouture,5,saint-ours,1,1881,1881
+LAFOND,Lafond,5,drummondville; montreal-notre-dame,2,1828,1878
+LAGACE,Lagacé,5,drummondville; montreal-notre-dame,2,1826,1878
+LAMBERT,Lambert,5,drummondville; montreal-notre-dame; saint-ours,3,1835,1881
+LAPIERRE,Lapierre,5,montreal-notre-dame; saint-ours; sault-au-recollet,3,1876,1881
+LAVALLEE,Lavallée,5,pointe-aux-trembles; saint-ours,2,1876,1881
+LE ROUX,Le Roux,5,montreal-notre-dame,1,1878,1878
+LEGAULT DIT DES LAURIERS,Legault dit Des Lauriers; Légault dit Des Lauriers,5,montreal-notre-dame,1,1878,1878
+LEMAY DIT DELORME,Lemay dit Delorme,5,montreal-notre-dame; sault-au-recollet,2,1876,1878
+LORRAIN,Lorrain,5,montreal-notre-dame; riviere-des-prairies; sault-au-recollet,3,1788,1878
+MAILLE,Maillé,5,montreal-notre-dame; sault-au-recollet,2,1876,1878
+MAISONNEUVE,Maisonneuve,5,montreal-notre-dame; riviere-des-prairies,2,1788,1878
+MARCHAND,Marchand,5,montreal-notre-dame,1,1878,1878
+MELOCHE,Méloche; Meloche,5,montreal-notre-dame; sault-au-recollet,2,1876,1878
+MICHAUD,Michaud,5,montreal-notre-dame; sault-au-recollet,2,1876,1878
+MIRON,Miron,5,montreal-notre-dame; sault-au-recollet,2,1876,1878
+MUNRO,Munro,5,drummondville,1,1825,1835
+NORMANDIN,Normandin,5,montreal-notre-dame,1,1878,1878
+PAGE,Pagé,5,montreal-notre-dame; sault-au-recollet,2,1876,1878
+PAPILLON,Papillon,5,montreal-notre-dame; saint-ours,2,1878,1881
+PELLETIER,Pelletier,5,drummondville; montreal-notre-dame,2,1817,1878
+PELOQUIN,Peloquin; Péloquin,5,saint-ours,1,1881,1881
+POULIN,Poulin,5,montreal-notre-dame; riviere-des-prairies,2,1788,1878
+REEVES,Reeves,5,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+ROBIDA,Robida,5,nicolet,1,1722,1731
+SAINT-PIERRE,Saint-Pierre,5,montreal-notre-dame,1,1878,1878
+SANSOUCY,Sansoucy,5,saint-ours,1,1881,1881
+SHAARAN,Shaaran,5,drummondville,1,1826,1827
+STEVENS,Stevens,5,drummondville,1,1823,1827
+THERIEN,Thérien,5,montreal-notre-dame,1,1878,1878
+TRUDEAU,Trudeau,5,drummondville; montreal-notre-dame; saint-ours,3,1828,1881
+VAILLANCOURT,Vaillancourt,5,montreal-notre-dame,1,1878,1878
+VILLENEUVE,Villeneuve,5,montreal-notre-dame,1,1878,1878
+WALSH,Walsh,5,drummondville; montreal-notre-dame,2,1827,1878
+WILLIAMS,Williams,5,drummondville; montreal-notre-dame,2,1824,1878
+ANDERSON,Anderson,4,drummondville,1,1824,1829
+BASTIEN,Bastien,4,montreal-notre-dame; sault-au-recollet,2,1876,1878
+BAYARD,Bayard,4,montreal-notre-dame; sault-au-recollet,2,1876,1878
+BAZINET,Bazinet,4,montreal-notre-dame,1,1878,1878
+BELAND,Béland,4,montreal-notre-dame,1,1878,1878
+BERUBE,Bérubé,4,drummondville; montreal-notre-dame,2,1835,1878
+BISSON,Bisson,4,montreal-notre-dame,1,1878,1878
+BOISSEAU,Boisseau,4,montreal-notre-dame; saint-ours,2,1878,1881
+BONIER,Bonier,4,saint-ours,1,1881,1881
+BONIN,Bonin,4,montreal-notre-dame,1,1878,1878
+BOURGEOIS,Bourgeois,4,montreal-notre-dame; saint-ours,2,1878,1881
+BOUTHILLIER,Bouthillier,4,montreal-notre-dame,1,1878,1878
+BRETON,Breton,4,montreal-notre-dame; nicolet,2,1718,1878
+BRIERE,Brière,4,montreal-notre-dame,1,1878,1878
+BURNS,Burns,4,drummondville,1,1824,1829
+CARLISLE,Carlisle,4,drummondville,1,1827,1835
+CARPENTIER,Carpentier,4,montreal-notre-dame,1,1878,1878
+CARRIERE,Carrière,4,montreal-notre-dame,1,1878,1878
+CARTHY,Carthy,4,drummondville,1,1823,1828
+CASTONGUAY,Castonguay,4,montreal-notre-dame,1,1878,1878
+CHAPUT,Chaput,4,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+CHARLEBOIS,Charlebois,4,montreal-notre-dame,1,1878,1878
+CHARPENTIER,Charpentier,4,montreal-notre-dame; sault-au-recollet,2,1876,1878
+CHOQUETTE,Choquette,4,montreal-notre-dame,1,1878,1878
+CLARKE,Clarke,4,drummondville,1,1819,1827
+CONSTANTINEAU,Constantineau,4,montreal-notre-dame; sault-au-recollet,2,1876,1878
+CORBEILLE,Corbeille,4,montreal-notre-dame; riviere-des-prairies,2,1788,1878
+DALY,Daly,4,drummondville; saint-ours,2,1828,1881
+DES CHENES,Des Chênes,4,montreal-notre-dame,1,1878,1878
+DES LAURIERS,Des Lauriers,4,montreal-notre-dame,1,1878,1878
+DORVAL,Dorval,4,montreal-notre-dame,1,1878,1878
+DUCHARME,Ducharme,4,montreal-notre-dame; saint-ours,2,1878,1881
+DUFORT,Dufort,4,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+DUMAS,Dumas,4,montreal-notre-dame; nicolet,2,1738,1878
+FILION,Filion,4,montreal-notre-dame,1,1878,1878
+FORD,Ford,4,drummondville,1,1829,1835
+GADELLI,Gadelli,4,drummondville,1,1821,1835
+GARIEPY,Gariépy,4,montreal-notre-dame,1,1878,1878
+GAUDRY,Gaudry,4,montreal-notre-dame; pointe-aux-trembles; sault-au-recollet,3,1876,1878
+GERARD,Gérard,4,drummondville; montreal-notre-dame,2,1825,1878
+GIROUARD,Girouard,4,montreal-notre-dame; saint-ours,2,1878,1881
+GREEN,Green,4,montreal-notre-dame; sault-au-recollet,2,1876,1878
+HANDLY,Handly,4,drummondville,1,1827,1829
+HARPIN,Harpin,4,saint-ours,1,1881,1881
+HARVEY,Harvey,4,drummondville,1,1821,1829
+JOHNSON,Johnson,4,drummondville; montreal-notre-dame,2,1826,1878
+JOHNSTON,Johnston,4,drummondville,1,1817,1835
+JONES,Jones,4,drummondville,1,1827,1835
+JOUTRAS,Joutras,4,nicolet,1,1734,1739
+LA GARDE,La Garde,4,montreal-notre-dame,1,1878,1878
+LA POINTE,La Pointe,4,montreal-notre-dame,1,1878,1878
+LA RIVIERE,La Rivière,4,montreal-notre-dame,1,1878,1878
+LA ROSE,La Rose,4,montreal-notre-dame,1,1878,1878
+LACOMBE,Lacombe,4,pointe-aux-trembles; sault-au-recollet,2,1876,1876
+LAMARCHE,Lamarche,4,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+LAMONTAGNE,Lamontagne,4,drummondville; montreal-notre-dame,2,1829,1878
+LANDRY,Landry,4,drummondville; montreal-notre-dame; pointe-aux-trembles,3,1828,1878
+LAPOINTE,Lapointe,4,drummondville; riviere-des-prairies; sault-au-recollet,3,1788,1876
+LARIVIERE,Larivière,4,saint-ours; sault-au-recollet,2,1876,1881
+MALBOEUF,Malboeuf,4,nicolet,1,1733,1737
+MANSEAU,Manseau,4,drummondville; nicolet,2,1731,1835
+MCCABE,McCabe,4,drummondville,1,1827,1829
+MCCAFFERY,McCaffery; Mccaffery,4,drummondville,1,1825,1828
+MCCAFFRY,McCaffry,4,drummondville,1,1822,1835
+MONGEON,Mongeon,4,pointe-aux-trembles; saint-ours,2,1876,1881
+PICHE,Piché,4,montreal-notre-dame; sault-au-recollet,2,1876,1878
+PROULX,Proulx,4,montreal-notre-dame; nicolet; saint-ours,3,1735,1881
+ROCHON,Rochon,4,montreal-notre-dame,1,1878,1878
+ROLLAND,Rolland,4,montreal-notre-dame,1,1878,1878
+RONDEAU,Rondeau,4,montreal-notre-dame; nicolet,2,1724,1878
+SAINT-JEAN,Saint-Jean,4,montreal-notre-dame,1,1878,1878
+SAMSON,Samson,4,drummondville,1,1827,1829
+SAUVAGEAU,Sauvageau,4,drummondville; montreal-notre-dame,2,1826,1878
+SAVINA,Savina,4,drummondville,1,1821,1828
+SCOTT,Scott,4,drummondville; montreal-notre-dame,2,1826,1878
+SENECAL,Sénécal,4,montreal-notre-dame,1,1878,1878
+SULLIVAN,Sullivan,4,drummondville,1,1821,1835
+TASSE,Tassé,4,sault-au-recollet,1,1876,1876
+THIBAULT,Thibault,4,montreal-notre-dame,1,1878,1878
+TURGEON,Turgeon,4,montreal-notre-dame,1,1878,1878
+VANIER,Vanier,4,montreal-notre-dame; sault-au-recollet,2,1876,1878
+VANNIER,Vannier,4,montreal-notre-dame; sault-au-recollet,2,1876,1878
+VINET,Vinet,4,montreal-notre-dame; sault-au-recollet,2,1876,1878
+WEBBER,Webber,4,drummondville,1,1823,1827
+ANGERS,Angers,3,montreal-notre-dame; saint-ours,2,1878,1881
+AUBIN,Aubin,3,montreal-notre-dame,1,1878,1878
+BARON,Baron,3,montreal-notre-dame; nicolet,2,1725,1878
+BEAUBIEN,Beaubien,3,nicolet,1,1722,1739
+BEAUCHAMPS,Beauchamps,3,riviere-des-prairies; sault-au-recollet,2,1788,1876
+BEAULIEU,Beaulieu,3,drummondville; montreal-notre-dame; saint-ours,3,1835,1881
+BEAUME,Beaume,3,drummondville,1,1827,1829
+BEDARD,Bédard,3,montreal-notre-dame,1,1878,1878
+BELAIR,Bélair,3,montreal-notre-dame,1,1878,1878
+BERTHIAUME,Berthiaume,3,montreal-notre-dame,1,1878,1878
+BIGRAS,Bigras,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+BLENIER DIT LARRY,Blénier dit Larry,3,sault-au-recollet,1,1876,1876
+BLONDIN,Blondin,3,montreal-notre-dame,1,1878,1878
+BOIVERT,Boivert,3,drummondville,1,1828,1829
+BOLEY,Boley,3,drummondville,1,1835,1835
+BOURGOUIN,Bourgouin,3,drummondville; montreal-notre-dame,2,1835,1878
+BOURRET,Bourret,3,montreal-notre-dame; saint-ours; sault-au-recollet,3,1876,1881
+BRADY,Brady,3,drummondville,1,1829,1835
+BRIEN DIT DESROCHERS,Brien dit Desrochers,3,pointe-aux-trembles,1,1876,1876
+BRILLON DITE LAPIERRE,Brillon dite Lapierre,3,sault-au-recollet,1,1876,1876
+BRISSON,Brisson,3,montreal-notre-dame; nicolet,2,1727,1878
+BUREAU,Bureau,3,montreal-notre-dame,1,1878,1878
+CAMPBELL,Campbell,3,drummondville; pointe-aux-trembles,2,1821,1876
+CARBEIL,Carbeil,3,sault-au-recollet,1,1876,1876
+CARMEL,Carmel,3,drummondville; montreal-notre-dame,2,1824,1878
+CHAPLEAU,Chapleau,3,montreal-notre-dame,1,1878,1878
+CHATEL,Châtel; Chatel,3,montreal-notre-dame,1,1878,1878
+COLLETTE,Collette,3,drummondville; montreal-notre-dame,2,1827,1878
+COMEAU,Comeau,3,saint-ours,1,1881,1881
+COMTE,Comte,3,montreal-notre-dame,1,1878,1878
+CONNELY,Connely,3,drummondville,1,1826,1826
+COURVILLE,Courville,3,montreal-notre-dame; nicolet; pointe-aux-trembles,3,1740,1878
+CREVIER,Crevier,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+CYR,Cyr,3,drummondville; sault-au-recollet,2,1835,1876
+DELISLE,Delisle,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+DEMANGE,Demange,3,drummondville,1,1818,1822
+DEROUIN,Derouin,3,montreal-notre-dame,1,1878,1878
+DES MARAIS,Des Marais,3,montreal-notre-dame,1,1878,1878
+DES ROCHES,Des Roches,3,montreal-notre-dame,1,1878,1878
+DES ROSIERS,Des Rosiers,3,montreal-notre-dame,1,1878,1878
+DESCHAMPS,Deschamps,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+DESMARAIS,Desmarais,3,montreal-notre-dame,1,1878,1878
+DESROCHER,Desrocher,3,drummondville,1,1824,1827
+DION,Dion,3,montreal-notre-dame,1,1878,1878
+DIONNE,Dionne,3,montreal-notre-dame; saint-ours,2,1878,1881
+DROLET,Drolet,3,montreal-notre-dame,1,1878,1878
+DUBE,Dubé,3,drummondville; montreal-notre-dame,2,1835,1878
+DUBEAU,Dubeau,3,drummondville; montreal-notre-dame,2,1818,1878
+DUGUAY,Duguay,3,nicolet,1,1735,1738
+DUNDEN,Dunden,3,drummondville,1,1828,1829
+DUVERNAY,Duvernay,3,nicolet,1,1732,1740
+EVERITT,Everitt,3,drummondville,1,1826,1826
+FALKNER,Falkner,3,pointe-aux-trembles; sault-au-recollet,2,1876,1876
+FAUTEUX,Fauteux,3,montreal-notre-dame,1,1878,1878
+FILIATRAULT,Filiatrault,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+GAFFNEY,Gaffney,3,drummondville,1,1827,1827
+GAGNE,Gagné,3,montreal-notre-dame,1,1878,1878
+GALIPEAU,Galipeau,3,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+GIGUERE,Giguère,3,montreal-notre-dame; saint-ours,2,1878,1881
+GIROIARD,Giroiard,3,saint-ours,1,1881,1881
+GRAMMONT,Grammont,3,drummondville,1,1826,1835
+GRATTON,Gratton,3,montreal-notre-dame,1,1878,1878
+GROULX,Groulx,3,montreal-notre-dame,1,1878,1878
+GUERTIN,Guertin,3,nicolet; saint-ours,2,1734,1881
+GUILLON,Guillon,3,nicolet,1,1721,1727
+GUIMONT,Guimont,3,drummondville; montreal-notre-dame,2,1829,1878
+HENRY,Henry,3,drummondville,1,1825,1829
+HOGUE,Hogue,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+JEANNOTTE,Jeannotte,3,pointe-aux-trembles,1,1876,1876
+JOBIN,Jobin,3,montreal-notre-dame,1,1878,1878
+JUDD,Judd,3,drummondville,1,1826,1828
+LA BRECQUE,La Brecque,3,montreal-notre-dame,1,1878,1878
+LA FORCE,La Force,3,montreal-notre-dame,1,1878,1878
+LA MONTAGNE,La Montagne,3,montreal-notre-dame,1,1878,1878
+LAFONT,Lafont,3,drummondville,1,1825,1826
+LAFRAME,Laframe,3,nicolet; pointe-aux-trembles,2,1733,1876
+LALONDE,Lalonde,3,montreal-notre-dame,1,1878,1878
+LAMPERON,Lamperon,3,drummondville,1,1828,1829
+LAURIER,Laurier,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+LAURIN,Laurin,3,montreal-notre-dame,1,1878,1878
+LAWLESS,Lawless,3,drummondville,1,1827,1835
+LE CAVALIER,Le Cavalier,3,montreal-notre-dame,1,1878,1878
+LE CLERC,Le Clerc,3,montreal-notre-dame,1,1878,1878
+LE MIRE DIT MARSOLAIS,Le Mire dit Marsolais,3,montreal-notre-dame,1,1878,1878
+LEBLANC,Leblanc,3,montreal-notre-dame; nicolet; sault-au-recollet,3,1735,1878
+LEMAY DITE DELORME,Lemay dite Delorme,3,sault-au-recollet,1,1876,1876
+LEMIEUX,Lemieux,3,montreal-notre-dame,1,1878,1878
+LEPINE,Lépine; Lepine,3,drummondville; montreal-notre-dame,2,1828,1878
+LESPERANCE,Lesperance; Lespérance,3,nicolet; saint-ours,2,1737,1881
+LIMOGES,Limoges,3,sault-au-recollet,1,1876,1876
+LUSIGNAN,Lusignan,3,montreal-notre-dame; saint-ours,2,1878,1881
+MAHAN,Mahan,3,drummondville; montreal-notre-dame,2,1820,1878
+MAILLOUX,Mailloux,3,montreal-notre-dame,1,1878,1878
+MALBEUF,Malbeuf,3,nicolet,1,1731,1740
+MASSON,Masson,3,montreal-notre-dame,1,1878,1878
+MATTE,Matte,3,montreal-notre-dame; nicolet,2,1731,1878
+MCADAMS,McAdams,3,drummondville,1,1828,1835
+MCCLEARY,McCleary,3,drummondville,1,1828,1829
+MCCLURE,McClure,3,drummondville,1,1822,1825
+MCFARLANE,McFarlane,3,drummondville,1,1827,1829
+MCGUIRE,McGuire; Mcguire,3,drummondville,1,1825,1835
+MCMAHON,McMahon,3,drummondville,1,1822,1829
+MECARTHY,Mécarthy,3,drummondville,1,1827,1827
+MIGNAULT,Mignault,3,montreal-notre-dame,1,1878,1878
+MILLET,Millet,3,montreal-notre-dame; saint-ours,2,1878,1881
+MOISAN,Moisan,3,drummondville; montreal-notre-dame,2,1835,1878
+MONNETTE,Monnette,3,montreal-notre-dame,1,1878,1878
+MOOTZ,Mootz,3,drummondville,1,1829,1835
+MORETTE,Morette,3,pointe-aux-trembles,1,1876,1876
+MYETTE,Myette,3,montreal-notre-dame,1,1878,1878
+OUELLETTE,Ouellette,3,drummondville; montreal-notre-dame,2,1817,1878
+PAILLE,Paillé; Paille,3,drummondville,1,1828,1829
+PAINCHAUD,Painchaud,3,drummondville; sault-au-recollet,2,1835,1876
+PAPINEAU,Papineau,3,montreal-notre-dame,1,1878,1878
+PAPINEAU DIT MONTIGNY,Papineau dit Montigny,3,sault-au-recollet,1,1876,1876
+PAQUIN,Paquin,3,montreal-notre-dame; saint-ours,2,1878,1881
+PARNELL,Parnell,3,drummondville,1,1822,1828
+PATTENAUDE,Pattenaude,3,montreal-notre-dame,1,1878,1878
+PELTIER,Peltier,3,montreal-notre-dame,1,1878,1878
+PESANT DIT SANS-CARTIER,Pesant dit Sans-cartier; Pesant dit Sans-Cartier,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+PETIT DIT LA LUMIERE,Petit dit La Lumière,3,montreal-notre-dame,1,1878,1878
+PHANEUF,Phaneuf,3,montreal-notre-dame; saint-ours,2,1878,1881
+PILON,Pilon,3,montreal-notre-dame,1,1878,1878
+PROCHON,Prochon,3,montreal-notre-dame,1,1878,1878
+RACAN DIT BASTIEN,Racan dit Bastien,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+RACETTE,Racette,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+RACICOT,Racicot,3,montreal-notre-dame,1,1878,1878
+RAIMOND,Raimond,3,drummondville,1,1826,1829
+RIFF,Riff,3,drummondville,1,1822,1826
+RITCHIE,Ritchie,3,drummondville,1,1823,1829
+RIVARD,Rivard,3,drummondville,1,1835,1835
+ROGER,Roger,3,sault-au-recollet,1,1876,1876
+SAINT-AUBIN,Saint-Aubin,3,montreal-notre-dame,1,1878,1878
+SAUVE,Sauvé,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+SIGOUIN,Sigouin,3,montreal-notre-dame,1,1878,1878
+STEPHENS,Stephens,3,drummondville,1,1821,1828
+STEWART,Stewart,3,drummondville,1,1827,1829
+SUINAS,Suinas,3,drummondville,1,1826,1826
+TAILLEFER,Taillefer,3,montreal-notre-dame; riviere-des-prairies; sault-au-recollet,3,1788,1878
+TOOMAN,Tooman,3,drummondville,1,1826,1826
+TRAVERS,Travers,3,drummondville,1,1820,1826
+TURCOT,Turcot,3,montreal-notre-dame; sault-au-recollet,2,1876,1878
+VEZINA,Vézina,3,montreal-notre-dame,1,1878,1878
+VINCENT,Vincent,3,drummondville; montreal-notre-dame,2,1829,1878
+ADAM,Adam,2,montreal-notre-dame,1,1878,1878
+ANDRE,André,2,montreal-notre-dame,1,1878,1878
+ARMEAU,Armeau,2,montreal-notre-dame,1,1878,1878
+ARSENEAULT,Arseneault,2,saint-ours,1,1881,1881
+AUBE,Aubé,2,montreal-notre-dame,1,1878,1878
+AUBERTIN,Aubertin,2,montreal-notre-dame,1,1878,1878
+BAILLARGEON,Baillargeon,2,drummondville; montreal-notre-dame,2,1835,1878
+BAUTRON DIT MAJOR,Bautron dit Major,2,sault-au-recollet,1,1876,1876
+BAZIN,Bazin,2,saint-ours,1,1881,1881
+BEAUDIN,Beaudin,2,montreal-notre-dame,1,1878,1878
+BEAUDREAULT,Beaudreault,2,sault-au-recollet,1,1876,1876
+BEAUVAIS,Beauvais,2,montreal-notre-dame,1,1878,1878
+BENOIST,Benoist,2,nicolet,1,1733,1735
+BERARD,Bérard,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+BERGEVIN,Bergevin,2,montreal-notre-dame,1,1878,1878
+BERTHELET,Berthelet,2,montreal-notre-dame,1,1878,1878
+BIENVENU,Bienvenu,2,riviere-des-prairies; saint-ours,2,1788,1881
+BINETTE,Binette,2,montreal-notre-dame,1,1878,1878
+BIRON,Biron,2,drummondville,1,1829,1829
+BLANCHET,Blanchet,2,drummondville; montreal-notre-dame,2,1829,1878
+BLOT,Blot,2,riviere-des-prairies,1,1788,1788
+BOIS-VERT,Bois-Vert,2,montreal-notre-dame,1,1878,1878
+BONER,Boner,2,drummondville,1,1825,1829
+BONNEVAL,Bonneval,2,drummondville,1,1829,1829
+BONNIER,Bonnier,2,saint-ours,1,1881,1881
+BOUCHARD,Bouchard,2,montreal-notre-dame,1,1878,1878
+BOUDRIAN DIT LABONTE,Boudrian dit Labonté,2,drummondville,1,1828,1829
+BOUGIE,Bougie,2,sault-au-recollet,1,1876,1876
+BOURASSA,Bourassa,2,montreal-notre-dame; saint-ours,2,1878,1881
+BOURGUIGNON,Bourguignon,2,montreal-notre-dame; nicolet,2,1731,1878
+BOUVIER,Bouvier,2,saint-ours,1,1881,1881
+BRABANT,Brabant,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+BRASSARD,Brassard,2,drummondville; montreal-notre-dame,2,1825,1878
+BRAULT,Brault,2,montreal-notre-dame,1,1878,1878
+BRAULT DIT POMINVILLE,Brault dit Pominville,2,montreal-notre-dame,1,1878,1878
+BRAZIL,Brazil,2,drummondville,1,1828,1828
+BRICOT DIT LAMARCHE,Bricot dit Lamarche,2,sault-au-recollet,1,1876,1876
+BRIEN,Brien,2,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+BRIEN DITE DESROCHERS,Brien dite Desrochers,2,pointe-aux-trembles,1,1876,1876
+BRISE-BOIS,Brise-Bois,2,montreal-notre-dame,1,1878,1878
+BRUNEAU,Bruneau,2,montreal-notre-dame,1,1878,1878
+BRUNET DITE BELHUMEUR,Brunet dite Belhumeur,2,sault-au-recollet,1,1876,1876
+BRUYER DIT LAVIOLETTE,Bruyer dit Laviolette,2,riviere-des-prairies,1,1788,1788
+BURNIER,Burnier,2,montreal-notre-dame,1,1878,1878
+BYRON,Byron,2,drummondville,1,1826,1826
+CADOTTE,Cadotte,2,montreal-notre-dame,1,1878,1878
+CARDIN,Cardin,2,nicolet; saint-ours,2,1739,1881
+CARDINAL,Cardinal,2,montreal-notre-dame; nicolet,2,1733,1878
+CARROLL,Carroll,2,drummondville,1,1828,1835
+CARTY,Carty,2,drummondville,1,1821,1822
+CASSANT,Cassant,2,montreal-notre-dame,1,1878,1878
+CAYA,Caya,2,drummondville; montreal-notre-dame,2,1821,1878
+CEDILOT DIT MONTREUIL,Cédilot dit Montreuil,2,montreal-notre-dame,1,1878,1878
+CERAT,Cérat,2,montreal-notre-dame,1,1878,1878
+CHAGNON,Chagnon,2,montreal-notre-dame,1,1878,1878
+CHAPMAN,Chapman,2,drummondville,1,1817,1827
+CHARRETIER,Charretier,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+CHARRON,Charron,2,montreal-notre-dame; saint-ours,2,1878,1881
+CHASSE,Chassé,2,drummondville; montreal-notre-dame,2,1829,1878
+CHEVAUDIER DIT LEPINE,Chevaudier dit Lépine,2,riviere-des-prairies,1,1788,1788
+CINQ-MARS,Cinq-Mars,2,montreal-notre-dame,1,1878,1878
+CLAVEL,Clavel,2,montreal-notre-dame,1,1878,1878
+CLYNE,Clyne,2,drummondville,1,1818,1826
+CODERRE,Coderre,2,montreal-notre-dame; saint-ours,2,1878,1881
+COGHLAN,Coghlan,2,drummondville; montreal-notre-dame,2,1821,1878
+COLETTE,Colette,2,drummondville; saint-ours,2,1828,1881
+COLLE,Colle,2,drummondville,1,1824,1825
+COLLERETTE,Collerette,2,sault-au-recollet,1,1876,1876
+COLLERETTE DIT BOURGUIGNON,Collerette dit Bourguignon,2,sault-au-recollet,1,1876,1876
+CONNELLY,Connelly,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+CONTANT,Contant,2,montreal-notre-dame,1,1878,1878
+CONTENT,Content,2,montreal-notre-dame,1,1878,1878
+COOK,Cook,2,drummondville,1,1819,1824
+CORBIN,Corbin,2,montreal-notre-dame; nicolet,2,1738,1878
+CORRIGAN,Corrigan,2,drummondville,1,1827,1828
+COTRET,Cotret,2,nicolet,1,1732,1732
+COTTE,Cotte; Cotté,2,drummondville; pointe-aux-trembles,2,1827,1876
+COTTENET,Cottenet,2,nicolet,1,1724,1731
+COTTENOIRE,Cottenoire,2,nicolet,1,1731,1733
+COTTET,Cottet,2,nicolet,1,1732,1740
+COUGHLAN,Coughlan,2,drummondville,1,1826,1827
+COULOMBE,Coulombe,2,montreal-notre-dame,1,1878,1878
+COURVAL,Courval,2,riviere-des-prairies; sault-au-recollet,2,1788,1876
+COUSINEAU,Cousineau,2,montreal-notre-dame,1,1878,1878
+COUTANT,Coutant,2,riviere-des-prairies,1,1788,1788
+COUTURE,Couture,2,montreal-notre-dame,1,1878,1878
+CUILLERIER?,Cuillerier?,2,nicolet,1,1729,1729
+CURRAN,Curran,2,drummondville,1,1828,1829
+D'ARAGON DIT LA FRANCE,d'Aragon dit La France,2,montreal-notre-dame,1,1878,1878
+DAIGLE,Daigle,2,saint-ours,1,1881,1881
+DAIGNAULT,Daignault,2,montreal-notre-dame,1,1878,1878
+DANIAU,Daniau,2,nicolet,1,1724,1725
+DANIELS,Daniels,2,drummondville,1,1827,1827
+DANSEREAU,Dansereau,2,montreal-notre-dame; saint-ours,2,1878,1881
+DAZE,Dazé,2,montreal-notre-dame,1,1878,1878
+DE LA DURANTAYE,de la Durantaye,2,montreal-notre-dame,1,1878,1878
+DE LA ROCHETTE,de la Rochette,2,montreal-notre-dame,1,1878,1878
+DE REPENTIGNY,De Repentigny,2,montreal-notre-dame,1,1878,1878
+DECELLE,Decelle,2,drummondville; montreal-notre-dame,2,1826,1878
+DECELLES,Decelles,2,drummondville; saint-ours,2,1829,1881
+DEFOSSE,Defossé,2,nicolet,1,1734,1738
+DEGUIRE,Deguire,2,montreal-notre-dame,1,1878,1878
+DEGUIRE DIT LA ROSE,Deguire dit La Rose,2,montreal-notre-dame,1,1878,1878
+DELORME,Delorme,2,montreal-notre-dame,1,1878,1878
+DES PATIS,Des Patis,2,montreal-notre-dame,1,1878,1878
+DES ROCHERS,Des Rochers,2,montreal-notre-dame,1,1878,1878
+DESCOTEAUX,Descoteaux; Descôteaux,2,drummondville; sault-au-recollet,2,1826,1876
+DESEVE,Desève; Déseve,2,montreal-notre-dame,1,1878,1878
+DEY,Dey,2,drummondville,1,1824,1824
+DOIN,Doin,2,montreal-notre-dame,1,1878,1878
+DORAIS,Dorais,2,montreal-notre-dame,1,1878,1878
+DORE,Doré,2,montreal-notre-dame,1,1878,1878
+DORION,Dorion,2,drummondville; saint-ours,2,1825,1881
+DOYING,Doying,2,drummondville,1,1828,1828
+DRAPEAU,Drapeau,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+DU PUIS,Du Puis,2,montreal-notre-dame,1,1878,1878
+DUBREUIL,Dubreuil,2,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+DUBUC,Dubuc,2,montreal-notre-dame,1,1878,1878
+DUCHESNEAU,Duchesneau,2,montreal-notre-dame,1,1878,1878
+DUCKETT,Duckett,2,montreal-notre-dame,1,1878,1878
+DUCLOS,Duclos,2,montreal-notre-dame,1,1878,1878
+DUFAUT DIT LAMARCHE,Dufaut dit Lamarche,2,nicolet,1,1734,1734
+DUFOUR,Dufour,2,montreal-notre-dame,1,1878,1878
+DUHEME,Duhème,2,drummondville,1,1826,1835
+DULLENBACKER,Dullenbacker,2,drummondville,1,1835,1835
+DUNDON,Dundon,2,drummondville,1,1829,1829
+DUNDUN,Dundun,2,drummondville,1,1824,1824
+DUPLAIN DIT SAINT JEAN,Duplain dit Saint Jean,2,sault-au-recollet,1,1876,1876
+DURAND,Durand,2,montreal-notre-dame,1,1878,1878
+DUSSAULT,Dussault,2,montreal-notre-dame,1,1878,1878
+EAST,East,2,drummondville,1,1828,1828
+ELWES,Elwes,2,montreal-notre-dame,1,1878,1878
+EMERY,Emery,2,drummondville; saint-ours,2,1835,1881
+FAFARD,Fafard,2,montreal-notre-dame,1,1878,1878
+FAHY,Fahy,2,drummondville,1,1824,1826
+FAILLE,Faillé,2,drummondville,1,1828,1828
+FERRIEN,Ferrien,2,nicolet,1,1729,1729
+FISSIAULT DIT LARAMEE,Fissiault dit Laramée,2,montreal-notre-dame,1,1878,1878
+FITZPATRICK,Fitzpatrick,2,drummondville; sault-au-recollet,2,1827,1876
+FLOIRANT,Floirant,2,montreal-notre-dame,1,1878,1878
+FOREST,Forest,2,drummondville; pointe-aux-trembles,2,1835,1876
+FOX,Fox,2,drummondville,1,1826,1828
+FOY,Foy,2,drummondville,1,1835,1835
+FRANKLIN,Franklin,2,drummondville,1,1824,1827
+GAMACHE,Gamache,2,montreal-notre-dame,1,1878,1878
+GARCEAU,Garceau,2,montreal-notre-dame,1,1878,1878
+GAREAU,Gareau,2,montreal-notre-dame,1,1878,1878
+GASCON,Gascon,2,montreal-notre-dame,1,1878,1878
+GAUDETTE,Gaudette,2,montreal-notre-dame; saint-ours,2,1878,1881
+GAUVREAU,Gauvreau,2,montreal-notre-dame,1,1878,1878
+GAY,Gay,2,montreal-notre-dame,1,1878,1878
+GILBERT,Gilbert,2,drummondville,1,1826,1828
+GODBOUT,Godbout,2,montreal-notre-dame; saint-ours,2,1878,1881
+GONEAU,Goneau,2,montreal-notre-dame,1,1878,1878
+GOUGEON,Gougeon,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+GOUIN,Gouin,2,montreal-notre-dame; saint-ours,2,1878,1881
+GOULETTE,Goulette,2,saint-ours,1,1881,1881
+GOYETTE,Goyette,2,montreal-notre-dame,1,1878,1878
+GRANGER,Granger,2,montreal-notre-dame,1,1878,1878
+GRATON,Graton,2,montreal-notre-dame,1,1878,1878
+GUENETTE,Guénette,2,montreal-notre-dame,1,1878,1878
+GUERIN,Guérin,2,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+GUY,Guy,2,drummondville; montreal-notre-dame,2,1835,1878
+HAMELIN,Hamelin,2,drummondville; montreal-notre-dame,2,1824,1878
+HARBOUR,Harbour,2,montreal-notre-dame; nicolet,2,1723,1878
+HENAULT,Henault; Hénault,2,montreal-notre-dame,1,1878,1878
+HETU,Hétu,2,montreal-notre-dame,1,1878,1878
+HICKS,Hicks,2,drummondville,1,1829,1835
+HOTTE,Hotte,2,montreal-notre-dame,1,1878,1878
+HURTUBISE,Hurtubise,2,montreal-notre-dame,1,1878,1878
+INCONNU,Inconnu,2,montreal-notre-dame,1,1878,1878
+JACK,Jack,2,drummondville,1,1826,1828
+JACOTEL,Jacotel,2,montreal-notre-dame,1,1878,1878
+JACQUES,Jacques,2,drummondville; saint-ours,2,1825,1881
+JARRY,Jarry,2,pointe-aux-trembles; sault-au-recollet,2,1876,1876
+JARVIS,Jarvis,2,drummondville,1,1828,1828
+JOLI-CŒUR,Joli-Cœur,2,montreal-notre-dame,1,1878,1878
+JORDAN,Jordan,2,montreal-notre-dame,1,1878,1878
+JOUBERT,Joubert,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+JOURDAIN,Jourdain,2,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+JOUTEL,Joutel,2,nicolet,1,1740,1740
+JULIEN,Julien,2,montreal-notre-dame,1,1878,1878
+JUNEAU,Juneau,2,montreal-notre-dame,1,1878,1878
+JUTRA,Jutra,2,nicolet,1,1721,1724
+JUTRAS,Jutras,2,montreal-notre-dame; nicolet,2,1722,1878
+L'ALLONGE DIT GASCON,L'Allongé dit Gascon,2,montreal-notre-dame,1,1878,1878
+LA BERGE,La Berge,2,montreal-notre-dame,1,1878,1878
+LA CHAPELLE,La Chapelle,2,montreal-notre-dame,1,1878,1878
+LA FLEUR,La Fleur,2,montreal-notre-dame,1,1878,1878
+LA PIERRE,La Pierre,2,montreal-notre-dame,1,1878,1878
+LA ROCHE,La Roche,2,montreal-notre-dame,1,1878,1878
+LA ROCQUE,La Rocque,2,montreal-notre-dame,1,1878,1878
+LA VIGNE,La Vigne,2,montreal-notre-dame,1,1878,1878
+LA VIOLETTE,La Violette,2,montreal-notre-dame,1,1878,1878
+LABOSSIERE,Labossière,2,saint-ours,1,1881,1881
+LACHAINE,Lachaine; Lachaîne,2,riviere-des-prairies,1,1788,1788
+LACHARITE,Lacharité,2,drummondville; nicolet,2,1739,1828
+LACROIX,Lacroix,2,montreal-notre-dame,1,1878,1878
+LAFRANCE,Lafrance,2,nicolet; sault-au-recollet,2,1734,1876
+LAMOTHE,Lamothe,2,saint-ours,1,1881,1881
+LAMUSIQUE,Lamusique,2,drummondville,1,1825,1827
+LAMY,Lamy,2,montreal-notre-dame; nicolet,2,1740,1878
+LANCTOT,Lanctot,2,montreal-notre-dame,1,1878,1878
+LANGEVIN,Langevin,2,saint-ours,1,1881,1881
+LAPRON DIT LACHARITE,Lapron dit Lacharité,2,nicolet,1,1720,1720
+LARIN DIT FILIATRAULT,Larin dit Filiatrault,2,montreal-notre-dame,1,1878,1878
+LARIVE,Larivé,2,montreal-notre-dame; riviere-des-prairies,2,1788,1878
+LAROCHELLE,Larochelle,2,saint-ours,1,1881,1881
+LARUE,Larue,2,saint-ours,1,1881,1881
+LAURENCE,Laurence,2,montreal-notre-dame,1,1878,1878
+LAUZERITE,Lauzerité,2,nicolet,1,1740,1740
+LAVIOLETTE,Laviolette,2,saint-ours; sault-au-recollet,2,1876,1881
+LE BEUF DIT LA FLAMME,Le Beuf dit La Flamme,2,montreal-notre-dame,1,1878,1878
+LE DOUX,Le Doux,2,montreal-notre-dame,1,1878,1878
+LE FRANCOIS,Le François,2,montreal-notre-dame,1,1878,1878
+LE MAY,Le May,2,montreal-notre-dame,1,1878,1878
+LE MAY DIT DELORME,Le May dit Delorme,2,montreal-notre-dame,1,1878,1878
+LE NOIR DIT ROLLAND,Le Noir dit Rolland,2,montreal-notre-dame,1,1878,1878
+LE VERT,Le Vert,2,montreal-notre-dame,1,1878,1878
+LEBŒUF,Lebœuf,2,montreal-notre-dame; saint-ours,2,1878,1881
+LECLAIRE,LeClaire; Leclaire,2,montreal-notre-dame; saint-ours,2,1878,1881
+LECOURS,Lecours,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+LEGRIS DIT LEPINE,Legris dit Lépine,2,drummondville,1,1835,1835
+LEGRIS DITE LEPINE,Legris dite Lépine,2,drummondville,1,1835,1835
+LEINBERG,Leinberg,2,drummondville,1,1820,1825
+LEITH,Leith,2,montreal-notre-dame,1,1878,1878
+LEMAITRE,Lemaitre; Lemaître,2,nicolet,1,1735,1738
+LENOIR DIT ROLLAND,Lenoir dit Rolland,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+LEROUX,Leroux,2,drummondville,1,1827,1829
+LETENDRE,Létendre,2,saint-ours,1,1881,1881
+LICKINGER,Lickinger,2,drummondville,1,1825,1825
+LOISEAU,Loiseau,2,montreal-notre-dame,1,1878,1878
+LOISEL,Loisel,2,montreal-notre-dame,1,1878,1878
+LONG,Long,2,montreal-notre-dame,1,1878,1878
+LONGPRE,Longpré,2,pointe-aux-trembles; sault-au-recollet,2,1876,1876
+LONGTIN,Longtin,2,montreal-notre-dame,1,1878,1878
+LORTIE,Lortie,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+LOYER,Loyer,2,montreal-notre-dame,1,1878,1878
+LOZON,Lozon,2,riviere-des-prairies,1,1788,1788
+LUCAS,Lucas,2,montreal-notre-dame,1,1878,1878
+LYNCH,Lynch,2,drummondville; montreal-notre-dame,2,1829,1878
+MAHER,Maher,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+MAHEU,Maheu,2,montreal-notre-dame; saint-ours,2,1878,1881
+MALLETTE,Mallette,2,montreal-notre-dame,1,1878,1878
+MALO,Malo,2,montreal-notre-dame,1,1878,1878
+MARCEL,Marcel,2,montreal-notre-dame,1,1878,1878
+MARCIL,Marcil,2,montreal-notre-dame,1,1878,1878
+MARTIN DIT BARNABE,Martin dit Barnabé,2,drummondville,1,1828,1829
+MARTIN DIT VERSAILLES,Martin dit Versailles,2,montreal-notre-dame,1,1878,1878
+MASSE,Massé,2,montreal-notre-dame; nicolet,2,1739,1878
+MAYE,Mayé,2,riviere-des-prairies,1,1788,1788
+MAYER,Mayer,2,montreal-notre-dame,1,1878,1878
+MCCAULEY,McCauley,2,drummondville,1,1828,1828
+MCDONNELL,McDonnell,2,drummondville,1,1827,1829
+MCGINNIS,McGinnis,2,drummondville,1,1826,1828
+MCKAY,McKay,2,drummondville; montreal-notre-dame,2,1828,1878
+MCKENTHY,McKenthy,2,drummondville,1,1828,1829
+MCMANNIS,McMannis,2,drummondville,1,1827,1827
+MCMANUS,McManus,2,drummondville,1,1829,1835
+MEGUIRE,Meguire,2,drummondville,1,1825,1825
+MERCIER,Mercier,2,montreal-notre-dame,1,1878,1878
+MICHEL DIT TAILLON,Michel dit Taillon,2,nicolet,1,1724,1725
+MILTON,Milton,2,montreal-notre-dame,1,1878,1878
+MITCHELLE,Mitchelle,2,drummondville,1,1824,1824
+MOONEY,Mooney,2,drummondville,1,1824,1826
+MULDERRICK,Mulderrick,2,drummondville,1,1828,1829
+MULLEN,Mullen,2,drummondville,1,1827,1828
+MURPHY,Murphy,2,drummondville,1,1835,1835
+NANTEL,Nantel,2,montreal-notre-dame,1,1878,1878
+NAUD,Naud,2,montreal-notre-dame,1,1878,1878
+NORMAND,Normand,2,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+NORMANDEAU,Normandeau,2,montreal-notre-dame,1,1878,1878
+O'BRIAN,O'Brian,2,drummondville,1,1825,1827
+OUELLET,Ouellet,2,montreal-notre-dame,1,1878,1878
+OUIMET,Ouimet,2,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+PALLASCIO,Pallascio,2,montreal-notre-dame,1,1878,1878
+PESANT,Pesant,2,sault-au-recollet,1,1876,1876
+PINARD BEAUCHEMIN,Pinard Beauchemin,2,nicolet,1,1722,1725
+PINARD DIT BEAUCHEMIN,Pinard dit Beauchemin,2,nicolet,1,1720,1735
+PLAMONDON,Plamondon,2,drummondville,1,1826,1828
+PLUNKETT,Plunkett,2,drummondville,1,1817,1822
+POITEVIN,Poitevin,2,montreal-notre-dame,1,1878,1878
+POLIQUIN,Poliquin,2,montreal-notre-dame,1,1878,1878
+PONTON,Ponton,2,montreal-notre-dame,1,1878,1878
+PRIMEAU,Primeau,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+PRIOUX,Prioux,2,montreal-notre-dame,1,1878,1878
+PROUX,Proux,2,nicolet,1,1723,1731
+PUICHARD,Puichard,2,montreal-notre-dame,1,1878,1878
+QUEEN,Queen,2,drummondville,1,1824,1826
+RAYMOND,Raymond,2,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+REED,Reed,2,drummondville,1,1827,1828
+RICARD,Ricard,2,drummondville; montreal-notre-dame,2,1828,1878
+RICHE,Riché,2,montreal-notre-dame,1,1878,1878
+RICHER,Richer,2,montreal-notre-dame,1,1878,1878
+RIVET,Rivet,2,montreal-notre-dame,1,1878,1878
+ROBERT DIT BRETON,Robert dit Breton,2,nicolet,1,1727,1730
+ROBERT DIT LE BRETON,Robert dit Le Breton,2,nicolet,1,1720,1723
+ROBICHAUD,Robichaud,2,montreal-notre-dame,1,1878,1878
+ROBIN,Robin,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+ROBIN DIT LAPOINTE,Robin dit Lapointe,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+ROBINS,Robins,2,montreal-notre-dame,1,1878,1878
+ROBY,Roby,2,montreal-notre-dame,1,1878,1878
+ROCHELEAU,Rocheleau,2,nicolet,1,1733,1738
+RYLEY,Ryley,2,drummondville,1,1827,1828
+SAINT CHARLES,Saint Charles,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+SAINT-GERMAIN,Saint-Germain,2,montreal-notre-dame,1,1878,1878
+SAUCIER,Saucier,2,montreal-notre-dame,1,1878,1878
+SAUVAGE,Sauvage,2,drummondville,1,1825,1826
+SAUVAGESSE,Sauvagesse,2,drummondville,1,1820,1827
+SCALLON,Scallon,2,drummondville,1,1823,1824
+SEGUIN,Séguin,2,montreal-notre-dame; pointe-aux-trembles,2,1876,1878
+SIPIOT,Sipiot,2,sault-au-recollet,1,1876,1876
+ST-GEORGE,St-George,2,saint-ours,1,1881,1881
+SUTTON,Sutton,2,drummondville; sault-au-recollet,2,1827,1876
+TABER,Taber,2,drummondville,1,1824,1824
+TABOR,Tabor,2,drummondville,1,1828,1829
+TERRAULT,Terrault,2,montreal-notre-dame,1,1878,1878
+THEORET,Théoret; Théorêt,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+THERRIEN,Therrien,2,montreal-notre-dame,1,1878,1878
+THIVIERGE,Thivierge,2,montreal-notre-dame,1,1878,1878
+THOMAS,Thomas,2,montreal-notre-dame,1,1878,1878
+THOMPSON,Thompson,2,montreal-notre-dame,1,1878,1878
+TOUCHETTE,Touchette,2,montreal-notre-dame,1,1878,1878
+TOUTANT,Toutant,2,montreal-notre-dame,1,1878,1878
+TRAVERSE,Traverse,2,drummondville,1,1819,1826
+TREMBLAY,Tremblay,2,montreal-notre-dame,1,1878,1878
+TRUCHON DIT LEVEILLE,Truchon dit Léveillé,2,montreal-notre-dame,1,1878,1878
+TUITE,Tuite,2,drummondville,1,1823,1826
+TURCOTTE,Turcotte,2,montreal-notre-dame,1,1878,1878
+VALADE,Valade,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+VALLEE,Vallée,2,drummondville,1,1835,1835
+VALLES,Valles,2,drummondville,1,1824,1825
+VALOIS,Valois,2,montreal-notre-dame,1,1878,1878
+VERE DIT PERIGORD,Vere dit Périgord,2,drummondville,1,1828,1828
+VERSAILLES,Versailles,2,montreal-notre-dame,1,1878,1878
+VEVRE,Vevre; Vèvre,2,drummondville,1,1827,1827
+VEZEAU,Vezeau; Vézeau,2,montreal-notre-dame; sault-au-recollet,2,1876,1878
+VIGER,Viger,2,montreal-notre-dame,1,1878,1878
+VINCENT DIT CYR,Vincent dit Cyr,2,drummondville,1,1828,1828
+VINCENT DIT ST CYR,Vincent dit St Cyr,2,drummondville,1,1828,1828
+VOYER,Voyer,2,drummondville; montreal-notre-dame,2,1835,1878
+WEBER,Weber,2,drummondville,1,1822,1823
+WELCH,Welch,2,drummondville,1,1826,1826
+WERT,Wert,2,drummondville,1,1825,1825
+WILSON,Wilson,2,drummondville; montreal-notre-dame,2,1819,1878
+ABEL,Abel,1,montreal-notre-dame,1,1878,1878
+ABRIDGE,Abridge,1,drummondville,1,1835,1835
+ACTIN,Actin,1,montreal-notre-dame,1,1878,1878
+ADAIR,Adair,1,drummondville,1,1819,1819
+ADHEMAR,Adhémar,1,drummondville,1,1822,1822
+AGEN,Agen,1,pointe-aux-trembles,1,1876,1876
+AGINT,Agint,1,drummondville,1,1824,1824
+AIMBAUT DIT MANTHA,Aimbaut dit Mantha,1,montreal-notre-dame,1,1878,1878
+ALARY,Alary,1,montreal-notre-dame,1,1878,1878
+ALBERT DIT LALONDE,Albert dit Lalonde,1,montreal-notre-dame,1,1878,1878
+ALDRICH,Aldrich,1,drummondville,1,1835,1835
+ALEXANDER,Alexander,1,drummondville,1,1835,1835
+ALLEN,Allen,1,drummondville,1,1835,1835
+ALOTF(?),Alotf(?),1,sault-au-recollet,1,1876,1876
+AMESSE,Amesse,1,montreal-notre-dame,1,1878,1878
+AMYOT,Amyot,1,montreal-notre-dame,1,1878,1878
+ANGLOIS DE NATION DIT VERTEFEUILLE,Anglois de Nation dit Vertefeuille,1,nicolet,1,1726,1726
+ANONYME,Anonyme,1,drummondville,1,1827,1827
+ANSERIC SAUVAGESSE,Anseric sauvagesse,1,drummondville,1,1825,1825
+ANSIGNY,Ansigny,1,montreal-notre-dame,1,1878,1878
+AQUIN,Aquin,1,montreal-notre-dame,1,1878,1878
+ARBECK,Arbeck,1,montreal-notre-dame,1,1878,1878
+ARCAN,Arcan,1,montreal-notre-dame,1,1878,1878
+ARCAND,Arcand,1,montreal-notre-dame,1,1878,1878
+ARLING,Arling,1,montreal-notre-dame,1,1878,1878
+ARMAND DIT CHARTRAND,Armand dit Chartrand,1,montreal-notre-dame,1,1878,1878
+ARMAND DIT LAFLAMME,Armand dit Laflamme,1,riviere-des-prairies,1,1788,1788
+ARNAULD,Arnauld,1,drummondville,1,1825,1825
+ARNOLDI,Arnoldi,1,montreal-notre-dame,1,1878,1878
+ARSENAULT,Arsenault,1,montreal-notre-dame,1,1878,1878
+ARTAUD,Artaud,1,montreal-notre-dame,1,1878,1878
+ARTHUR?,Arthur?,1,saint-ours,1,1881,1881
+ASHTON,Ashton,1,montreal-notre-dame,1,1878,1878
+ATH,Ath,1,drummondville,1,1818,1818
+AUBAIN,Aubain,1,sault-au-recollet,1,1876,1876
+AUBON,Aubon,1,drummondville,1,1825,1825
+AUBUCHON (?),Aubuchon (?),1,nicolet,1,1731,1731
+AUCLAIR,Auclair,1,montreal-notre-dame,1,1878,1878
+AUDET DIT LAPOINTE,Audet dit Lapointe,1,montreal-notre-dame,1,1878,1878
+AUDETTE,Audette,1,saint-ours,1,1881,1881
+AUDETTE DITE LAPOINTE,Audette dite Lapointe,1,pointe-aux-trembles,1,1876,1876
+AUDREN,Audren,1,montreal-notre-dame,1,1878,1878
+AUGE(R),Auge(r),1,sault-au-recollet,1,1876,1876
+AUGER,Auger,1,montreal-notre-dame,1,1878,1878
+AUGER DIT VINCENT,Auger dit Vincent,1,drummondville,1,1829,1829
+AUGERON,Augeron,1,montreal-notre-dame,1,1878,1878
+AUGICK,Augick,1,drummondville,1,1828,1828
+AUREZ,Aurez,1,drummondville,1,1827,1827
+AUTHIER,Authier,1,saint-ours,1,1881,1881
+AVERY,Avery,1,drummondville,1,1827,1827
+AYRAL,Ayral,1,montreal-notre-dame,1,1878,1878
+BABY,Baby,1,montreal-notre-dame,1,1878,1878
+BACCERINI,Baccerini,1,montreal-notre-dame,1,1878,1878
+BACHAND,Bachand,1,montreal-notre-dame,1,1878,1878
+BAGLEY,Bagley,1,drummondville,1,1817,1817
+BAIGLE,Baigle,1,saint-ours,1,1881,1881
+BAILEAU,Baileau,1,sault-au-recollet,1,1876,1876
+BAKER,Baker,1,drummondville,1,1824,1824
+BALL,Ball,1,montreal-notre-dame,1,1878,1878
+BANIAN,Banian,1,nicolet,1,1731,1731
+BARBE,Barbe,1,riviere-des-prairies,1,1788,1788
+BARCHER,Barcher,1,sault-au-recollet,1,1876,1876
+BARG,Barg,1,drummondville,1,1818,1818
+BARIBEAULT,Baribeault,1,montreal-notre-dame,1,1878,1878
+BARNELL,Barnell,1,drummondville,1,1826,1826
+BARRET,Barret,1,montreal-notre-dame,1,1878,1878
+BASINET,Basinet,1,montreal-notre-dame,1,1878,1878
+BASTIEN DIT ROCAN,Bastien dit Rocan,1,montreal-notre-dame,1,1878,1878
+BATTERANS,Batterans,1,drummondville,1,1822,1822
+BAUDOUIN,Baudouin,1,drummondville,1,1829,1829
+BAUDRY,Baudry,1,riviere-des-prairies,1,1788,1788
+BAUTRON DITE MAJOR,Bautron dite Major,1,sault-au-recollet,1,1876,1876
+BAX,Bax,1,drummondville,1,1821,1821
+BAZAR,Bazar,1,nicolet,1,1740,1740
+BAZARD,Bazard,1,sault-au-recollet,1,1876,1876
+BAZILE,Bazile,1,riviere-des-prairies,1,1788,1788
+BEAU-PRE,Beau-Pré,1,montreal-notre-dame,1,1878,1878
+BEAU-REGARD,Beau-Regard,1,montreal-notre-dame,1,1878,1878
+BEAUCAIRE,Beaucaire,1,montreal-notre-dame,1,1878,1878
+BEAUCHEMIN,Beauchemin,1,saint-ours,1,1881,1881
+BEAUDET,Beaudet,1,montreal-notre-dame,1,1878,1878
+BEAUDON DIT LARIVIERE,Beaudon dit Larivière,1,drummondville,1,1835,1835
+BEAUDOT,Beaudot,1,montreal-notre-dame,1,1878,1878
+BEAUMONT,Beaumont,1,montreal-notre-dame,1,1878,1878
+BEAUREGARD,Beauregard,1,montreal-notre-dame,1,1878,1878
+BEAUTRON DIT MAJOR,Beautron dit Major,1,montreal-notre-dame,1,1878,1878
+BELAY,Bélay,1,montreal-notre-dame,1,1878,1878
+BELEC,Belec,1,montreal-notre-dame,1,1878,1878
+BELHUMEUR,Belhumeur,1,sault-au-recollet,1,1876,1876
+BELISLE,Bélisle,1,montreal-notre-dame,1,1878,1878
+BELLAND,Belland,1,sault-au-recollet,1,1876,1876
+BELLANGER,Bellanger,1,montreal-notre-dame,1,1878,1878
+BELLE PUIVE,Belle Puive,1,montreal-notre-dame,1,1878,1878
+BELLE-FLEUR,Belle-Fleur,1,montreal-notre-dame,1,1878,1878
+BELLE-ISLE,Belle-Isle,1,montreal-notre-dame,1,1878,1878
+BELLE-RIVE,Belle-Rive,1,montreal-notre-dame,1,1878,1878
+BELLEMARE,Bellemare,1,montreal-notre-dame,1,1878,1878
+BELLEROSE,Bellerose,1,drummondville,1,1826,1826
+BERGER,Berger,1,montreal-notre-dame,1,1878,1878
+BERIAULT DIT BOISCLAIR,Bériault dit Boisclair,1,drummondville,1,1829,1829
+BERNABE,Bernabé,1,drummondville,1,1835,1835
+BERNARD DITE BROUILLET,Bernard dite Brouillet,1,pointe-aux-trembles,1,1876,1876
+BERNIER,Bernier,1,montreal-notre-dame,1,1878,1878
+BERRARD,Berrard,1,montreal-notre-dame,1,1878,1878
+BERTHELOT,Berthelot,1,montreal-notre-dame,1,1878,1878
+BERTZ,Bertz,1,drummondville,1,1835,1835
+BESEAN,Besean,1,sault-au-recollet,1,1876,1876
+BESNER,Besner,1,montreal-notre-dame,1,1878,1878
+BEZE DIT LAFLEUR,Bèze dit Lafleur,1,riviere-des-prairies,1,1788,1788
+BEZEAU,Bezeau,1,sault-au-recollet,1,1876,1876
+BIEN-VENU,Bien-Venu,1,montreal-notre-dame,1,1878,1878
+BIRTZ,Birtz,1,montreal-notre-dame,1,1878,1878
+BISCONPTE,Bisconpte,1,riviere-des-prairies,1,1788,1788
+BISCORNAIS,Biscornais,1,montreal-notre-dame,1,1878,1878
+BLACKBURN,Blackburn,1,montreal-notre-dame,1,1878,1878
+BLAIGNIER,Blaignier,1,montreal-notre-dame,1,1878,1878
+BLAIGNIER DIT JARRIS,Blaignier dit Jarris,1,montreal-notre-dame,1,1878,1878
+BLAIN,Blain,1,pointe-aux-trembles,1,1876,1876
+BLANCHARD,Blanchard,1,saint-ours,1,1881,1881
+BLANCHETTE,Blanchette,1,drummondville,1,1835,1835
+BLANDIN,Blandin,1,sault-au-recollet,1,1876,1876
+BLEAU,Bleau,1,montreal-notre-dame,1,1878,1878
+BLEIGNIER DIT LARRY,Bleignier dit Larry,1,sault-au-recollet,1,1876,1876
+BLENIER DIT JARRY,Blénier dit Jarry,1,sault-au-recollet,1,1876,1876
+BLIGH,Bligh,1,drummondville,1,1835,1835
+BLIN,Blin,1,montreal-notre-dame,1,1878,1878
+BODIAC DITE MONTAGNE,Bodiac dite Montagne,1,drummondville,1,1828,1828
+BODIER,Bodier,1,montreal-notre-dame,1,1878,1878
+BOGAY,Bogay,1,drummondville,1,1835,1835
+BOGET,Boget,1,montreal-notre-dame,1,1878,1878
+BOGUE,Bogue,1,drummondville,1,1829,1829
+BOIE DITE LAFLEUR,Boie dite Lafleur,1,riviere-des-prairies,1,1788,1788
+BOILEAU,Boileau,1,montreal-notre-dame,1,1878,1878
+BOIRE,Boire,1,montreal-notre-dame,1,1878,1878
+BOISSON,Boisson,1,montreal-notre-dame,1,1878,1878
+BOISSY,Boissy,1,montreal-notre-dame,1,1878,1878
+BOIVEAU,Boiveau,1,drummondville,1,1829,1829
+BOIVERD,Boiverd,1,drummondville,1,1828,1828
+BOIVIN MEUNIER,Boivin Meunier,1,sault-au-recollet,1,1876,1876
+BOLAND,Boland,1,drummondville,1,1835,1835
+BOLAY,Bolay,1,montreal-notre-dame,1,1878,1878
+BOLDUC,Bolduc,1,pointe-aux-trembles,1,1876,1876
+BOLIE,Bolie,1,drummondville,1,1829,1829
+BOLLY,Bolly,1,drummondville,1,1824,1824
+BOLTE,Bolté,1,montreal-notre-dame,1,1878,1878
+BONACINA,Bonacina,1,montreal-notre-dame,1,1878,1878
+BONENFANT,Bonenfant,1,pointe-aux-trembles,1,1876,1876
+BONNET,Bonnet,1,saint-ours,1,1881,1881
+BONNEVILLE,Bonneville,1,montreal-notre-dame,1,1878,1878
+BORDELAIS,Bordelais,1,montreal-notre-dame,1,1878,1878
+BOREL,Borel,1,montreal-notre-dame,1,1878,1878
+BORGNON,Borgnon,1,montreal-notre-dame,1,1878,1878
+BORNEGE,Bornège,1,montreal-notre-dame,1,1878,1878
+BOUCHAUD,Bouchaud,1,montreal-notre-dame,1,1878,1878
+BOUDIER,Boudier,1,nicolet,1,1731,1731
+BOUDREAULT,Boudreault,1,sault-au-recollet,1,1876,1876
+BOUDRIAN DITE LABONTE,Boudrian dite Labonté,1,drummondville,1,1828,1828
+BOUDRIAS DIT LABONTE,Boudrias dit Labonté,1,drummondville,1,1828,1828
+BOUDRIAULT DIT LABONTE,Boudriault dit Labonté,1,drummondville,1,1826,1826
+BOUFFARD,Bouffard,1,montreal-notre-dame,1,1878,1878
+BOULET,Boulet,1,montreal-notre-dame,1,1878,1878
+BOURBONNAIS,Bourbonnais,1,montreal-notre-dame,1,1878,1878
+BOURCIER,Bourcier,1,saint-ours,1,1881,1881
+BOURDEAU,Bourdeau,1,pointe-aux-trembles,1,1876,1876
+BOURGAULT,Bourgault,1,saint-ours,1,1881,1881
+BOURGEAU,Bourgeau,1,montreal-notre-dame,1,1878,1878
+BOURGEAULT,Bourgeault,1,montreal-notre-dame,1,1878,1878
+BOURGUET,Bourguet,1,drummondville,1,1823,1823
+BOURGUIN,Bourguin,1,nicolet,1,1724,1724
+BOURGUOIN,Bourguoin,1,nicolet,1,1726,1726
+BOURGY,Bourgy,1,montreal-notre-dame,1,1878,1878
+BOURJOTTE DIT LESPERANCE,Bourjotte dit Lespérance,1,drummondville,1,1829,1829
+BOURNIVAL,Bournival,1,drummondville,1,1826,1826
+BOURQUET,Bourquet,1,drummondville,1,1824,1824
+BOUTIN,Boutin,1,montreal-notre-dame,1,1878,1878
+BOUZY,Bouzy,1,montreal-notre-dame,1,1878,1878
+BOVIN,Bovin,1,saint-ours,1,1881,1881
+BRAIS,Brais,1,montreal-notre-dame,1,1878,1878
+BRANLY,Branly,1,montreal-notre-dame,1,1878,1878
+BRAZIER,Brazier,1,montreal-notre-dame,1,1878,1878
+BREADWITH,Breadwith,1,drummondville,1,1828,1828
+BREARD,Bréard,1,montreal-notre-dame,1,1878,1878
+BREARD DIT LA ROCHE,Bréard dit La Roche,1,montreal-notre-dame,1,1878,1878
+BREATHWAITE,Breathwaite,1,drummondville,1,1829,1829
+BREAU,Breau,1,drummondville,1,1835,1835
+BREDDY,Breddy,1,drummondville,1,1828,1828
+BREGENT,Brégent,1,montreal-notre-dame,1,1878,1878
+BRIAN,Brian,1,drummondville,1,1824,1824
+BRIANT DIT LA PIERRE,Briant dit La Pierre,1,montreal-notre-dame,1,1878,1878
+BRIANT DIT LAPIERRE,Briant dit Lapierre,1,montreal-notre-dame,1,1878,1878
+BRIAULT DITE LAMARCHE,Briault dite Lamarche,1,pointe-aux-trembles,1,1876,1876
+BRICAULT,Bricault,1,montreal-notre-dame,1,1878,1878
+BRICAULT DIT LA MARCHE,Bricault dit La Marche,1,montreal-notre-dame,1,1878,1878
+BRICK,Brick,1,drummondville,1,1835,1835
+BRIDSON,Bridson,1,drummondville,1,1827,1827
+BRIEN DIT DES ROCHERS,Brien dit Des Rochers,1,montreal-notre-dame,1,1878,1878
+BRIEN DIT DUROCHER,Brien dit Durocher,1,montreal-notre-dame,1,1878,1878
+BRIGGS,Briggs,1,montreal-notre-dame,1,1878,1878
+BRIN-D'AMOUR,Brin-d'Amour,1,montreal-notre-dame,1,1878,1878
+BRINDAMOUR,Brindamour,1,saint-ours,1,1881,1881
+BRISEBOIS,Brisebois,1,montreal-notre-dame,1,1878,1878
+BROCHU,Brochu,1,pointe-aux-trembles,1,1876,1876
+BRODEUR,Brodeur,1,saint-ours,1,1881,1881
+BROGUE,Brogue,1,drummondville,1,1827,1827
+BRONNER,Bronner,1,montreal-notre-dame,1,1878,1878
+BROPHY,Brophy,1,montreal-notre-dame,1,1878,1878
+BROSSARD,Brossard,1,montreal-notre-dame,1,1878,1878
+BROUART,Brouart,1,nicolet,1,1729,1729
+BROUSEAU,Brouseau,1,drummondville,1,1818,1818
+BROUSSAULT,Broussault,1,drummondville,1,1825,1825
+BRULE,Brulé,1,montreal-notre-dame,1,1878,1878
+BRUNET DIT BELHUMEUR,Brunet dit Belhumeur,1,sault-au-recollet,1,1876,1876
+BRUYERE DIT LAPIERRE,Bruyère dit Lapierre,1,riviere-des-prairies,1,1788,1788
+BUCKLEY,Buckley,1,drummondville,1,1835,1835
+BUGGAY,Buggay,1,drummondville,1,1835,1835
+BULGER,Bulger,1,montreal-notre-dame,1,1878,1878
+BURELLE,Burelle,1,montreal-notre-dame,1,1878,1878
+BURGESS,Burgess,1,montreal-notre-dame,1,1878,1878
+BURNE,Burne,1,drummondville,1,1818,1818
+BURROUGHS,Burroughs,1,drummondville,1,1825,1825
+BURTEL,Burtel,1,montreal-notre-dame,1,1878,1878
+BUSHELL,Bushell,1,montreal-notre-dame,1,1878,1878
+BUSSEAU,Busseau,1,montreal-notre-dame,1,1878,1878
+BUSSIERES,Bussières,1,montreal-notre-dame,1,1878,1878
+BYLOUT,Bylout,1,drummondville,1,1835,1835
+CAHIER,Cahier,1,montreal-notre-dame,1,1878,1878
+CAILLE,Caille,1,nicolet,1,1739,1739
+CALLERETTE DIT BOURGUIGNON,Callerette dit Bourguignon,1,sault-au-recollet,1,1876,1876
+CALVOYNE,Calvoyne,1,drummondville,1,1826,1826
+CAMEL,Camel,1,drummondville,1,1828,1828
+CAMERLIN,Camerlin,1,montreal-notre-dame,1,1878,1878
+CAMPEAU,Campeau,1,montreal-notre-dame,1,1878,1878
+CANSI,Cansi,1,montreal-notre-dame,1,1878,1878
+CAPLESO,Capleso,1,montreal-notre-dame,1,1878,1878
+CARAN,Caran,1,drummondville,1,1822,1822
+CARON DITE VERETTE,Caron dite Vérette,1,drummondville,1,1835,1835
+CARR,Carr,1,drummondville,1,1827,1827
+CARTEL,Cartel,1,drummondville,1,1822,1822
+CARTIER,Cartier,1,montreal-notre-dame,1,1878,1878
+CARTIER DIT CHARLEBOIS,Cartier dit Charlebois,1,pointe-aux-trembles,1,1876,1876
+CARTONNEAU?,Cartonneau?,1,saint-ours,1,1881,1881
+CASAVANT,Casavant,1,montreal-notre-dame,1,1878,1878
+CASAVANT DIT LA DEBAUCHE,Casavant dit La débauche,1,montreal-notre-dame,1,1878,1878
+CASEY,Casey,1,drummondville,1,1823,1823
+CASSIDY,Cassidy,1,montreal-notre-dame,1,1878,1878
+CAVALLIER,Cavallier,1,pointe-aux-trembles,1,1876,1876
+CAVALO,Cavalo,1,montreal-notre-dame,1,1878,1878
+CECILE,Cécile,1,montreal-notre-dame,1,1878,1878
+CEDRAS,Cédras,1,montreal-notre-dame,1,1878,1878
+CERVEAU?,Cerveau?,1,saint-ours,1,1881,1881
+CERY,Cery,1,montreal-notre-dame,1,1878,1878
+CHABOT,Chabot,1,montreal-notre-dame,1,1878,1878
+CHALOUP,Chaloup,1,montreal-notre-dame,1,1878,1878
+CHAMBERLAN,Chamberlan,1,montreal-notre-dame,1,1878,1878
+CHAMENT,Chament,1,nicolet,1,1740,1740
+CHAMPOUX DITE SIMPERE,Champoux dite Simpère,1,drummondville,1,1835,1835
+CHANTIGNY,Chantigny,1,montreal-notre-dame,1,1878,1878
+CHARETTE,Charette,1,pointe-aux-trembles,1,1876,1876
+CHARON,Charon,1,montreal-notre-dame,1,1878,1878
+CHARTRE,Chartré,1,drummondville,1,1835,1835
+CHART[IER?],Chart[ier?],1,riviere-des-prairies,1,1788,1788
+CHATAUVIEUX,Châtauvieux,1,drummondville,1,1826,1826
+CHATELAIN,Chatelain,1,nicolet,1,1739,1739
+CHATIGNY,Chatigny,1,montreal-notre-dame,1,1878,1878
+CHATILLON,Châtillon,1,pointe-aux-trembles,1,1876,1876
+CHAURET,Chauret,1,nicolet,1,1735,1735
+CHAUVIN,Chauvin,1,sault-au-recollet,1,1876,1876
+CHEF DIT VA-DE-BON-CŒUR,Chef dit Va-de-Bon-Cœur,1,montreal-notre-dame,1,1878,1878
+CHENE,Chêné,1,drummondville,1,1835,1835
+CHENETTE,Chenette,1,saint-ours,1,1881,1881
+CHEROUX,Chéroux,1,sault-au-recollet,1,1876,1876
+CHEVALIER DE LORIMIER,Chevalier de Lorimier,1,montreal-notre-dame,1,1878,1878
+CHEVALLIER,Chevallier,1,nicolet,1,1732,1732
+CHEVIGNY,Chevigny,1,montreal-notre-dame,1,1878,1878
+CHEVRIER DE LA CHEVROTIERE,Chevrier de la Chevrotière,1,montreal-notre-dame,1,1878,1878
+CHICOT,Chicot,1,riviere-des-prairies,1,1788,1788
+CHOPIN,Chopin,1,sault-au-recollet,1,1876,1876
+CHOQUET,Choquet,1,montreal-notre-dame,1,1878,1878
+CHRISTIN,Christin,1,montreal-notre-dame,1,1878,1878
+CHRISTIN DIT SAINT-AMOUR,Christin dit Saint-Amour,1,montreal-notre-dame,1,1878,1878
+CHURCH,Church,1,montreal-notre-dame,1,1878,1878
+CIRCE,Circé,1,montreal-notre-dame,1,1878,1878
+CLAIROUX,Clairoux,1,montreal-notre-dame,1,1878,1878
+CLAUDE,Claude,1,montreal-notre-dame,1,1878,1878
+CLAVE,Clavé,1,nicolet,1,1729,1729
+CLAVELLE,Clavelle,1,montreal-notre-dame,1,1878,1878
+CLEMENT DIT LA RIVIERE,Clément dit La Rivière,1,montreal-notre-dame,1,1878,1878
+CLER,Cler,1,nicolet,1,1727,1727
+CLERE,Clere,1,nicolet,1,1725,1725
+CLERK,Clerk,1,montreal-notre-dame,1,1878,1878
+CLERKIN,Clerkin,1,drummondville,1,1829,1829
+CLERMONT,Clermont,1,montreal-notre-dame,1,1878,1878
+CLEROUX,Cléroux,1,montreal-notre-dame,1,1878,1878
+CLET?,Clet?,1,nicolet,1,1739,1739
+CLOFF,Cloff,1,drummondville,1,1827,1827
+COGLEIN,Coglein,1,drummondville,1,1821,1821
+COGLEN,Coglen,1,drummondville,1,1823,1823
+COGLEY,Cogley,1,drummondville,1,1835,1835
+COKS,Coks,1,drummondville,1,1829,1829
+COLBERT,Colbert,1,nicolet,1,1727,1727
+COLERET DIT BOURGUIGNON,Coleret dit Bourguignon,1,montreal-notre-dame,1,1878,1878
+COLEVET,Colevet,1,nicolet,1,1724,1724
+COLEY,Coley,1,montreal-notre-dame,1,1878,1878
+COLIN,Colin,1,montreal-notre-dame,1,1878,1878
+COLLARD,Collard,1,montreal-notre-dame,1,1878,1878
+COLLERET,Colleret,1,sault-au-recollet,1,1876,1876
+COLLERET BOURGUIGNON,Colleret Bourguignon,1,sault-au-recollet,1,1876,1876
+COLLERETT DIT BOURGUIGNON,Collerett dit Bourguignon,1,sault-au-recollet,1,1876,1876
+COLLET,Collet,1,nicolet,1,1735,1735
+COLLIN,Collin,1,montreal-notre-dame,1,1878,1878
+COLTON DITE ST-JEAN,Colton dite St-Jean,1,pointe-aux-trembles,1,1876,1876
+COLTRET,Coltret,1,nicolet,1,1723,1723
+CONDRY,Condry,1,montreal-notre-dame,1,1878,1878
+CONELAN,Conelan,1,drummondville,1,1818,1818
+CONGLY,Congly,1,drummondville,1,1829,1829
+CONLAN,Conlan,1,drummondville,1,1821,1821
+CONNELL,Connell,1,drummondville,1,1829,1829
+CONNELLE,Connelle,1,drummondville,1,1828,1828
+CONOLLY,Conolly,1,drummondville,1,1827,1827
+CONSTANT,Constant,1,montreal-notre-dame,1,1878,1878
+CONTENNINAN,Contenninan,1,nicolet,1,1740,1740
+CORNELLEZ,Cornellez,1,sault-au-recollet,1,1876,1876
+CORNET DIT LAFRAMBOISE,Cornet dit Laframboise,1,nicolet,1,1732,1732
+CORRIVEAU,Corriveau,1,drummondville,1,1828,1828
+CORVIN,Corvin,1,drummondville,1,1829,1829
+COTET,Cotet,1,sault-au-recollet,1,1876,1876
+COTTARD,Cottard,1,drummondville,1,1829,1829
+COTTENOIR,Cottenoir,1,nicolet,1,1739,1739
+COTTEREL,Cotterel,1,nicolet,1,1731,1731
+COTTREL,Cottrel,1,nicolet,1,1727,1727
+COTTSET,Cottset,1,nicolet,1,1723,1723
+COTTUT,Cottut,1,nicolet,1,1735,1735
+COUILLARD,Couillard,1,montreal-notre-dame,1,1878,1878
+COURBESIER,Courbesier,1,montreal-notre-dame,1,1878,1878
+COURNOYER,Cournoyer,1,nicolet,1,1734,1734
+COURTEMANCHE,Courtemanche,1,saint-ours,1,1881,1881
+COURTOIS,Courtois,1,drummondville,1,1829,1829
+COUTU,Coutu,1,montreal-notre-dame,1,1878,1878
+COUTURIER DIT LA JOIE,Couturier dit La Joie,1,montreal-notre-dame,1,1878,1878
+CRAIG,Craig,1,montreal-notre-dame,1,1878,1878
+CRAWFORD,Crawford,1,montreal-notre-dame,1,1878,1878
+CRAWLY,Crawly,1,drummondville,1,1829,1829
+CREPEAU,Crépeau,1,montreal-notre-dame,1,1878,1878
+CRETE,Crête,1,montreal-notre-dame,1,1878,1878
+CROISEAU DIT LA ROSE,Croiseau dit La Rose,1,montreal-notre-dame,1,1878,1878
+CROW,Crow,1,drummondville,1,1829,1829
+CROWLEY,Crowley,1,drummondville,1,1824,1824
+CUSHING,Cushing,1,drummondville,1,1826,1826
+CUYOTTE,Cuyotte,1,montreal-notre-dame,1,1878,1878
+CYR DIT VINCENT,Cyr dit Vincent,1,drummondville,1,1829,1829
+CYRS,Cyrs,1,sault-au-recollet,1,1876,1876
+D'AVIGNON,d'Avignon,1,montreal-notre-dame,1,1878,1878
+D'ODET D'ORSONNENS,d'Odet d'Orsonnens,1,montreal-notre-dame,1,1878,1878
+DA SILVA DIT PORTUGAIS,Da Silva dit Portugais,1,montreal-notre-dame,1,1878,1878
+DABIEN,Dabien,1,montreal-notre-dame,1,1878,1878
+DAGENAIS BOURGEOIS,Dagenais Bourgeois,1,sault-au-recollet,1,1876,1876
+DAIGNEAU,Daigneau,1,montreal-notre-dame,1,1878,1878
+DALEY,Daley,1,drummondville,1,1827,1827
+DALGREDEAU,Dalgredeau,1,montreal-notre-dame,1,1878,1878
+DALPE DIT PARISEAU,Dalpé dit Pariseau,1,montreal-notre-dame,1,1878,1878
+DAMIAN,Damian,1,nicolet,1,1733,1733
+DAMIAU,Damiau,1,nicolet,1,1723,1723
+DAMIEN,Damien,1,nicolet,1,1734,1734
+DAMIEN (?),Damien (?),1,nicolet,1,1732,1732
+DAMOUR,Damour,1,montreal-notre-dame,1,1878,1878
+DANDONNEAU,Dandonneau,1,nicolet,1,1720,1720
+DANDURAND,Dandurand,1,montreal-notre-dame,1,1878,1878
+DANE,Dane,1,drummondville,1,1818,1818
+DANGERFIELD,Dangerfield,1,montreal-notre-dame,1,1878,1878
+DANIAUX,Daniaux,1,nicolet,1,1727,1727
+DANION,Danion,1,nicolet,1,1730,1730
+DANJOU,Danjou,1,nicolet,1,1730,1730
+DAQUIN,Daquin,1,montreal-notre-dame,1,1878,1878
+DAULTON,Daulton,1,drummondville,1,1835,1835
+DAUPHIN,Dauphin,1,sault-au-recollet,1,1876,1876
+DAUPHINAIS,Dauphinais,1,montreal-notre-dame,1,1878,1878
+DAVIS DESROCHERS,Davis Desrochers,1,pointe-aux-trembles,1,1876,1876
+DAY,Day,1,montreal-notre-dame,1,1878,1878
+DAYS,Days,1,drummondville,1,1824,1824
+DE BLOIS,De Blois,1,montreal-notre-dame,1,1878,1878
+DE COUAGNE,De Couagne,1,montreal-notre-dame,1,1878,1878
+DE GLANDON,De Glandon,1,montreal-notre-dame,1,1878,1878
+DE GUISE,de Guise,1,nicolet,1,1731,1731
+DE MAISONNEUVE,de Maisonneuve,1,montreal-notre-dame,1,1878,1878
+DE NOVILLE,De Noville,1,montreal-notre-dame,1,1878,1878
+DE PREPENTIGNY,de Prépentigny,1,montreal-notre-dame,1,1878,1878
+DE SALES,de Sales,1,nicolet,1,1739,1739
+DE ST-OURS,de St-Ours,1,saint-ours,1,1881,1881
+DEBLOIS,Deblois,1,saint-ours,1,1881,1881
+DEBLOIS DIT BELLEFEUILLE,Deblois dit Bellefeuille,1,nicolet,1,1735,1735
+DEBONNE,Debonne,1,riviere-des-prairies,1,1788,1788
+DECARIE,Décarie,1,montreal-notre-dame,1,1878,1878
+DECARY,Décary,1,montreal-notre-dame,1,1878,1878
+DECHENAULT,Dechenault,1,drummondville,1,1829,1829
+DEFOY,Defoy,1,montreal-notre-dame,1,1878,1878
+DEGUIRE DITE DESLOZIERS,DeGuire dite Desloziers,1,drummondville,1,1829,1829
+DEGUISE,Deguise,1,montreal-notre-dame,1,1878,1878
+DEJARDIN,Dejardin,1,riviere-des-prairies,1,1788,1788
+DELABARRE,Delabarre,1,saint-ours,1,1881,1881
+DELAND,Déland,1,montreal-notre-dame,1,1878,1878
+DELAUNAY,Delaunay,1,montreal-notre-dame,1,1878,1878
+DELBRONCK,Delbronck,1,montreal-notre-dame,1,1878,1878
+DELCOURT,Delcourt,1,montreal-notre-dame,1,1878,1878
+DELINELLE,Delinelle,1,montreal-notre-dame,1,1878,1878
+DELOSAQUE,Delosaque,1,drummondville,1,1824,1824
+DELTRANO,Deltrano,1,drummondville,1,1822,1822
+DEMANCHE,Demanche,1,montreal-notre-dame,1,1878,1878
+DEMANSE,Demanse,1,drummondville,1,1824,1824
+DENAULT,Denault,1,montreal-notre-dame,1,1878,1878
+DENONVILLE,Denonville,1,montreal-notre-dame,1,1878,1878
+DEPUIS,Depuis,1,nicolet,1,1729,1729
+DEQUIRE,Dequire,1,montreal-notre-dame,1,1878,1878
+DEQUOY,Dequoy,1,montreal-notre-dame,1,1878,1878
+DERICHOQUE,Derichoque,1,drummondville,1,1821,1821
+DEROCHER,Derocher,1,drummondville,1,1823,1823
+DES AUTELS,Des Autels,1,montreal-notre-dame,1,1878,1878
+DES CHAMPS,Des Champs,1,montreal-notre-dame,1,1878,1878
+DES CHATELETS,Des Châtelets,1,montreal-notre-dame,1,1878,1878
+DES COTES,Des Côtes,1,montreal-notre-dame,1,1878,1878
+DES HOULIERES,Des Houlières,1,montreal-notre-dame,1,1878,1878
+DES NOYERS,Des Noyers,1,montreal-notre-dame,1,1878,1878
+DES ORMIERS DIT CUSSON,Des Ormiers dit Cusson,1,montreal-notre-dame,1,1878,1878
+DES PINS,Des Pins,1,montreal-notre-dame,1,1878,1878
+DES RUTIS,Des Rutis,1,montreal-notre-dame,1,1878,1878
+DES-OURDIS,Des-Ourdis,1,montreal-notre-dame,1,1878,1878
+DES-ROSIERS,Des-Rosiers,1,montreal-notre-dame,1,1878,1878
+DESAULNIERS,Desaulniers,1,montreal-notre-dame,1,1878,1878
+DESBARATS,Desbarats,1,montreal-notre-dame,1,1878,1878
+DESCENT,Descent,1,montreal-notre-dame,1,1878,1878
+DESCHAMBAULT,Deschambault,1,drummondville,1,1817,1817
+DESFOSSES,Desfossés,1,drummondville,1,1829,1829
+DESHAIES,Deshaies,1,drummondville,1,1829,1829
+DESHEIN DITE SAINT PIERRE,Deshein dite Saint Pierre,1,drummondville,1,1835,1835
+DESILETS,Désilets,1,montreal-notre-dame,1,1878,1878
+DESMANGE,Desmange,1,drummondville,1,1826,1826
+DESMANGES,Desmanges,1,drummondville,1,1828,1828
+DESMARCHAIS,Desmarchais,1,sault-au-recollet,1,1876,1876
+DESNOYERS,Desnoyers,1,montreal-notre-dame,1,1878,1878
+DESORMEAUX,Desormeaux,1,sault-au-recollet,1,1876,1876
+DESOTEAUX,Desoteaux,1,drummondville,1,1835,1835
+DESPRES,Després,1,sault-au-recollet,1,1876,1876
+DESROCHES,Desroches,1,pointe-aux-trembles,1,1876,1876
+DEWITT,Dewitt,1,montreal-notre-dame,1,1878,1878
+DI TARANTO,Di Taranto,1,montreal-notre-dame,1,1878,1878
+DICAIRE,Dicaire,1,sault-au-recollet,1,1876,1876
+DILLANY,Dillany,1,drummondville,1,1827,1827
+DILLON,Dillon,1,drummondville,1,1819,1819
+DINI,Dini,1,montreal-notre-dame,1,1878,1878
+DOEL,Doel,1,drummondville,1,1826,1826
+DOGHERTY,Dogherty,1,drummondville,1,1829,1829
+DOLAN,Dolan,1,drummondville,1,1828,1828
+DOLBAC,Dolbac,1,drummondville,1,1825,1825
+DOLBEC,Dolbec,1,drummondville,1,1828,1828
+DONAGHOE,Donaghoe,1,drummondville,1,1835,1835
+DONAIRE,Donaire,1,montreal-notre-dame,1,1878,1878
+DONAIS,Donais,1,montreal-notre-dame,1,1878,1878
+DONNELY,Donnely,1,drummondville,1,1825,1825
+DONOCHOO,Donochoo,1,drummondville,1,1827,1827
+DONOHUE,Donohue,1,drummondville,1,1829,1829
+DORAY,Doray,1,montreal-notre-dame,1,1878,1878
+DOUCETTE,Doucette,1,montreal-notre-dame,1,1878,1878
+DOULENBACHEN,Doulenbachen,1,drummondville,1,1829,1829
+DOULENBACHER,Doulenbacher,1,drummondville,1,1829,1829
+DOUSQUET,Dousquet,1,drummondville,1,1826,1826
+DOWY,Dowy,1,drummondville,1,1823,1823
+DOYL,Doyl,1,drummondville,1,1821,1821
+DOYLE,Doyle,1,montreal-notre-dame,1,1878,1878
+DRANS,Drans,1,drummondville,1,1824,1824
+DRONS,Drons,1,drummondville,1,1826,1826
+DROUET,Drouet,1,drummondville,1,1826,1826
+DROUIN,Drouin,1,montreal-notre-dame,1,1878,1878
+DROUS,Drous,1,drummondville,1,1825,1825
+DROWS,Drows,1,drummondville,1,1829,1829
+DU DEVOIR,Du Devoir,1,montreal-notre-dame,1,1878,1878
+DU LION DIT LAMIRANDE,Du Lion dit Lamirande,1,montreal-notre-dame,1,1878,1878
+DU MOUCHEL,Du Mouchel,1,montreal-notre-dame,1,1878,1878
+DU PRE,Du Pré,1,montreal-notre-dame,1,1878,1878
+DU SABLON,Du Sablon,1,montreal-notre-dame,1,1878,1878
+DU-MESNIL,Du-Mesnil,1,montreal-notre-dame,1,1878,1878
+DUBLOIS,Dublois,1,saint-ours,1,1881,1881
+DUBRUL,Dubrul,1,montreal-notre-dame,1,1878,1878
+DUCASSE,Ducasse,1,montreal-notre-dame,1,1878,1878
+DUCHENE,Duchêne,1,sault-au-recollet,1,1876,1876
+DUCHESNE,Duchesne,1,montreal-notre-dame,1,1878,1878
+DUCLOS-DE CELLES,Duclos-de Celles,1,montreal-notre-dame,1,1878,1878
+DUDEVOIR,Dudevoir,1,montreal-notre-dame,1,1878,1878
+DUFAS DITE LABRECHE,Dufas dite Labrèche,1,sault-au-recollet,1,1876,1876
+DUFAUT,Dufaut,1,nicolet,1,1739,1739
+DUFF,Duff,1,drummondville,1,1835,1835
+DUFFEY,Duffey,1,drummondville,1,1827,1827
+DUFFY,Duffy,1,drummondville,1,1823,1823
+DUGAS,Dugas,1,montreal-notre-dame,1,1878,1878
+DUGAS DIT LA BRECHE,Dugas dit La Brèche,1,montreal-notre-dame,1,1878,1878
+DUGAS DIT LABRECHE,Dugas dit Labrèche,1,sault-au-recollet,1,1876,1876
+DUGAS DITE LABRECHE,Dugas dite Labrèche,1,sault-au-recollet,1,1876,1876
+DULAC,Dulac,1,nicolet,1,1734,1734
+DULBACH,Dulbach,1,drummondville,1,1822,1822
+DULIE,Dulie,1,montreal-notre-dame,1,1878,1878
+DULUDE,Dulude,1,montreal-notre-dame,1,1878,1878
+DUPLAIN DIT ST. JEAN,Duplain dit St. Jean,1,sault-au-recollet,1,1876,1876
+DUPLESSIS,Duplessis,1,saint-ours,1,1881,1881
+DUPONT,Dupont,1,montreal-notre-dame,1,1878,1878
+DUPORT,Duport,1,montreal-notre-dame,1,1878,1878
+DUPRAS,Dupras,1,montreal-notre-dame,1,1878,1878
+DUPUY,Dupuy,1,nicolet,1,1730,1730
+DUQUE DIT PARISIEN,Duqué dit Parisien,1,riviere-des-prairies,1,1788,1788
+DUQUET,Duquet,1,montreal-notre-dame,1,1878,1878
+DUSAULT,Dusault,1,nicolet,1,1736,1736
+DUSSAULT(?),Dussault(?),1,pointe-aux-trembles,1,1876,1876
+DUSSEAU,Dusseau,1,montreal-notre-dame,1,1878,1878
+DUVAL DIT LAMARCHE,Duval dit Lamarche,1,nicolet,1,1731,1731
+DUVEL,Duvel,1,drummondville,1,1827,1827
+EAGAN,Eagan,1,montreal-notre-dame,1,1878,1878
+ECKERT,Eckert,1,drummondville,1,1828,1828
+EGAN,Egan,1,drummondville,1,1829,1829
+ELKIN,Elkin,1,drummondville,1,1823,1823
+ELKINS,Elkins,1,drummondville,1,1824,1824
+EMLOT,Emlot,1,montreal-notre-dame,1,1878,1878
+EMOND,Emond,1,montreal-notre-dame,1,1878,1878
+EMRA,Emra,1,montreal-notre-dame,1,1878,1878
+ETHIER DIT LA MALICE,Ethier dit La Malice,1,montreal-notre-dame,1,1878,1878
+ETIENNE,Etienne,1,montreal-notre-dame,1,1878,1878
+EVERARD,Everard,1,drummondville,1,1827,1827
+FACHE,Fache,1,montreal-notre-dame,1,1878,1878
+FAGART DIT SAINT-ANGE,Fagart dit Saint-Ange,1,montreal-notre-dame,1,1878,1878
+FAHEY,Fahey,1,montreal-notre-dame,1,1878,1878
+FALARDEAU,Falardeau,1,montreal-notre-dame,1,1878,1878
+FALLIGAN DE VERGNE,Falligan de Vergne,1,montreal-notre-dame,1,1878,1878
+FALLS,Falls,1,drummondville,1,1821,1821
+FARAN DIT MARCELLIN,Faran dit Marcellin,1,montreal-notre-dame,1,1878,1878
+FARLEY,Farley,1,drummondville,1,1828,1828
+FARMER,Farmer,1,montreal-notre-dame,1,1878,1878
+FARON,Faron,1,montreal-notre-dame,1,1878,1878
+FARRAN,Farran,1,drummondville,1,1827,1827
+FARRIN,Farrin,1,drummondville,1,1829,1829
+FARRY,Farry,1,montreal-notre-dame,1,1878,1878
+FAUCHER DIT CHATEAUVERT,Faucher dit Châteauvert,1,drummondville,1,1835,1835
+FAVREAU,Favreau,1,montreal-notre-dame,1,1878,1878
+FERDETTE,Ferdette,1,saint-ours,1,1881,1881
+FERLAND,Ferland,1,saint-ours,1,1881,1881
+FERRIN,Ferrin,1,drummondville,1,1828,1828
+FILETTE,Filette,1,nicolet,1,1729,1729
+FILIATRAULT DIT SAINT-LOUIS,Filiatrault dit Saint-Louis,1,montreal-notre-dame,1,1878,1878
+FINLAY,Finlay,1,drummondville,1,1829,1829
+FINTY,Finty,1,drummondville,1,1827,1827
+FISET,Fiset,1,saint-ours,1,1881,1881
+FISETTE,Fisette,1,montreal-notre-dame,1,1878,1878
+FITZ PATRICK,Fitz Patrick,1,drummondville,1,1835,1835
+FLATTE (?),Flatte (?),1,sault-au-recollet,1,1876,1876
+FLEMING,Fleming,1,drummondville,1,1835,1835
+FLORENCE,Florence,1,montreal-notre-dame,1,1878,1878
+FLORENT,Florent,1,drummondville,1,1828,1828
+FLUET,Fluet,1,montreal-notre-dame,1,1878,1878
+FOISY,Foisy,1,montreal-notre-dame,1,1878,1878
+FONTAINE,Fontaine,1,montreal-notre-dame,1,1878,1878
+FONTAINE DE BELCOUR DIT GODIN,Fontaine de Belcour dit Godin,1,montreal-notre-dame,1,1878,1878
+FONTAINE DIT BIEN-VENU,Fontaine dit Bien-Venu,1,montreal-notre-dame,1,1878,1878
+FORAN,Foran,1,montreal-notre-dame,1,1878,1878
+FORCIER?,Forcier?,1,saint-ours,1,1881,1881
+FORDS,Fords,1,drummondville,1,1827,1827
+FORET DIT GROSJEAN,Forêt dit Grosjean,1,drummondville,1,1828,1828
+FORGET DIT DEPATIE,Forget dit Dépatie,1,montreal-notre-dame,1,1878,1878
+FORGET DIT DEPATY,Forget dit Dépaty,1,montreal-notre-dame,1,1878,1878
+FORGUES,Forgues,1,drummondville,1,1829,1829
+FORSYTH,Forsyth,1,drummondville,1,1817,1817
+FORTE,Forté,1,montreal-notre-dame,1,1878,1878
+FOUCHER,Foucher,1,montreal-notre-dame,1,1878,1878
+FOURNEL,Fournel,1,montreal-notre-dame,1,1878,1878
+FOYER,Foyer,1,nicolet,1,1720,1720
+FRANCOEUR,Francoeur,1,drummondville,1,1821,1821
+FRANK,Frank,1,montreal-notre-dame,1,1878,1878
+FRAPPIER,Frappier,1,montreal-notre-dame,1,1878,1878
+FRECHETTE,Frechette,1,montreal-notre-dame,1,1878,1878
+FRENCH,French,1,montreal-notre-dame,1,1878,1878
+FRETATTE,Frétatte,1,montreal-notre-dame,1,1878,1878
+FURNISS,Furniss,1,montreal-notre-dame,1,1878,1878
+FUSARI,Fusari,1,montreal-notre-dame,1,1878,1878
+GABA DIT BOURGUIGNON,Gaba dit Bourguignon,1,montreal-notre-dame,1,1878,1878
+GADBOIS,Gadbois,1,saint-ours,1,1881,1881
+GADELY,Gadely,1,drummondville,1,1828,1828
+GADOURY,Gadoury,1,montreal-notre-dame,1,1878,1878
+GAFNEY,Gafney,1,drummondville,1,1835,1835
+GAGNER,Gagner,1,montreal-notre-dame,1,1878,1878
+GAGNIER DIT BELLE-AVANCE,Gagnier dit Belle-Avance,1,montreal-notre-dame,1,1878,1878
+GAGNIERE,Gagnière,1,drummondville,1,1835,1835
+GAGNIERI,Gagnieri,1,montreal-notre-dame,1,1878,1878
+GALAGHER,Galagher,1,montreal-notre-dame,1,1878,1878
+GARNEAU,Garneau,1,montreal-notre-dame,1,1878,1878
+GASTON,Gaston,1,montreal-notre-dame,1,1878,1878
+GAUDARD DIT LAPOINTE,Gaudard dit Lapointe,1,riviere-des-prairies,1,1788,1788
+GAUDRON DIT LA ROCHELLE,Gaudron dit La Rochelle,1,montreal-notre-dame,1,1878,1878
+GAUGEON,Gaugeon,1,sault-au-recollet,1,1876,1876
+GAULEY,Gauley,1,drummondville,1,1829,1829
+GAUTHIER?,Gauthier?,1,saint-ours,1,1881,1881
+GAUTIER,Gautier,1,nicolet,1,1737,1737
+GAUTRANT DIT LA ROCHELLE,Gautrant dit La Rochelle,1,montreal-notre-dame,1,1878,1878
+GAUVREAULT,Gauvreault,1,sault-au-recollet,1,1876,1876
+GAVENY,Gaveny,1,drummondville,1,1828,1828
+GELINAS,Gélinas,1,montreal-notre-dame,1,1878,1878
+GENDREAU,Gendreau,1,drummondville,1,1835,1835
+GENEST DIT LABARRE,Genest dit Labarre,1,drummondville,1,1835,1835
+GENEST DITE LABARRE,Genest dite Labarre,1,drummondville,1,1835,1835
+GENTON DIT DAUPHINAIS,Genton dit Dauphinais,1,montreal-notre-dame,1,1878,1878
+GEOFFROY,Geoffroy,1,nicolet,1,1719,1719
+GEORGETTI,Georgetti,1,montreal-notre-dame,1,1878,1878
+GERAUD,Geraud,1,drummondville,1,1823,1823
+GERMAIN,Germain,1,montreal-notre-dame,1,1878,1878
+GERMAIN DITE LANGLOIS,Germain dite Langlois,1,sault-au-recollet,1,1876,1876
+GEROND,Gérond,1,drummondville,1,1829,1829
+GETTE,Gette,1,drummondville,1,1826,1826
+GIBEAU,Gibeau,1,montreal-notre-dame,1,1878,1878
+GIBEAULT,Gibeault,1,montreal-notre-dame,1,1878,1878
+GILLESPY,Gillespy,1,drummondville,1,1827,1827
+GILLET,Gillet,1,montreal-notre-dame,1,1878,1878
+GILMORE,Gilmore,1,drummondville,1,1829,1829
+GIROARD,Giroard,1,saint-ours,1,1881,1881
+GIRUARD,Giruard,1,saint-ours,1,1881,1881
+GITTLE,Gittle,1,drummondville,1,1824,1824
+GLAUDE,Glaude,1,montreal-notre-dame,1,1878,1878
+GODARD,Godard,1,saint-ours,1,1881,1881
+GODARD DIT LA POINTE,Godard dit La Pointe,1,montreal-notre-dame,1,1878,1878
+GODARD DIT LAPOINTE,Godard dit Lapointe,1,montreal-notre-dame,1,1878,1878
+GODBOU,Godbou,1,drummondville,1,1835,1835
+GODON,Godon,1,montreal-notre-dame,1,1878,1878
+GODREAU,Godreau,1,montreal-notre-dame,1,1878,1878
+GOHIER,Gohier,1,montreal-notre-dame,1,1878,1878
+GORDON,Gordon,1,montreal-notre-dame,1,1878,1878
+GORMAN,Gorman,1,drummondville,1,1828,1828
+GOUBAUD,Goubaud,1,saint-ours,1,1881,1881
+GOUDIE,Goudie,1,montreal-notre-dame,1,1878,1878
+GOUTTIER,Gouttier,1,nicolet,1,1740,1740
+GOUVET,Gouvet,1,riviere-des-prairies,1,1788,1788
+GOUZON,Gouzon,1,montreal-notre-dame,1,1878,1878
+GOYER,Goyer,1,montreal-notre-dame,1,1878,1878
+GRADEAU,Gradeau,1,drummondville,1,1818,1818
+GRAMMOND,Grammond,1,montreal-notre-dame,1,1878,1878
+GRANDMONT,Grandmont,1,drummondville,1,1827,1827
+GRANDPRE,Grandpré,1,nicolet,1,1734,1734
+GRANDZASSE,Grandzasse,1,montreal-notre-dame,1,1878,1878
+GRANMONT,Granmont,1,drummondville,1,1825,1825
+GRASSELLE,Grasselle,1,riviere-des-prairies,1,1788,1788
+GRENMONT,Grenmont,1,drummondville,1,1825,1825
+GRENNEVILLE,Grenneville,1,montreal-notre-dame,1,1878,1878
+GRIFFITT,Griffitt,1,drummondville,1,1825,1825
+GRIGNON,Grignon,1,montreal-notre-dame,1,1878,1878
+GRIMARD,Grimard,1,montreal-notre-dame,1,1878,1878
+GROLEAU,Groleau,1,montreal-notre-dame,1,1878,1878
+GROS SAUVAGE,Gros sauvage,1,drummondville,1,1825,1825
+GROTEAU,Groteau,1,montreal-notre-dame,1,1878,1878
+GROTHE,Grothé,1,montreal-notre-dame,1,1878,1878
+GROVES,Groves,1,montreal-notre-dame,1,1878,1878
+GROW,Grow,1,drummondville,1,1826,1826
+GUENARD,Guénard,1,saint-ours,1,1881,1881
+GUERARD,Guérard,1,montreal-notre-dame,1,1878,1878
+GUERNEVILLE,Guerneville,1,montreal-notre-dame,1,1878,1878
+GUIBBE[?],Guibbe[?],1,sault-au-recollet,1,1876,1876
+GUIERGUE,Guiergué,1,riviere-des-prairies,1,1788,1788
+GUILBAUME,Guilbaume,1,nicolet,1,1732,1732
+GUILLAUME,Guillaume,1,montreal-notre-dame,1,1878,1878
+GUILLET,Guillet,1,montreal-notre-dame,1,1878,1878
+GUIRARD,Guirard,1,montreal-notre-dame,1,1878,1878
+GUITRE,Guitre,1,nicolet,1,1722,1722
+GULIEMI,Guliemi,1,montreal-notre-dame,1,1878,1878
+GUTRA,Gutra,1,nicolet,1,1720,1720
+GUYARD,Guyard,1,montreal-notre-dame,1,1878,1878
+GUYOT,Guyot,1,montreal-notre-dame,1,1878,1878
+H-KOWLEWR,H-Kowlewr,1,montreal-notre-dame,1,1878,1878
+HAEBIG,Haebig,1,montreal-notre-dame,1,1878,1878
+HAM DIT CHAUSSE,Ham dit Chaussé,1,montreal-notre-dame,1,1878,1878
+HAMELIN COURNOYER,Hamelin Cournoyer,1,nicolet,1,1734,1734
+HAMET,Hamet,1,drummondville,1,1835,1835
+HAMILTON,Hamilton,1,montreal-notre-dame,1,1878,1878
+HAMONAY?,Hamonay?,1,saint-ours,1,1881,1881
+HANLAN,Hanlan,1,drummondville,1,1824,1824
+HARDOIN,Hardoin,1,montreal-notre-dame,1,1878,1878
+HAREL,Harel,1,montreal-notre-dame,1,1878,1878
+HAYA,Haya,1,drummondville,1,1829,1829
+HAYNES,Haynes,1,montreal-notre-dame,1,1878,1878
+HEAGENTON,Heagenton,1,montreal-notre-dame,1,1878,1878
+HEALY,Healy,1,drummondville,1,1826,1826
+HEBERT DIT LECOMPTE,Hébert dit Lecompte,1,montreal-notre-dame,1,1878,1878
+HEILY,Heily,1,drummondville,1,1835,1835
+HEINE,Heine,1,montreal-notre-dame,1,1878,1878
+HELLUM,Hellum,1,drummondville,1,1835,1835
+HELOUX,Heloux,1,drummondville,1,1824,1824
+HENDERSON,Henderson,1,drummondville,1,1835,1835
+HENNESSY,Hennessy,1,drummondville,1,1829,1829
+HENSLEY,Hensley,1,montreal-notre-dame,1,1878,1878
+HERAL,Héral,1,montreal-notre-dame,1,1878,1878
+HEROUX,Héroux,1,montreal-notre-dame,1,1878,1878
+HERRON,Herron,1,montreal-notre-dame,1,1878,1878
+HERTIN,Hertin,1,saint-ours,1,1881,1881
+HEWARD,Heward,1,montreal-notre-dame,1,1878,1878
+HICKEY,Hickey,1,sault-au-recollet,1,1876,1876
+HICKOK,Hickok,1,montreal-notre-dame,1,1878,1878
+HIERJEAU DIT RENE,Hiérjeau dit René,1,drummondville,1,1835,1835
+HOLIDAY,Holiday,1,drummondville,1,1829,1829
+HOLYOAKE HEWARD,Holyoake Heward,1,montreal-notre-dame,1,1878,1878
+HOUDE,Houde,1,drummondville,1,1827,1827
+HOUDE DIT SAINT-LAURENT,Houde dit Saint-Laurent,1,nicolet,1,1732,1732
+HOULE COMEAU,Houle Comeau,1,saint-ours,1,1881,1881
+HOURNE,Hourne,1,drummondville,1,1824,1824
+HUBERT,Hubert,1,montreal-notre-dame,1,1878,1878
+HUDEL,Hudel,1,sault-au-recollet,1,1876,1876
+HUDON,Hudon,1,montreal-notre-dame,1,1878,1878
+HUET,Huet,1,montreal-notre-dame,1,1878,1878
+HUGHES,Hughes,1,montreal-notre-dame,1,1878,1878
+HUGUENAULT,Huguenault,1,pointe-aux-trembles,1,1876,1876
+HUNAULT,Hunault,1,montreal-notre-dame,1,1878,1878
+HUNEAULT,Huneault,1,montreal-notre-dame,1,1878,1878
+HUNTELISE,Huntelise,1,montreal-notre-dame,1,1878,1878
+HUOS,Huos,1,drummondville,1,1827,1827
+HUPPE,Huppé,1,montreal-notre-dame,1,1878,1878
+HURTEAU,Hurteau,1,montreal-notre-dame,1,1878,1878
+IJK,Ijk,1,drummondville,1,1827,1827
+IMBAULT DIT MANTHA,Imbault dit Mantha,1,montreal-notre-dame,1,1878,1878
+IMBEAULT,Imbeault,1,sault-au-recollet,1,1876,1876
+ITZWEIRE,Itzweire,1,montreal-notre-dame,1,1878,1878
+IVERS,Ivers,1,drummondville,1,1829,1829
+JAMELING,Jameling,1,drummondville,1,1829,1829
+JAMUR,Jamur,1,drummondville,1,1826,1826
+JANDARIA,Jandaria,1,nicolet,1,1718,1718
+JANELLE,Janelle,1,drummondville,1,1835,1835
+JANOT,Janot,1,pointe-aux-trembles,1,1876,1876
+JANOTTE DITE LACHAPELLE,Janotte dite Lachapelle,1,sault-au-recollet,1,1876,1876
+JANSEN,Jansen,1,montreal-notre-dame,1,1878,1878
+JAQUES,Jaques,1,drummondville,1,1823,1823
+JARNELIN,Jarnelin,1,drummondville,1,1828,1828
+JARRAND,Jarrand,1,montreal-notre-dame,1,1878,1878
+JARRET,Jarret,1,montreal-notre-dame,1,1878,1878
+JARRET DIT BEAUREGARD,Jarret dit Beauregard,1,saint-ours,1,1881,1881
+JASMIN,Jasmin,1,montreal-notre-dame,1,1878,1878
+JENNEVILLE,Jenneville,1,drummondville,1,1835,1835
+JEROME,Jérôme,1,montreal-notre-dame,1,1878,1878
+JETTE,Jetté,1,montreal-notre-dame,1,1878,1878
+JOLIBOIS,Jolibois,1,sault-au-recollet,1,1876,1876
+JOLIFF,Joliff,1,montreal-notre-dame,1,1878,1878
+JOLLY,Jolly,1,montreal-notre-dame,1,1878,1878
+JOLY,Joly,1,montreal-notre-dame,1,1878,1878
+JORON,Joron,1,montreal-notre-dame,1,1878,1878
+JOUIN,Jouin,1,nicolet,1,1732,1732
+JOUTRA,Joutra,1,nicolet,1,1730,1730
+JOYAL,Joyal,1,montreal-notre-dame,1,1878,1878
+JOYALE,Joyale,1,drummondville,1,1835,1835
+JUBIN,Jubin,1,sault-au-recollet,1,1876,1876
+JUBIN DIT BOIS-VERT,Jubin dit Bois-Vert,1,montreal-notre-dame,1,1878,1878
+JUBINVILLE,Jubinville,1,montreal-notre-dame,1,1878,1878
+KEARN,Kearn,1,drummondville,1,1825,1825
+KEARNEY,Kearney,1,drummondville,1,1828,1828
+KEEFF,Keeff,1,drummondville,1,1828,1828
+KEEFFE,Keeffe,1,drummondville,1,1828,1828
+KEELING,Keeling,1,drummondville,1,1819,1819
+KENNEDY,Kennedy,1,drummondville,1,1829,1829
+KENNEY LA RIVIERE,Kenney La Rivière,1,montreal-notre-dame,1,1878,1878
+KERNAN,Kernan,1,montreal-notre-dame,1,1878,1878
+KERNY,Kerny,1,drummondville,1,1823,1823
+KEROUAC (OU KEROUACK),Kerouac (ou Kerouack),1,montreal-notre-dame,1,1878,1878
+KEROUACK,Kerouack,1,montreal-notre-dame,1,1878,1878
+KERR,Kerr,1,drummondville,1,1835,1835
+KILKELLY,Kilkelly,1,drummondville,1,1828,1828
+KINDOLA,Kindola,1,montreal-notre-dame,1,1878,1878
+KINGSLEY,Kingsley,1,montreal-notre-dame,1,1878,1878
+KIROUAC,Kirouac,1,montreal-notre-dame,1,1878,1878
+KIVAN,Kivan,1,drummondville,1,1828,1828
+KUEGLEY,Kuegley,1,drummondville,1,1817,1817
+L'AFRICAIN,L'Africain,1,montreal-notre-dame,1,1878,1878
+L'EPINE,L'Épine,1,montreal-notre-dame,1,1878,1878
+L'ESCARBOT,L'Escarbot,1,montreal-notre-dame,1,1878,1878
+L'HEUREUX,L'Heureux,1,montreal-notre-dame,1,1878,1878
+L'HUSSIER,L'Hussier,1,montreal-notre-dame,1,1878,1878
+LA BONTE,La Bonté,1,montreal-notre-dame,1,1878,1878
+LA BRANCHE,La Branche,1,montreal-notre-dame,1,1878,1878
+LA BRIE,La Brie,1,montreal-notre-dame,1,1878,1878
+LA CHANCE,La Chance,1,montreal-notre-dame,1,1878,1878
+LA DOUCEUR,La Douceur,1,montreal-notre-dame,1,1878,1878
+LA FEUTIERE,La Feutière,1,montreal-notre-dame,1,1878,1878
+LA FLAMME,La Flamme,1,montreal-notre-dame,1,1878,1878
+LA FONTAINE,La Fontaine,1,montreal-notre-dame,1,1878,1878
+LA FORET DIT LA BRANCHE,La Forêt dit La Branche,1,montreal-notre-dame,1,1878,1878
+LA FORTUNE,La Fortune,1,montreal-notre-dame,1,1878,1878
+LA FRANCE,La France,1,montreal-notre-dame,1,1878,1878
+LA FRANCHISE,... La Franchise,1,montreal-notre-dame,1,1878,1878
+LA FRENIERE,La Frenière,1,montreal-notre-dame,1,1878,1878
+LA JEUNESSE,La Jeunesse,1,montreal-notre-dame,1,1878,1878
+LA JEUNESSE DIT CHEVRIER,La Jeunesse dit Chevrier,1,montreal-notre-dame,1,1878,1878
+LA JOIE,La Joie,1,montreal-notre-dame,1,1878,1878
+LA LIBERTE,La Liberté,1,montreal-notre-dame,1,1878,1878
+LA LIMANDIERE DIT LA FLEUR,La Limandière dit La Fleur,1,montreal-notre-dame,1,1878,1878
+LA MARCHE,La Marche,1,montreal-notre-dame,1,1878,1878
+LA MARRE,La Marre,1,montreal-notre-dame,1,1878,1878
+LA MOTHE,La Mothe,1,montreal-notre-dame,1,1878,1878
+LA PERCHE,La Perche,1,montreal-notre-dame,1,1878,1878
+LA POLICE,La Police,1,montreal-notre-dame,1,1878,1878
+LA PORTE DIT PUCHELIEU,La Porte dit Puchelieu,1,montreal-notre-dame,1,1878,1878
+LA PORTE DIT RICHELIEU,La Porte dit Richelieu,1,montreal-notre-dame,1,1878,1878
+LA PRISE,La Prise,1,montreal-notre-dame,1,1878,1878
+LA SAUVAGESSE,La Sauvagesse,1,nicolet,1,1737,1737
+LA TOUR,La Tour,1,montreal-notre-dame,1,1878,1878
+LA VALLEE,La Vallée,1,montreal-notre-dame,1,1878,1878
+LA VERDIERE,La Verdière,1,nicolet,1,1719,1719
+LA VERDURE,La Verdure,1,montreal-notre-dame,1,1878,1878
+LA VERRIERE,La Verrière,1,montreal-notre-dame,1,1878,1878
+LA-NOUE,La-Noue,1,montreal-notre-dame,1,1878,1878
+LABORTE,Laborte,1,drummondville,1,1827,1827
+LABOY,Laboy,1,nicolet,1,1736,1736
+LABRY,Labry,1,nicolet,1,1738,1738
+LACAILLE,Lacaille,1,montreal-notre-dame,1,1878,1878
+LACAS,Lacas,1,montreal-notre-dame,1,1878,1878
+LACELLE,Lacelle,1,montreal-notre-dame,1,1878,1878
+LACHANTON,Lachanton,1,drummondville,1,1817,1817
+LACHAPELLE,Lachapelle,1,pointe-aux-trembles,1,1876,1876
+LADETZ,Ladetz,1,drummondville,1,1822,1822
+LADOUCŒUR,Ladoucœur,1,sault-au-recollet,1,1876,1876
+LAFAMILLE,Lafamille,1,nicolet,1,1739,1739
+LAFERTE,Laferté,1,montreal-notre-dame,1,1878,1878
+LAFLAMME,Laflamme,1,montreal-notre-dame,1,1878,1878
+LAFLAMME DIT LE BEUF,Laflamme dit Le Beuf,1,montreal-notre-dame,1,1878,1878
+LAFOND?,Lafond?,1,nicolet,1,1739,1739
+LAFONTAINE,Lafontaine,1,nicolet,1,1727,1727
+LAFORD,Laford,1,drummondville,1,1828,1828
+LAFOREST,Laforest,1,nicolet,1,1736,1736
+LAFORET,Laforêt,1,montreal-notre-dame,1,1878,1878
+LAFRAMBOISE,Laframboise,1,pointe-aux-trembles,1,1876,1876
+LAFRENIERE,Lafrenière,1,saint-ours,1,1881,1881
+LAFRENIERE?,Lafrenière?,1,saint-ours,1,1881,1881
+LAGANIERE,Laganière,1,saint-ours,1,1881,1881
+LAGARDE,Lagarde,1,sault-au-recollet,1,1876,1876
+LAGUERDE,Laguerde,1,riviere-des-prairies,1,1788,1788
+LAHAIE DIT JARDINIER,Lahaie dit Jardinier,1,drummondville,1,1826,1826
+LAHAIE DITE TARDIER,Lahaie dite Tardier,1,drummondville,1,1835,1835
+LAHAYE,Lahaye,1,nicolet,1,1740,1740
+LAJEUNESSE,Lajeunesse,1,sault-au-recollet,1,1876,1876
+LALANDE DIT LATREILLE,Lalande dit Latreille,1,montreal-notre-dame,1,1878,1878
+LALIBERTE,Laliberté,1,montreal-notre-dame,1,1878,1878
+LALIER DIT MARCHE-TERRE,Lalier dit Marche-Terre,1,montreal-notre-dame,1,1878,1878
+LALIER DIT MARCHETERRE,Lalier dit Marcheterre,1,montreal-notre-dame,1,1878,1878
+LALLIER DIT MARCHETERRE,Lallier dit Marcheterre,1,montreal-notre-dame,1,1878,1878
+LALONDE DITE LEBEAU,Lalonde dite Lebeau,1,sault-au-recollet,1,1876,1876
+LAMARIQUE,Lamarique,1,drummondville,1,1826,1826
+LAMISIQUE,Lamisique,1,drummondville,1,1829,1829
+LAMURE,Lamure,1,montreal-notre-dame,1,1878,1878
+LANGLAIS DIT GERMAIN,Langlais dit Germain,1,sault-au-recollet,1,1876,1876
+LANGLOIS DIT LA CHAPELLE,Langlois dit La Chapelle,1,montreal-notre-dame,1,1878,1878
+LANGLOIS DIT LACHAPELLE,Langlois dit Lachapelle,1,sault-au-recollet,1,1876,1876
+LANGLOIS DITE GERMAIN,Langlois dite Germain,1,sault-au-recollet,1,1876,1876
+LANIERE,Lanière,1,montreal-notre-dame,1,1878,1878
+LANNIER,Lannier,1,sault-au-recollet,1,1876,1876
+LANOUETTE DIT LEBEAU,Lanouette dit Lebeau,1,montreal-notre-dame,1,1878,1878
+LANTHIER,Lanthier,1,montreal-notre-dame,1,1878,1878
+LANZON,Lanzon,1,montreal-notre-dame,1,1878,1878
+LAPARLE,Laparle,1,saint-ours,1,1881,1881
+LAPLANTE,Laplante,1,pointe-aux-trembles,1,1876,1876
+LAPOTE,Lapote,1,drummondville,1,1829,1829
+LAPR,Lapr...,1,sault-au-recollet,1,1876,1876
+LAPROU DIT DESFOSSEZ,Laprou dit Desfossez,1,nicolet,1,1719,1719
+LARAMEE,Laramée,1,montreal-notre-dame,1,1878,1878
+LARAZIN,Larazin,1,sault-au-recollet,1,1876,1876
+LARCHEVEQUE,Larchevêque,1,sault-au-recollet,1,1876,1876
+LAROCHEL,Larochel,1,saint-ours,1,1881,1881
+LARRAIN,Larrain,1,sault-au-recollet,1,1876,1876
+LASERTE,Laserte,1,nicolet,1,1738,1738
+LASONDE,Lasonde,1,sault-au-recollet,1,1876,1876
+LASTONGUAY,Lastonguay,1,montreal-notre-dame,1,1878,1878
+LATREILLE,Latreille,1,pointe-aux-trembles,1,1876,1876
+LAURE,Laure,1,drummondville,1,1835,1835
+LAURENT,Laurent,1,montreal-notre-dame,1,1878,1878
+LAUZE,Lauzé,1,pointe-aux-trembles,1,1876,1876
+LAVERDURE,Laverdure,1,montreal-notre-dame,1,1878,1878
+LAVERRIERE,Laverrière,1,montreal-notre-dame,1,1878,1878
+LAVERUNE,Laverune,1,nicolet,1,1723,1723
+LAVIGNE,LaVigne,1,montreal-notre-dame,1,1878,1878
+LAVIGNE(?),Lavigne(?),1,saint-ours,1,1881,1881
+LAVIN,Lavin,1,montreal-notre-dame,1,1878,1878
+LAVINE,Lavine,1,drummondville,1,1822,1822
+LAVRIEN,Lavrien,1,nicolet,1,1727,1727
+LAWLER,Lawler,1,drummondville,1,1829,1829
+LAZIBEOLE,Lazibéole,1,drummondville,1,1835,1835
+LE BIRE,Le Bire,1,montreal-notre-dame,1,1878,1878
+LE BOEUF DIT LAFLAMME,Le Boeuf dit Laflamme,1,montreal-notre-dame,1,1878,1878
+LE BRUN,Le Brun,1,montreal-notre-dame,1,1878,1878
+LE BUIS,Le Buis,1,montreal-notre-dame,1,1878,1878
+LE CLAIR,Le Clair,1,montreal-notre-dame,1,1878,1878
+LE CLAIRE,Le Claire,1,montreal-notre-dame,1,1878,1878
+LE COMPTE,Le Compte,1,montreal-notre-dame,1,1878,1878
+LE COMTE,Le Comte,1,montreal-notre-dame,1,1878,1878
+LE MAI,Le Mai,1,montreal-notre-dame,1,1878,1878
+LE MAI DIT DELORME,Le Mai dit Delorme,1,montreal-notre-dame,1,1878,1878
+LE MELIN,Le Melin,1,montreal-notre-dame,1,1878,1878
+LEBEAU,Lebeau,1,montreal-notre-dame,1,1878,1878
+LEBEUF,Lebeuf,1,montreal-notre-dame,1,1878,1878
+LEBEUF DIT LAFLAMME,Lebeuf dit Laflamme,1,riviere-des-prairies,1,1788,1788
+LEBOEUF,Leboeuf,1,saint-ours,1,1881,1881
+LEBRUN,Lebrun,1,montreal-notre-dame,1,1878,1878
+LECLER,LeCler,1,nicolet,1,1722,1722
+LECOMPTE,Lecompte,1,sault-au-recollet,1,1876,1876
+LECOMTE,Lecomte,1,montreal-notre-dame,1,1878,1878
+LECOUTURE,Lecouture,1,saint-ours,1,1881,1881
+LEDOUX,Ledoux,1,saint-ours,1,1881,1881
+LEDUC,Leduc,1,sault-au-recollet,1,1876,1876
+LEESON,Leeson,1,drummondville,1,1823,1823
+LEFAVRE DITE DECOTIANE,Lefavre dite Décotiane,1,drummondville,1,1828,1828
+LEFEBURE,Lefebure,1,nicolet,1,1738,1738
+LEFORT,Lefort,1,montreal-notre-dame,1,1878,1878
+LEFRANCOIS,Lefrançois,1,montreal-notre-dame,1,1878,1878
+LEGATE,Legate,1,drummondville,1,1822,1822
+LEGAY,Legay,1,nicolet,1,1729,1729
+LEGGAT,Leggat,1,drummondville,1,1826,1826
+LEGGATT,Leggatt,1,drummondville,1,1828,1828
+LEGGETT,Leggett,1,drummondville,1,1835,1835
+LEICKENGER,Leickenger,1,drummondville,1,1828,1828
+LEICKINGER,Leickinger,1,drummondville,1,1827,1827
+LEINBERGER,Leinberger,1,drummondville,1,1825,1825
+LEMAGUER (?),Lemaguer (?),1,nicolet,1,1732,1732
+LEMAISTRE,Lemaistre,1,nicolet,1,1739,1739
+LEMAITRE DIT DUHEME,Lemaître dit Duhême,1,drummondville,1,1828,1828
+LEMARBRE,Lemarbre,1,montreal-notre-dame,1,1878,1878
+LEMERY,Lemery,1,drummondville,1,1835,1835
+LENBERGER,Lenberger,1,drummondville,1,1822,1822
+LENIER DIT LARRY,...lénier dit Larry,1,sault-au-recollet,1,1876,1876
+LEON,Léon,1,montreal-notre-dame,1,1878,1878
+LEPELE,Lepelé,1,nicolet,1,1723,1723
+LERICHE DIT LASONDE,Leriche dit Lasonde,1,sault-au-recollet,1,1876,1876
+LERICHE DIT LASSONDE,Leriche dit Lassonde,1,sault-au-recollet,1,1876,1876
+LERICHRE DITE LADDARDE,Lerichre dite Laddarde,1,sault-au-recollet,1,1876,1876
+LERIGER DE LA PLANTE,Leriger de la Plante,1,montreal-notre-dame,1,1878,1878
+LERY,Léry,1,drummondville,1,1826,1826
+LESCARBEAU,Lescarbeau,1,montreal-notre-dame,1,1878,1878
+LESNARD,Lesnard,1,nicolet,1,1736,1736
+LESON,Leson,1,riviere-des-prairies,1,1788,1788
+LETRAULT,Létrault,1,montreal-notre-dame,1,1878,1878
+LETTIER,Lettier,1,saint-ours,1,1881,1881
+LEVASSEUR,Levasseur,1,drummondville,1,1829,1829
+LEZINE?,Lézine?,1,saint-ours,1,1881,1881
+LIBOUREAU,Liboureau,1,montreal-notre-dame,1,1878,1878
+LIEVAIN DIT CLEMENT,Lievain dit Clément,1,montreal-notre-dame,1,1878,1878
+LINERISE,Linérise,1,drummondville,1,1828,1828
+LINSTEIN,Linstein,1,drummondville,1,1818,1818
+LISON,Lison,1,montreal-notre-dame,1,1878,1878
+LIVERNOIS,Livernois,1,montreal-notre-dame,1,1878,1878
+LIVINGSTON,Livingston,1,pointe-aux-trembles,1,1876,1876
+LIZOTTE,Lizotte,1,montreal-notre-dame,1,1878,1878
+LODAIN,Lodain,1,sault-au-recollet,1,1876,1876
+LOGETTE,Logette,1,montreal-notre-dame,1,1878,1878
+LOMBARDI,Lombardi,1,montreal-notre-dame,1,1878,1878
+LORRIGNY,Lorrigny,1,pointe-aux-trembles,1,1876,1876
+LORY,Lory,1,drummondville,1,1828,1828
+LOUGHLIN,Loughlin,1,drummondville,1,1818,1818
+LOUIN,Louin,1,montreal-notre-dame,1,1878,1878
+LOUIS,Louis,1,drummondville,1,1829,1829
+LOZEAU,Lozeau,1,montreal-notre-dame,1,1878,1878
+LUDOSHKI,Ludoshki,1,drummondville,1,1822,1822
+LUMAGETTE,Lumagette,1,nicolet,1,1735,1735
+LUPIEN,Lupien,1,montreal-notre-dame,1,1878,1878
+LUROTTE,Lurotte,1,drummondville,1,1822,1822
+LUTRA,Lutra,1,nicolet,1,1726,1726
+LYMBURNER,Lymburner,1,montreal-notre-dame,1,1878,1878
+MACADAMS,MacAdams,1,drummondville,1,1829,1829
+MACCLURE,Macclure,1,drummondville,1,1828,1828
+MACKENZIE,Mackenzie,1,montreal-notre-dame,1,1878,1878
+MACNAMARA,MacNamara,1,drummondville,1,1829,1829
+MAFAR,Mafar,1,sault-au-recollet,1,1876,1876
+MAHON,Mahon,1,drummondville,1,1824,1824
+MAILHOT?,Mailhot?,1,nicolet,1,1739,1739
+MAILLOU,Maillou,1,pointe-aux-trembles,1,1876,1876
+MALCHELASSE,Malchelasse,1,montreal-notre-dame,1,1878,1878
+MALEPART,Malépart,1,montreal-notre-dame,1,1878,1878
+MALLET,Mallet,1,montreal-notre-dame,1,1878,1878
+MALOIN,Maloin,1,montreal-notre-dame,1,1878,1878
+MALOIS,Malois,1,montreal-notre-dame,1,1878,1878
+MALOUIN,Malouin,1,montreal-notre-dame,1,1878,1878
+MANAHAN,Manahan,1,montreal-notre-dame,1,1878,1878
+MANDURA,Mandura,1,montreal-notre-dame,1,1878,1878
+MANHAN,Manhan,1,drummondville,1,1818,1818
+MANSEAU DE GRANDBOIS,Manseau de Grandbois,1,drummondville,1,1835,1835
+MANSFIELD,Mansfield,1,montreal-notre-dame,1,1878,1878
+MANTEL,Mantel,1,montreal-notre-dame,1,1878,1878
+MANZINS,Manzins,1,sault-au-recollet,1,1876,1876
+MARAIL,Marail,1,montreal-notre-dame,1,1878,1878
+MARANDA,Maranda,1,montreal-notre-dame,1,1878,1878
+MARCEAU,Marceau,1,montreal-notre-dame,1,1878,1878
+MARCELLERAULT,Marcellerault,1,saint-ours,1,1881,1881
+MARCHESSAULT,Marchessault,1,saint-ours,1,1881,1881
+MARCOT,Marcot,1,montreal-notre-dame,1,1878,1878
+MARCOTTE,Marcotte,1,sault-au-recollet,1,1876,1876
+MAREAU,Mareau,1,montreal-notre-dame,1,1878,1878
+MARIE,Marié,1,montreal-notre-dame,1,1878,1878
+MARION,Marion,1,montreal-notre-dame,1,1878,1878
+MARTEAU,Marteau,1,montreal-notre-dame,1,1878,1878
+MARTIN DITE BARNABE,Martin dite Barnabé,1,drummondville,1,1828,1828
+MARTIN DITE LADOUCEUR,Martin dite Ladouceur,1,sault-au-recollet,1,1876,1876
+MARTIN(?),Martin(?),1,pointe-aux-trembles,1,1876,1876
+MARTINEAU DIT SAINT ONGE,Martineau dit Saint Onge,1,drummondville,1,1835,1835
+MASTERSON,Masterson,1,drummondville,1,1829,1829
+MATE,Maté,1,montreal-notre-dame,1,1878,1878
+MATEEN,Mateen,1,montreal-notre-dame,1,1878,1878
+MATHE,Mathe,1,montreal-notre-dame,1,1878,1878
+MATHON,Mathon,1,drummondville,1,1835,1835
+MATHURIN,Mathurin,1,montreal-notre-dame,1,1878,1878
+MATTHE,Matthé,1,nicolet,1,1740,1740
+MATTHIEU,Matthieu,1,drummondville,1,1835,1835
+MAYERS,Mayers,1,drummondville,1,1822,1822
+MAYRAND,Mayrand,1,montreal-notre-dame,1,1878,1878
+MAZEAU,Mazeau,1,montreal-notre-dame,1,1878,1878
+MAZURETTE,Mazurette,1,montreal-notre-dame,1,1878,1878
+MCCAFFREY,McCaffrey,1,drummondville,1,1823,1823
+MCCALLISTER,McCallister,1,drummondville,1,1821,1821
+MCCANIER,McCanier,1,drummondville,1,1826,1826
+MCCANTLEY,McCantley,1,drummondville,1,1829,1829
+MCCARTY,McCarty,1,drummondville,1,1829,1829
+MCCAVOY,McCavoy,1,drummondville,1,1828,1828
+MCCLAINE,McClaine,1,drummondville,1,1828,1828
+MCCLEAN,McClean,1,drummondville,1,1818,1818
+MCCOMBER,McComber,1,montreal-notre-dame,1,1878,1878
+MCDONAGH,McDonagh,1,drummondville,1,1818,1818
+MCDUFF,McDuff,1,montreal-notre-dame,1,1878,1878
+MCG,Mcg...,1,drummondville,1,1826,1826
+MCGALE,McGale,1,drummondville,1,1821,1821
+MCGIBVNEY,McGibvney,1,drummondville,1,1835,1835
+MCGLAUGHLIN,McGlaughlin,1,drummondville,1,1827,1827
+MCGOWN,McGown,1,montreal-notre-dame,1,1878,1878
+MCGOWY,McGowy,1,drummondville,1,1818,1818
+MCGUINIS,McGuinis,1,drummondville,1,1829,1829
+MCINULTY,Mcinulty,1,drummondville,1,1826,1826
+MCKENNA,McKenna,1,drummondville,1,1827,1827
+MCKENVEN,McKenven,1,montreal-notre-dame,1,1878,1878
+MCKERCHER,McKercher,1,montreal-notre-dame,1,1878,1878
+MCKEREHEN,McKerehen,1,montreal-notre-dame,1,1878,1878
+MCKEVOY,McKevoy,1,drummondville,1,1823,1823
+MCLAINE,McLaine,1,drummondville,1,1826,1826
+MCLANE,McLane,1,drummondville,1,1827,1827
+MCLEAN,McLean,1,montreal-notre-dame,1,1878,1878
+MCLEARY,McLeary,1,drummondville,1,1827,1827
+MCLELLAN,McLellan,1,drummondville,1,1829,1829
+MCNAMARA,McNamara,1,drummondville,1,1829,1829
+MCNEIL,McNeil,1,sault-au-recollet,1,1876,1876
+MCNIGHT,McNight,1,drummondville,1,1819,1819
+MCNULTY,McNulty,1,drummondville,1,1824,1824
+MCPHEE,McPhee,1,montreal-notre-dame,1,1878,1878
+MCQUILLIN,McQuillin,1,drummondville,1,1827,1827
+MCQUILLY,McQuilly,1,drummondville,1,1826,1826
+MCSWEENY,McSweeny,1,drummondville,1,1829,1829
+MCVEYS,McVeys,1,drummondville,1,1822,1822
+MCWILLIAM,McWilliam,1,drummondville,1,1827,1827
+MCWILLIAMS,McWilliams,1,drummondville,1,1829,1829
+MEEK,Meek,1,montreal-notre-dame,1,1878,1878
+MEGNA,Megna,1,montreal-notre-dame,1,1878,1878
+MEHURE,Mehure,1,drummondville,1,1827,1827
+MENARD DIT BON-ENFANT,Ménard dit Bon-Enfant,1,montreal-notre-dame,1,1878,1878
+MERCIL,Mercil,1,montreal-notre-dame,1,1878,1878
+MERCURE,Mercure,1,montreal-notre-dame,1,1878,1878
+MERILLO,Merillo,1,montreal-notre-dame,1,1878,1878
+MESNIER,Mesnier,1,drummondville,1,1826,1826
+METAYER,Métayer,1,montreal-notre-dame,1,1878,1878
+METHIVIER,Méthivier,1,montreal-notre-dame,1,1878,1878
+METIVIER,Métivier,1,montreal-notre-dame,1,1878,1878
+MEUNIER DIT MALOUIN,Meunier dit Malouin,1,saint-ours,1,1881,1881
+MEYER,Meyer,1,drummondville,1,1828,1828
+MEZE,Mezé,1,drummondville,1,1824,1824
+MICHEL,Michel,1,nicolet,1,1724,1724
+MICHURE,Michure,1,drummondville,1,1827,1827
+MIKLER,Mikler,1,drummondville,1,1818,1818
+MILET,Milet,1,montreal-notre-dame,1,1878,1878
+MILLETTE,Millette,1,saint-ours,1,1881,1881
+MILLOTTE,Millotte,1,saint-ours,1,1881,1881
+MILORD,Milord,1,montreal-notre-dame,1,1878,1878
+MINVILLE,Minville,1,montreal-notre-dame,1,1878,1878
+MIRAND,Mirand,1,montreal-notre-dame,1,1878,1878
+MISLER,Misler,1,drummondville,1,1822,1822
+MOINEAU,Moineau,1,sault-au-recollet,1,1876,1876
+MOLANEY,Molaney,1,drummondville,1,1835,1835
+MOLLICA,Mollica,1,montreal-notre-dame,1,1878,1878
+MONAHAN,Monahan,1,montreal-notre-dame,1,1878,1878
+MONARQUE,Monarque,1,riviere-des-prairies,1,1788,1788
+MONBLEAU DIT LATULIPPE,Monbleau dit Latulippe,1,drummondville,1,1829,1829
+MONCIAUX DIT LAMOUCHE,Monciaux dit Lamouche,1,sault-au-recollet,1,1876,1876
+MONDION,Mondion,1,montreal-notre-dame,1,1878,1878
+MONDOU,Mondou,1,montreal-notre-dame,1,1878,1878
+MONESTESSE,Monestesse,1,montreal-notre-dame,1,1878,1878
+MONETTE DITE BOISMENU,Monette dite Boismenu,1,sault-au-recollet,1,1876,1876
+MONGEAU,Mongeau,1,montreal-notre-dame,1,1878,1878
+MONGIN,Mongin,1,montreal-notre-dame,1,1878,1878
+MONT DIT BOISVENU,Mont dit Boisvenu,1,drummondville,1,1826,1826
+MONTAGNE,Montagne,1,pointe-aux-trembles,1,1876,1876
+MONTBRIANT,Montbriant,1,montreal-notre-dame,1,1878,1878
+MONTIGNY,Montigny,1,drummondville,1,1818,1818
+MONTIGNY DIT PAPINEAU,Montigny dit Papineau,1,sault-au-recollet,1,1876,1876
+MONTPELLIER,Montpellier,1,sault-au-recollet,1,1876,1876
+MONTPELLIER DITE BEAULIEU,Montpellier dite Beaulieu,1,sault-au-recollet,1,1876,1876
+MOOR,Moor,1,drummondville,1,1822,1822
+MOOTY,Mooty,1,drummondville,1,1829,1829
+MOQUIN,Moquin,1,montreal-notre-dame,1,1878,1878
+MORA,Mora,1,nicolet,1,1722,1722
+MORAN,Moran,1,montreal-notre-dame,1,1878,1878
+MORAS,Moras,1,nicolet,1,1729,1729
+MOREAU DIT DUPLESSIS,Moreau dit Duplessis,1,montreal-notre-dame,1,1878,1878
+MOREL,Morel,1,montreal-notre-dame,1,1878,1878
+MOREL-DE LA DURANTAYE,Morel-de la Durantaye,1,montreal-notre-dame,1,1878,1878
+MORETTI,Moretti,1,montreal-notre-dame,1,1878,1878
+MORIN(?),Morin(?),1,saint-ours,1,1881,1881
+MORRISSETTE,Morrissette,1,montreal-notre-dame,1,1878,1878
+MORSE,Morse,1,montreal-notre-dame,1,1878,1878
+MOUNT,Mount,1,montreal-notre-dame,1,1878,1878
+MOURIE,Mourie,1,montreal-notre-dame,1,1878,1878
+MOUSSETTE,Moussette,1,montreal-notre-dame,1,1878,1878
+MOWDEN,Mowden,1,drummondville,1,1835,1835
+MOYE,Moyé,1,saint-ours,1,1881,1881
+MULLIGAN,Mulligan,1,montreal-notre-dame,1,1878,1878
+MUNIER,Munier,1,drummondville,1,1823,1823
+MURRAY,Murray,1,drummondville,1,1828,1828
+MYTTE,Mytte,1,montreal-notre-dame,1,1878,1878
+NADAU,Nadau,1,drummondville,1,1826,1826
+NANTZ,Nantz,1,drummondville,1,1818,1818
+NAUD (OU NAULT),Naud (ou Nault),1,montreal-notre-dame,1,1878,1878
+NAULT,Nault,1,montreal-notre-dame,1,1878,1878
+NEDERA,Nedera,1,drummondville,1,1835,1835
+NEDRE,Nedre,1,drummondville,1,1825,1825
+NEWTON,Newton,1,drummondville,1,1827,1827
+NIDERER,Niderer,1,drummondville,1,1829,1829
+NIDRE,Nidre,1,drummondville,1,1827,1827
+NIKETTE,Nikette,1,drummondville,1,1824,1824
+NOEL,Noël,1,montreal-notre-dame,1,1878,1878
+NOWLAN,Nowlan,1,drummondville,1,1827,1827
+NUGENT,Nugent,1,drummondville,1,1827,1827
+NUTRA,Nutra,1,nicolet,1,1731,1731
+O'BRWAN,O'Brwan,1,drummondville,1,1818,1818
+O'CARROLL,O'Carroll,1,sault-au-recollet,1,1876,1876
+O'CONNOR,O'Connor,1,drummondville,1,1828,1828
+O'DEAR,O'Dear,1,drummondville,1,1824,1824
+O'LEARY,O'Leary,1,montreal-notre-dame,1,1878,1878
+O'MULVENA,O'Mulvena,1,drummondville,1,1827,1827
+O'NEILL,O'Neill,1,montreal-notre-dame,1,1878,1878
+O'ROURKE,O'Rourke,1,drummondville,1,1828,1828
+OBRIAN,Obrian,1,drummondville,1,1825,1825
+OBRIEN,Obrien,1,drummondville,1,1822,1822
+OLIGNY,Oligny,1,montreal-notre-dame,1,1878,1878
+OLIVIER,Olivier,1,montreal-notre-dame,1,1878,1878
+OTHIER,Othier,1,montreal-notre-dame,1,1878,1878
+PA... DITE JEANCARTIER,Pa... dite Jeancartier,1,sault-au-recollet,1,1876,1876
+PACICOT,Pacicot,1,montreal-notre-dame,1,1878,1878
+PAGNUELO,Pagnuelo,1,montreal-notre-dame,1,1878,1878
+PAIEMENT,Paiement,1,montreal-notre-dame,1,1878,1878
+PAITRAS,Paitras,1,sault-au-recollet,1,1876,1876
+PAJET,Pajet,1,nicolet,1,1719,1719
+PALMER,Palmer,1,montreal-notre-dame,1,1878,1878
+PANNETON,Panneton,1,montreal-notre-dame,1,1878,1878
+PAPIN,Papin,1,montreal-notre-dame,1,1878,1878
+PAQUET DIT LAVALLEE,Paquet dit Lavallée,1,sault-au-recollet,1,1876,1876
+PARANT,Parant,1,drummondville,1,1826,1826
+PARENTEAU,Parenteau,1,saint-ours,1,1881,1881
+PARIS,Paris,1,montreal-notre-dame,1,1878,1878
+PARISEAU,Pariseau,1,montreal-notre-dame,1,1878,1878
+PARISY,Parisy,1,riviere-des-prairies,1,1788,1788
+PASE,Pasé,1,sault-au-recollet,1,1876,1876
+PATAAN,Pataan,1,drummondville,1,1825,1825
+PATEL,Patel,1,montreal-notre-dame,1,1878,1878
+PATENAUDE,Patenaude,1,montreal-notre-dame,1,1878,1878
+PATERSON,Paterson,1,montreal-notre-dame,1,1878,1878
+PATRY,Patry,1,montreal-notre-dame,1,1878,1878
+PAVENY,Paveny,1,drummondville,1,1829,1829
+PAYE,Payé,1,montreal-notre-dame,1,1878,1878
+PAYER,Payer,1,montreal-notre-dame,1,1878,1878
+PEIFFER,Peiffer,1,montreal-notre-dame,1,1878,1878
+PELQUIN,Pelquin,1,saint-ours,1,1881,1881
+PENTON,Penton,1,montreal-notre-dame,1,1878,1878
+PEPIN DIT BAROLET,Pépin dit Barolet,1,montreal-notre-dame,1,1878,1878
+PEPIN DIT LA CHANCE,Pepin dit La Chance,1,montreal-notre-dame,1,1878,1878
+PEPIN LAFORCE,Pepin Laforce,1,nicolet,1,1727,1727
+PEPIOT,Pépiot,1,sault-au-recollet,1,1876,1876
+PERILLARD,Périllard,1,montreal-notre-dame,1,1878,1878
+PERODEAU,Pérodeau,1,saint-ours,1,1881,1881
+PERRAS,Perras,1,montreal-notre-dame,1,1878,1878
+PERREAULT,Perreault,1,montreal-notre-dame,1,1878,1878
+PERRIN,Perrin,1,nicolet,1,1731,1731
+PERRION,Perrion,1,nicolet,1,1731,1731
+PERRON,Perron,1,saint-ours,1,1881,1881
+PERRY,Perry,1,drummondville,1,1828,1828
+PERSILLIER DIT LACHAPELLE,Persillier dit Lachapelle,1,sault-au-recollet,1,1876,1876
+PERSILLIER DITE LACHAPELLE,Persillier dite Lachapelle,1,sault-au-recollet,1,1876,1876
+PESANT DIT SANS CARTIER,Pesant dit Sans Cartier,1,sault-au-recollet,1,1876,1876
+PESANT DITE SANSCARTIER,Pesant dite Sanscartier,1,sault-au-recollet,1,1876,1876
+PETEL,Petel,1,montreal-notre-dame,1,1878,1878
+PETHIER,Péthier,1,saint-ours,1,1881,1881
+PETIT,Petit,1,nicolet,1,1738,1738
+PHILIPPE,Philippe,1,montreal-notre-dame,1,1878,1878
+PHILIPPS,Philipps,1,montreal-notre-dame,1,1878,1878
+PHILIPPUS DONOCHOO,Philippus Donochoo,1,drummondville,1,1827,1827
+PIATELLE,Piatelle,1,montreal-notre-dame,1,1878,1878
+PIEL,Piel,1,montreal-notre-dame,1,1878,1878
+PIENDEAU,Piendeau,1,montreal-notre-dame,1,1878,1878
+PIERRE,Pierre,1,drummondville,1,1835,1835
+PIERRE-MARIE,Pierre-Marie,1,drummondville,1,1835,1835
+PIN,Pin,1,riviere-des-prairies,1,1788,1788
+PINARD SIEUR BEAUCHEMIN,Pinard sieur Beauchemin,1,nicolet,1,1727,1727
+PINNOTON,Pinnoton,1,saint-ours,1,1881,1881
+PINON,Pinon,1,drummondville,1,1828,1828
+PINSIER,Pinsier,1,drummondville,1,1835,1835
+PINSONNAULT,Pinsonnault,1,montreal-notre-dame,1,1878,1878
+PIOPEL,Piopel,1,montreal-notre-dame,1,1878,1878
+PITHAS,Pithas,1,pointe-aux-trembles,1,1876,1876
+PITOU,Pitou,1,montreal-notre-dame,1,1878,1878
+PITRE,Pitre,1,montreal-notre-dame,1,1878,1878
+PITTWAY,Pittway,1,montreal-notre-dame,1,1878,1878
+PIVET,Pivet,1,montreal-notre-dame,1,1878,1878
+PLATT,Platt,1,drummondville,1,1819,1819
+PLESSIS BELAIR,Plessis Bélair,1,montreal-notre-dame,1,1878,1878
+PLOUFF,Plouff,1,montreal-notre-dame,1,1878,1878
+PLOUFFE,Plouffe,1,saint-ours,1,1881,1881
+PLOURDE,Plourde,1,riviere-des-prairies,1,1788,1788
+POLERIN,Polerin,1,drummondville,1,1835,1835
+POLIQUAIN,Poliquain,1,montreal-notre-dame,1,1878,1878
+POLITO,Polito,1,montreal-notre-dame,1,1878,1878
+POMMINVILLE DIT LARIVIERE,Pomminville dit Larivière,1,sault-au-recollet,1,1876,1876
+PONTBRIANT,Pontbriant,1,montreal-notre-dame,1,1878,1878
+PORTELANCE,Portelance,1,montreal-notre-dame,1,1878,1878
+POULIN?,Poulin?,1,saint-ours,1,1881,1881
+POULIOTTE,Pouliotte,1,saint-ours,1,1881,1881
+POUPART,Poupart,1,montreal-notre-dame,1,1878,1878
+POUSSSON,Poussson,1,montreal-notre-dame,1,1878,1878
+POUTRE,Poutré,1,nicolet,1,1735,1735
+POWERS,Powers,1,drummondville,1,1821,1821
+PRAIRIE,Prairie,1,montreal-notre-dame,1,1878,1878
+PRANCOUR,Prancour,1,montreal-notre-dame,1,1878,1878
+PRAT?,Prat?,1,nicolet,1,1739,1739
+PRENAUD,Prenaud,1,montreal-notre-dame,1,1878,1878
+PRENDERGAST,Prendergast,1,montreal-notre-dame,1,1878,1878
+PRESBERY,Presbery,1,montreal-notre-dame,1,1878,1878
+PRESEAU,Préseau,1,montreal-notre-dame,1,1878,1878
+PRESSAULT,Pressault,1,sault-au-recollet,1,1876,1876
+PREVIER,Prévier,1,montreal-notre-dame,1,1878,1878
+PRICHARD,Prichard,1,montreal-notre-dame,1,1878,1878
+PRIEUR,Prieur,1,montreal-notre-dame,1,1878,1878
+PRINCE,Prince,1,drummondville,1,1835,1835
+PRIVET,Privet,1,montreal-notre-dame,1,1878,1878
+PROBERT DIT LA MOUCHE,Probert dit La Mouche,1,montreal-notre-dame,1,1878,1878
+PROBILLARD,Probillard,1,montreal-notre-dame,1,1878,1878
+PROBITAILLE,Probitaille,1,montreal-notre-dame,1,1878,1878
+PROCH,Proch,1,montreal-notre-dame,1,1878,1878
+PROCRE,Procré,1,montreal-notre-dame,1,1878,1878
+PRODIER,Prodier,1,montreal-notre-dame,1,1878,1878
+PROSCONY,Proscony,1,montreal-notre-dame,1,1878,1878
+PROSE,Prose,1,montreal-notre-dame,1,1878,1878
+PROSSER,Prosser,1,drummondville,1,1829,1829
+PROUSSIN,Proussin,1,montreal-notre-dame,1,1878,1878
+PROUVENCHER,Prouvencher,1,nicolet,1,1721,1721
+PROY,Proy,1,montreal-notre-dame,1,1878,1878
+PRUNEAU,Pruneau,1,montreal-notre-dame,1,1878,1878
+PUISPARDEAU,Puispardeau,1,nicolet,1,1727,1727
+QUESNNEVILLE,Quesnneville,1,sault-au-recollet,1,1876,1876
+QUIN,Quin,1,drummondville,1,1829,1829
+QUINTAL,Quintal,1,nicolet,1,1732,1732
+RAFFERTY,Rafferty,1,drummondville,1,1829,1829
+RAINVILLE,Rainville,1,pointe-aux-trembles,1,1876,1876
+RAMURE,Ramure,1,montreal-notre-dame,1,1878,1878
+RASTHOUL,Rasthoul,1,montreal-notre-dame,1,1878,1878
+RATTIER,Rattier,1,nicolet,1,1735,1735
+RAYMOND DIT LAJEUNESSE,Raymond dit Lajeunesse,1,sault-au-recollet,1,1876,1876
+RAYMOND DITE LAJEUNESSE,Raymond dite Lajeunesse,1,sault-au-recollet,1,1876,1876
+REINHART,Reinhart,1,montreal-notre-dame,1,1878,1878
+REITER,Reiter,1,drummondville,1,1829,1829
+REMILLARD,Rémillard,1,montreal-notre-dame,1,1878,1878
+RENARD,Renard,1,nicolet,1,1723,1723
+RHEAUME,Rhéaume,1,sault-au-recollet,1,1876,1876
+RICHARDS,Richards,1,drummondville,1,1828,1828
+RICHETTE,Richette,1,montreal-notre-dame,1,1878,1878
+RICOTTE,Ricotte,1,montreal-notre-dame,1,1878,1878
+RIDER,Rider,1,drummondville,1,1822,1822
+RIDERER,Riderer,1,drummondville,1,1822,1822
+RILY,Rily,1,drummondville,1,1826,1826
+RITCHEL,Ritchel,1,drummondville,1,1817,1817
+RITCHER,Ritcher,1,drummondville,1,1826,1826
+RIVES,Rives,1,pointe-aux-trembles,1,1876,1876
+ROARK,Roark,1,drummondville,1,1826,1826
+ROBERGE,Roberge,1,montreal-notre-dame,1,1878,1878
+ROBERT BRETON,Robert Breton,1,nicolet,1,1724,1724
+ROBERT LE BRETON,Robert le Breton,1,nicolet,1,1718,1718
+ROBIDA DIT MANCEAU,Robida dit Manceau,1,nicolet,1,1722,1722
+ROBIDAS,Robidas,1,nicolet,1,1735,1735
+ROBIN DIT LA POINTE,Robin dit La Pointe,1,montreal-notre-dame,1,1878,1878
+ROBINSON,Robinson,1,montreal-notre-dame,1,1878,1878
+ROCH,Roch,1,montreal-notre-dame,1,1878,1878
+ROCQUE,Rocque,1,drummondville,1,1825,1825
+ROHLAND,Rohland,1,montreal-notre-dame,1,1878,1878
+ROLLET?,Rollet?,1,nicolet,1,1739,1739
+RON,Ron,1,riviere-des-prairies,1,1788,1788
+ROPERT,Ropert,1,montreal-notre-dame,1,1878,1878
+ROSE,Rose,1,sault-au-recollet,1,1876,1876
+ROSS,Ross,1,montreal-notre-dame,1,1878,1878
+ROSSI,Rossi,1,montreal-notre-dame,1,1878,1878
+ROUGAS,Rougas,1,montreal-notre-dame,1,1878,1878
+ROURKE,Rourke,1,drummondville,1,1823,1823
+ROUSSIN,Roussin,1,montreal-notre-dame,1,1878,1878
+ROUX,Roux,1,montreal-notre-dame,1,1878,1878
+ROXES,Roxes,1,pointe-aux-trembles,1,1876,1876
+ROYER,Royer,1,montreal-notre-dame,1,1878,1878
+RUFEAU DIT LA MARCHE,Rufeau dit La Marche,1,nicolet,1,1730,1730
+RUTTEAU,Rutteau,1,nicolet,1,1740,1740
+SABOL,Sabol,1,drummondville,1,1828,1828
+SABOURIN,Sabourin,1,montreal-notre-dame,1,1878,1878
+SADLIER,Sadlier,1,montreal-notre-dame,1,1878,1878
+SAGHRUE,Saghrue,1,drummondville,1,1818,1818
+SAINT AUBAIN,Saint Aubain,1,sault-au-recollet,1,1876,1876
+SAINT JEAN,Saint Jean,1,sault-au-recollet,1,1876,1876
+SAINT-ANTOINE,Saint-Antoine,1,montreal-notre-dame,1,1878,1878
+SAINT-ARNAUD,Saint-Arnaud,1,montreal-notre-dame,1,1878,1878
+SAINT-CHARLES,Saint-Charles,1,montreal-notre-dame,1,1878,1878
+SAINT-GEORGE DIT LA PORTE,Saint-George dit La Porte,1,montreal-notre-dame,1,1878,1878
+SAINT-JACQUES,Saint-Jacques,1,montreal-notre-dame,1,1878,1878
+SAINT-LOUIS,Saint-Louis,1,montreal-notre-dame,1,1878,1878
+SAINT-LOUIS DIT FILIATRAULT,Saint-Louis dit Filiatrault,1,montreal-notre-dame,1,1878,1878
+SAINT-OURS,Saint-Ours,1,montreal-notre-dame,1,1878,1878
+SALVO,Salvo,1,saint-ours,1,1881,1881
+SANS-CARTIER,Sans-Cartier,1,montreal-notre-dame,1,1878,1878
+SANSOUCY(?),Sansoucy(?),1,saint-ours,1,1881,1881
+SARASIN,Sarasin,1,sault-au-recollet,1,1876,1876
+SARAULT,Sarault,1,montreal-notre-dame,1,1878,1878
+SAUNDERS,Saunders,1,drummondville,1,1827,1827
+SAUNIER,Saunier,1,sault-au-recollet,1,1876,1876
+SAVARD,Savard,1,montreal-notre-dame,1,1878,1878
+SAVINE,Savine,1,drummondville,1,1826,1826
+SCHIEWICK,Schiewick,1,montreal-notre-dame,1,1878,1878
+SCHLEGEL,Schlegel,1,montreal-notre-dame,1,1878,1878
+SCHOSS,Schoss,1,montreal-notre-dame,1,1878,1878
+SCHULMAN,Schulman,1,montreal-notre-dame,1,1878,1878
+SCULLY,Scully,1,drummondville,1,1827,1827
+SEGOUIN,Ségouin,1,sault-au-recollet,1,1876,1876
+SEICKINGER,Seickinger,1,drummondville,1,1827,1827
+SELVA,Selva,1,montreal-notre-dame,1,1878,1878
+SENEZ,Senez,1,montreal-notre-dame,1,1878,1878
+SENNEVILLE,Senneville,1,drummondville,1,1835,1835
+SERE,Séré,1,sault-au-recollet,1,1876,1876
+SERGERIE,Sergerie,1,montreal-notre-dame,1,1878,1878
+SERNAY,Sernay,1,pointe-aux-trembles,1,1876,1876
+SERRE,Serré,1,sault-au-recollet,1,1876,1876
+SERRURIER DIT LALLEMANT,Serrurier dit Lallemant,1,montreal-notre-dame,1,1878,1878
+SERTEFEUILLE,Sertefeuille,1,nicolet,1,1734,1734
+SEVIGNY,Sévigny,1,montreal-notre-dame,1,1878,1878
+SHANAHAN,Shanahan,1,drummondville,1,1829,1829
+SHANEY,Shaney,1,montreal-notre-dame,1,1878,1878
+SHARAN,Sharan,1,drummondville,1,1828,1828
+SHARON,Sharon,1,drummondville,1,1826,1826
+SHEA,Shea,1,montreal-notre-dame,1,1878,1878
+SHENERING,Shenering,1,montreal-notre-dame,1,1878,1878
+SHILLER,Shiller,1,montreal-notre-dame,1,1878,1878
+SHOAR,Shoar,1,drummondville,1,1825,1825
+SICARD,Sicard,1,sault-au-recollet,1,1876,1876
+SICOTTE,Sicotte,1,montreal-notre-dame,1,1878,1878
+SIGAIN,Sigain,1,sault-au-recollet,1,1876,1876
+SIGRIOT BOURGEOIS,Sigriot Bourgeois,1,sault-au-recollet,1,1876,1876
+SILETTE,Silette,1,nicolet,1,1730,1730
+SIMONEAU,Simoneau,1,montreal-notre-dame,1,1878,1878
+SINGUATER,Singuater,1,drummondville,1,1822,1822
+SIROIS,Sirois,1,montreal-notre-dame,1,1878,1878
+SIROIS DITE GERMAIN,Sirois dite Germain,1,drummondville,1,1828,1828
+SLAVIN,Slavin,1,montreal-notre-dame,1,1878,1878
+SLEIGH,Sleigh,1,montreal-notre-dame,1,1878,1878
+SLEVIN,Slevin,1,drummondville,1,1821,1821
+SOBOL,Sobol,1,drummondville,1,1825,1825
+SOLY,Soly,1,montreal-notre-dame,1,1878,1878
+SOMA,Soma,1,montreal-notre-dame,1,1878,1878
+SOULART,Soulart,1,montreal-notre-dame,1,1878,1878
+SOULIER,Soulier,1,montreal-notre-dame,1,1878,1878
+SOULIERE,Soulière,1,montreal-notre-dame,1,1878,1878
+SPICER,Spicer,1,drummondville,1,1817,1817
+SPINELLI,Spinelli,1,montreal-notre-dame,1,1878,1878
+ST CYR DITE VINCENT,St Cyr dite Vincent,1,drummondville,1,1828,1828
+ST JEAN,St Jean,1,sault-au-recollet,1,1876,1876
+ST MARTIN,St Martin,1,saint-ours,1,1881,1881
+ST PIERRE,St Pierre,1,saint-ours,1,1881,1881
+ST-CYR,St-Cyr,1,sault-au-recollet,1,1876,1876
+ST-GERVAIS,St-Gervais,1,pointe-aux-trembles,1,1876,1876
+ST-ONGE,St-Onge,1,saint-ours,1,1881,1881
+ST-PIERRE,St-Pierre,1,pointe-aux-trembles,1,1876,1876
+ST. AUBAIN,St. Aubain,1,sault-au-recollet,1,1876,1876
+STEIGER,Steiger,1,drummondville,1,1817,1817
+STORIN,Storin,1,drummondville,1,1835,1835
+STUART,Stuart,1,drummondville,1,1829,1829
+SUITE,Suite,1,drummondville,1,1828,1828
+SUSAN,Susan,1,nicolet,1,1730,1730
+SWEENEY,Sweeney,1,drummondville,1,1826,1826
+TAILLE,Taillé,1,montreal-notre-dame,1,1878,1878
+TALBERT,Talbert,1,montreal-notre-dame,1,1878,1878
+TALBOT DIT GERVAIS,Talbot dit Gervais,1,drummondville,1,1827,1827
+TARDIF,Tardif,1,montreal-notre-dame,1,1878,1878
+TAVERNIER,Tavernier,1,montreal-notre-dame,1,1878,1878
+TEISSER DIT LAVIGNE,Teisser dit Lavigne,1,montreal-notre-dame,1,1878,1878
+TELLIER,Tellier,1,montreal-notre-dame,1,1878,1878
+TELLIER DIT LA FORTUNE,Tellier dit La Fortune,1,montreal-notre-dame,1,1878,1878
+TERNAY,Ternay,1,drummondville,1,1825,1825
+TERRIER,Terrier,1,nicolet,1,1740,1740
+TERROUX,Terroux,1,montreal-notre-dame,1,1878,1878
+TERSIER,Tersier,1,nicolet,1,1738,1738
+TESSIER DIT LA VIGNE,Tessier dit La Vigne,1,montreal-notre-dame,1,1878,1878
+TETEAU,Teteau,1,drummondville,1,1835,1835
+TETRA,Tetra,1,nicolet,1,1722,1722
+THEBERGE,Théberge,1,montreal-notre-dame,1,1878,1878
+THEMENS,Thémens,1,sault-au-recollet,1,1876,1876
+THEOREST,Théorest,1,montreal-notre-dame,1,1878,1878
+THERIAULT,Thériault,1,montreal-notre-dame,1,1878,1878
+THIBAULT DIT LEVEILLE,Thibault dit Léveillé,1,montreal-notre-dame,1,1878,1878
+THIBEAU,Thibeau,1,saint-ours,1,1881,1881
+THIBEAU DITE L'EVEILLE,Thibeau dite L'Éveillé,1,riviere-des-prairies,1,1788,1788
+THIBEAULT,Thibeault,1,sault-au-recollet,1,1876,1876
+THIBODEAU,Thibodeau,1,drummondville,1,1835,1835
+THOIN,Thoin,1,pointe-aux-trembles,1,1876,1876
+THOMAS DIT BIGAOUETTE,Thomas dit Bigaouette,1,montreal-notre-dame,1,1878,1878
+THOMAS DIT WILLIAM,Thomas dit William,1,montreal-notre-dame,1,1878,1878
+THORN,Thorn,1,montreal-notre-dame,1,1878,1878
+THORNTON,Thornton,1,montreal-notre-dame,1,1878,1878
+THOUIN,Thouin,1,montreal-notre-dame,1,1878,1878
+THURBER,Thurber,1,montreal-notre-dame,1,1878,1878
+THURI,Thuri,1,drummondville,1,1821,1821
+TIBEL,Tibel,1,nicolet,1,1731,1731
+TIFFIN,Tiffin,1,pointe-aux-trembles,1,1876,1876
+TODOIN,Todoin,1,montreal-notre-dame,1,1878,1878
+TOOHEY,Toohey,1,drummondville,1,1827,1827
+TOOMY,Toomy,1,drummondville,1,1824,1824
+TORNANCOUR,Tornancour,1,montreal-notre-dame,1,1878,1878
+TOUGAS,Tougas,1,montreal-notre-dame,1,1878,1878
+TOUPIN DIT DUSSAULT,Toupin dit Dussault,1,montreal-notre-dame,1,1878,1878
+TOURANGEAU,Tourangeau,1,montreal-notre-dame,1,1878,1878
+TOUSIGNAN,Tousignan,1,drummondville,1,1835,1835
+TOUSSAINT,Toussaint,1,drummondville,1,1829,1829
+TREDEAU,Tredeau,1,drummondville,1,1828,1828
+TREMPE,Trempe,1,montreal-notre-dame,1,1878,1878
+TRESSIDER,Tressider,1,montreal-notre-dame,1,1878,1878
+TROIS-MAISONS DIT PICARD,Trois-Maisons dit Picard,1,montreal-notre-dame,1,1878,1878
+TROTTIER,Trottier,1,montreal-notre-dame,1,1878,1878
+TROY DIT LA FRANCHISE,Troy dit La Franchise,1,montreal-notre-dame,1,1878,1878
+TRUESDELL,Truesdell,1,montreal-notre-dame,1,1878,1878
+TUCKER,Tucker,1,montreal-notre-dame,1,1878,1878
+TURPIN,Turpin,1,montreal-notre-dame,1,1878,1878
+TUZON,Tuzon,1,drummondville,1,1822,1822
+TWEMEN,Twemen,1,drummondville,1,1817,1817
+VAILLANCOUR,Vaillancour,1,montreal-notre-dame,1,1878,1878
+VAILLANT,Vaillant,1,montreal-notre-dame,1,1878,1878
+VALENTI,Valenti,1,drummondville,1,1824,1824
+VALIN,Valin,1,montreal-notre-dame,1,1878,1878
+VALLEAU,Valleau,1,drummondville,1,1820,1820
+VALLER,Valler,1,drummondville,1,1828,1828
+VANDAL,Vandal,1,saint-ours,1,1881,1881
+VANDANDAIGUE DIT GADEBOIS,Vandandaigue dit Gadebois,1,montreal-notre-dame,1,1878,1878
+VARETTE,Varette,1,montreal-notre-dame,1,1878,1878
+VARIN,Varin,1,montreal-notre-dame,1,1878,1878
+VAU,Vau,1,sault-au-recollet,1,1876,1876
+VAUDRY,Vaudry,1,sault-au-recollet,1,1876,1876
+VAUTRIN,Vautrin,1,montreal-notre-dame,1,1878,1878
+VEBRE,Vebre,1,drummondville,1,1825,1825
+VEITH,Veith,1,montreal-notre-dame,1,1878,1878
+VENNE,Venne,1,pointe-aux-trembles,1,1876,1876
+VERBER,Verber,1,drummondville,1,1828,1828
+VERDEL,Verdel,1,saint-ours,1,1881,1881
+VERDEUR,Verdeur,1,montreal-notre-dame,1,1878,1878
+VERDON,Verdon,1,montreal-notre-dame,1,1878,1878
+VERE DITE PERIGORD,Vere dite Périgord,1,drummondville,1,1828,1828
+VERGIAN,Vergian,1,drummondville,1,1822,1822
+VERNIER,Vernier,1,sault-au-recollet,1,1876,1876
+VERONEAU,Véroneau,1,montreal-notre-dame,1,1878,1878
+VERRAND,Verrand,1,drummondville,1,1818,1818
+VERTE FEUILLE,Verte Feuille,1,nicolet,1,1729,1729
+VERTZ,Vertz,1,drummondville,1,1835,1835
+VERVILLE,Verville,1,drummondville,1,1827,1827
+VEXLERINE,Vexlerine,1,drummondville,1,1829,1829
+VIAU,Viau,1,montreal-notre-dame,1,1878,1878
+VIDAL,Vidal,1,riviere-des-prairies,1,1788,1788
+VIEN,Vien,1,drummondville,1,1835,1835
+VIERE,Viere,1,drummondville,1,1824,1824
+VIERE DIT PINIGON,Viere dit Pinigon,1,drummondville,1,1824,1824
+VIGNEAU,Vigneau,1,drummondville,1,1835,1835
+VIGNON,Vignon,1,drummondville,1,1824,1824
+VIGUET,Viguet,1,drummondville,1,1835,1835
+VILLEMUR,Villemur,1,montreal-notre-dame,1,1878,1878
+VINCENT DIT LYR,Vincent dit Lyr,1,drummondville,1,1827,1827
+VINCENT?,Vincent?,1,nicolet,1,1739,1739
+VINET DIT LA RENTE,Vinet dit La Rente,1,montreal-notre-dame,1,1878,1878
+VINET DIT LARENTE,Vinet dit Larente,1,montreal-notre-dame,1,1878,1878
+VIVRE DIT PENNIGOR,Vivre dit Pennigor,1,drummondville,1,1826,1826
+VOIZARD,Voizard,1,montreal-notre-dame,1,1878,1878
+VONDENVELDEN,Vondenvelden,1,drummondville,1,1835,1835
+VONGEON,Vongeon,1,saint-ours,1,1881,1881
+VONIETTI,Vonietti,1,montreal-notre-dame,1,1878,1878
+VROUDE,Vroude,1,montreal-notre-dame,1,1878,1878
+WARD,Ward,1,montreal-notre-dame,1,1878,1878
+WARDNER,Wardner,1,drummondville,1,1835,1835
+WATTERS,Watters,1,montreal-notre-dame,1,1878,1878
+WATTS,Watts,1,sault-au-recollet,1,1876,1876
+WERST,Werst,1,drummondville,1,1826,1826
+WERTZ,Wertz,1,drummondville,1,1828,1828
+WEST,West,1,drummondville,1,1824,1824
+WEZTS,Wezts,1,drummondville,1,1829,1829
+WHITE,White,1,drummondville,1,1829,1829
+WHITNEY,Whitney,1,drummondville,1,1826,1826
+WILKINS,Wilkins,1,drummondville,1,1819,1819
+WILKINSON,Wilkinson,1,pointe-aux-trembles,1,1876,1876
+WILLEY,Willey,1,drummondville,1,1825,1825
+WOHLHUTER,Wohlhuter,1,montreal-notre-dame,1,1878,1878
+WONITAMONTE,Wonitamonte,1,drummondville,1,1835,1835
+WRIGHT,Wright,1,montreal-notre-dame,1,1878,1878
+WULFORD,Wulford,1,montreal-notre-dame,1,1878,1878
+WURTTE,Wurtte,1,montreal-notre-dame,1,1878,1878
+YON,Yon,1,montreal-notre-dame,1,1878,1878
+ZARRAND,Zarrand,1,montreal-notre-dame,1,1878,1878
+ZELINA(?),Zélina(?),1,saint-ours,1,1881,1881
+ZURCAT,Zurcat,1,sault-au-recollet,1,1876,1876

@@ -1,0 +1,31 @@
+{
+  "parish_slug": "drummondville",
+  "parish_name": "Saint-Frédéric-de-Drummondville",
+  "parish_name_en": "Saint-Frédéric of Drummondville",
+  "municipality": "Drummondville",
+  "district": "Arthabaska",
+  "cote": "04T,CE403,S8",
+  "years": "1835",
+  "year_start": 1835,
+  "year_end": 1835,
+  "unit": "1835",
+  "register_unit_path": "parishes/drummondville/1835",
+  "record_types": [
+    "baptism",
+    "burial",
+    "certification",
+    "marriage",
+    "other"
+  ],
+  "banq_notice_urls": [
+    "https://numerique.banq.qc.ca/patrimoine/details/52327/4432518"
+  ],
+  "page_count": 22,
+  "record_count": 118,
+  "master_csv": "data/records.csv",
+  "pages_index_csv": "data/pages_index.csv",
+  "source_schema": "bms",
+  "archive": "Bibliothèque et Archives nationales du Québec (BAnQ)",
+  "license": "CC0-1.0",
+  "notes": "The 1835 opening certification is headed \"District des Trois Rivières\"; BAnQ now files this series under the judicial district of Arthabaska."
+}

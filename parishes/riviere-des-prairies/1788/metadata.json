@@ -1,0 +1,29 @@
+{
+  "parish_slug": "riviere-des-prairies",
+  "parish_name": "Saint-Joseph-de-la-Rivière-des-Prairies",
+  "parish_name_en": "Saint-Joseph of Rivière-des-Prairies",
+  "municipality": "Montréal",
+  "district": "Montréal",
+  "cote": "06M,CE601,S40",
+  "years": "1788",
+  "year_start": 1788,
+  "year_end": 1788,
+  "unit": "1788",
+  "register_unit_path": "parishes/riviere-des-prairies/1788",
+  "record_types": [
+    "baptism",
+    "burial",
+    "certification",
+    "marriage"
+  ],
+  "banq_notice_urls": [
+    "https://numerique.banq.qc.ca/patrimoine/details/52327/3903129"
+  ],
+  "page_count": 7,
+  "record_count": 38,
+  "master_csv": "data/records.csv",
+  "pages_index_csv": "data/pages_index.csv",
+  "source_schema": "bms",
+  "archive": "Bibliothèque et Archives nationales du Québec (BAnQ)",
+  "license": "CC0-1.0"
+}

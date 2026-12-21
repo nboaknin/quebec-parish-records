@@ -1,0 +1,32 @@
+{
+  "parish_slug": "saint-ours",
+  "parish_name": "L'Immaculée-Conception-de-Saint-Ours",
+  "parish_name_en": "L'Immaculée-Conception of Saint-Ours",
+  "municipality": "Saint-Ours",
+  "district": "Richelieu",
+  "cote": "06M,CE603,S6",
+  "years": "1881",
+  "year_start": 1881,
+  "year_end": 1881,
+  "unit": "1881",
+  "register_unit_path": "parishes/saint-ours/1881",
+  "record_types": [
+    "baptism",
+    "burial",
+    "certification",
+    "cover",
+    "index",
+    "marriage",
+    "other"
+  ],
+  "banq_notice_urls": [
+    "https://numerique.banq.qc.ca/patrimoine/details/52327/3912250"
+  ],
+  "page_count": 32,
+  "record_count": 159,
+  "master_csv": "data/records.csv",
+  "pages_index_csv": "data/pages_index.csv",
+  "source_schema": "bms",
+  "archive": "Bibliothèque et Archives nationales du Québec (BAnQ)",
+  "license": "CC0-1.0"
+}

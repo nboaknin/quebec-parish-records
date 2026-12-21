@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using these metadata."
+title: "Digitized Historical Quebec Birth, Marriage, and Burial (BMS) Parish Records"
+abstract: "Open, machine-digitized transcriptions of historical Quebec Catholic parish registers (baptisms, marriages, burials), unified into one cross-parish searchable dataset. Original registers are held by Bibliothèque et Archives nationales du Québec (BAnQ); every record links to its source scan."
+authors:
+  - family-names: Boaknin
+    given-names: Nicolas
+version: "0.1.0"
+date-released: "2026-12-21"
+license: CC0-1.0
+repository-code: "https://github.com/nboaknin/quebec-parish-records"
+url: "https://nboaknin.github.io/quebec-parish-records/"
+type: dataset
+keywords:
+  - Quebec genealogy
+  - parish registers
+  - état civil
+  - baptisms
+  - marriages
+  - burials
+  - BMS
+  - BAnQ
+  - open data
+references:
+  - type: generic
+    title: "Registres de l'état civil du Québec (BAnQ Numérique)"
+    institution:
+      name: "Bibliothèque et Archives nationales du Québec (BAnQ)"
+    url: "https://numerique.banq.qc.ca/"

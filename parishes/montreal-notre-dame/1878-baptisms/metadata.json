@@ -1,0 +1,28 @@
+{
+  "parish_slug": "montreal-notre-dame",
+  "parish_name": "Notre-Dame-de-Montréal",
+  "parish_name_en": "Notre-Dame of Montreal",
+  "municipality": "Montréal",
+  "district": "Montréal",
+  "cote": "06M,CE601,S51",
+  "years": "1878",
+  "year_start": 1878,
+  "year_end": 1878,
+  "unit": "1878-baptisms",
+  "register_unit_path": "parishes/montreal-notre-dame/1878-baptisms",
+  "record_types": [
+    "baptism",
+    "certification"
+  ],
+  "banq_notice_urls": [
+    "https://numerique.banq.qc.ca/patrimoine/details/52327/4447071"
+  ],
+  "page_count": 236,
+  "record_count": 1179,
+  "master_csv": "data/records.csv",
+  "pages_index_csv": "data/pages_index.csv",
+  "source_schema": "baptisms",
+  "archive": "Bibliothèque et Archives nationales du Québec (BAnQ)",
+  "license": "CC0-1.0",
+  "notes": "Baptismal register only (plus the opening Superior Court certification)."
+}
