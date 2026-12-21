@@ -1,5 +1,7 @@
 # Digitized Historical Quebec Birth, Marriage, and Burial (BMS) Parish Records
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25490323.svg)](https://doi.org/10.5281/zenodo.25490323)
+
 **Open, machine-digitized transcriptions of historical Quebec Catholic parish registers (baptisms, marriages, burials), unified into one cross-parish, searchable dataset.** Prepared for genealogists, historians, and demographers.
 
 **🔎 Search all parishes at once: <https://nboaknin.github.io/quebec-parish-records/>**
@@ -16,6 +18,7 @@ This table is regenerated automatically by `scripts/build_index.py` whenever a r
 | Parish | Judicial district | BAnQ cote | Years | Records | B | M | S | Other | Pages | Folder |
 | --- | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | [Saint-Jean-Baptiste-de-Nicolet](https://numerique.banq.qc.ca/patrimoine/details/52327/4425367) | Trois-Rivières | `04T,CE401,S13` | 1718–1740 | 202 | 131 | 20 | 39 | 12 | 78 | [`parishes/nicolet/1718-1740`](parishes/nicolet/1718-1740/) |
+| [Saint-Jean-Baptiste-de-Nicolet](https://numerique.banq.qc.ca/patrimoine/details/52327/4425388) | Trois-Rivières | `04T,CE401,S13` | 1741–1799 | 4,225 | 2,572 | 422 | 1,155 | 76 | 704 | [`parishes/nicolet/1741-1799`](parishes/nicolet/1741-1799/) |
 | [Saint-Joseph-de-la-Rivière-des-Prairies](https://numerique.banq.qc.ca/patrimoine/details/52327/3903129) | Montréal | `06M,CE601,S40` | 1788 | 38 | 13 | 5 | 18 | 2 | 7 | [`parishes/riviere-des-prairies/1788`](parishes/riviere-des-prairies/1788/) |
 | [Saint-Frédéric-de-Drummondville](https://numerique.banq.qc.ca/patrimoine/details/52327/4432482) | Arthabaska | `04T,CE403,S8` | 1817–1829 | 523 | 412 | 40 | 58 | 13 | 83 | [`parishes/drummondville/1817-1829`](parishes/drummondville/1817-1829/) |
 | [Saint-Frédéric-de-Drummondville](https://numerique.banq.qc.ca/patrimoine/details/52327/4432518) | Arthabaska | `04T,CE403,S8` | 1835 | 118 | 83 | 13 | 20 | 2 | 22 | [`parishes/drummondville/1835`](parishes/drummondville/1835/) |
@@ -23,7 +26,7 @@ This table is regenerated automatically by `scripts/build_index.py` whenever a r
 | [Saint-Enfant-Jésus-de-la-Pointe-aux-Trembles](https://numerique.banq.qc.ca/patrimoine/details/52327/4445207) | Montréal | `06M,CE601,S5` | 1876 | 82 | 31 | 5 | 45 | 1 | 13 | [`parishes/pointe-aux-trembles/1876`](parishes/pointe-aux-trembles/1876/) |
 | [Notre-Dame-de-Montréal](https://numerique.banq.qc.ca/patrimoine/details/52327/4447071) | Montréal | `06M,CE601,S51` | 1878 | 1,179 | 1,178 | 0 | 0 | 1 | 236 | [`parishes/montreal-notre-dame/1878-baptisms`](parishes/montreal-notre-dame/1878-baptisms/) |
 | [L'Immaculée-Conception-de-Saint-Ours](https://numerique.banq.qc.ca/patrimoine/details/52327/3912250) | Richelieu | `06M,CE603,S6` | 1881 | 159 | 85 | 19 | 51 | 4 | 32 | [`parishes/saint-ours/1881`](parishes/saint-ours/1881/) |
-| **Total (8 register units, 7 parishes)** | | | **1718–1881** | **2,520** | **2,060** | **121** | **303** | **36** | **506** | |
+| **Total (9 register units, 7 parishes)** | | | **1718–1881** | **6,745** | **4,632** | **543** | **1,458** | **112** | **1,210** | |
 <!-- COVERAGE_TABLE_END -->
 
 B = baptisms, M = marriages, S = burials (sépultures). "Other" covers non-act pages transcribed from the registers: opening/closing court certifications, covers, index pages, and struck-through or unidentified entries. "Records" counts every transcribed row, including these.
